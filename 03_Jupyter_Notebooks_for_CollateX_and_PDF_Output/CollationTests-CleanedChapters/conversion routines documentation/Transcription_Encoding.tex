@@ -1,0 +1,255 @@
+\documentclass[letterpaper]{article}
+\author{Wesley~Raabe}
+\title{\textit{Uncle Tom's Cabin} Project Text Encoding Guide}
+\date{29 August 2009}
+\pagestyle{headings}
+\usepackage{multicol}
+\usepackage{fullpage}
+\usepackage{pslatex}
+
+\begin{document}
+\maketitle
+
+\section*{Paragraphs}
+\hskip3em In PC-CASE, the opening of a paragraph is encoded by entering three space characters: \begin{verbatim*}   Paragraph begins\end{verbatim*}\par
+
+\hskip1em In TEI-conformant XML, the paragraph indentation is an optional part of encoding. Therefore, default display rendering for tag \textless{p}\textgreater~will be the width of one em quad. \begin{verbatim}<p>Paragraph begins\end{verbatim}
+\par
+
+\hskip1em In PC-CASE, the closing of a paragraph is encoded by entering an opening curly brace \{ followed by the letter~l.  \begin{verbatim}            ...paragraph ends.{l \end{verbatim}
+\par
+
+\hskip1em In TEI-conformant XML, paragraph is closed with \textless /p \textgreater . \begin{verbatim}            ...paragraph ends.</p>\end{verbatim}
+\par
+
+
+
+\section*{Quotation Marks and Apostrophes}
+
+\renewcommand\arraystretch{2}
+\begin{tabular*}{0.9\textwidth}{ l c p{3.5in} }
+    CASE Transcription        &    TEI-XML                & Comment  \\
+
+    \texttt{``}           &    \texttt{\&ldquo;}        & Opening double quote. No curly brace.    \\
+    \texttt{`}            &    \texttt{\&lsquo;}        & Opening single quote.    \\
+    \texttt{''}            &    \texttt{\&rdquo;}        & Closing double quote.    \\
+    \texttt{\&rsquo;}    &    \texttt{\&rsquo;}         & Closing single quote, which is entered in style of XML entity in PC-CASE to distinguish from apostrophe.    \\
+    \texttt{'}         &    \texttt{\&apost;}         & Apostrophe encoded in XML with \&apost; entity rather than \&apos; entity because XML always renders \&apos; as straight apostrophe. \\
+    \texttt{\{``\}}       &    \texttt{\&ldquo;}          & Opening double quote. The curly brace is required at beginning of paragraph because PC-CASE has software bug.\\
+
+\end{tabular*}
+
+\renewcommand\arraystretch{1}
+
+\hskip1em \textbf{Note:} Also see spacing.\par
+
+
+\section*{Special Characters}
+
+The TEI XML uses a list of entity references in optional DTD. In P5 the DTD is an optional, but I prefer the entity references, which improve the legibility of transcriptions for oral proofreading.\par
+
+\renewcommand\arraystretch{2}
+\begin{tabular*}{0.9\textwidth}{ l c c p{3.5in} }
+    CASE Transcription  &     TEI-XML Entity  &   Unicode Entity Reference             & Comment  \\
+    \%f\/f;             &     \texttt{\&fflig;}        &      \texttt{\&\#xFB00;}      &    Lowercase ff ligature          \\
+    \%f\/i;             &     \texttt{\&filig;}        &      \texttt{\&\#xFB01;}      &    Lowercase fi ligature   \\
+    \%f\/f\/i;          &      \texttt{\&ffilig;}        &      \texttt{\&\#xFB03;}      &  Lowercase ffi ligature         \\
+    \%f\/f\/l;          &          \texttt{\&ffllig;}        &      \texttt{\&\#xFB04;}      &  Lowercase ffl ligature         \\
+    \%f\/l;             &          \texttt{\&fllig;}        &      \texttt{\&\#xFB02;}      &   Lowercase fl ligature        \\
+    \texttt{\textbackslash'a}      &          \texttt{\&aacute;}        &      \texttt{\&\#x00E1;}      &  Lowercase \'a (a with accent acute)         \\
+    \texttt{\textbackslash`a}      &          \texttt{\&agrave;}        &      \texttt{\&\#x00E0;}      &  Lowercase \`a (a with accent grave)         \\
+    \textbackslash{ae}    &          \texttt{\&aelig;}        &      \texttt{\&\#x00E6;}      &  Lowercase \ae ~digraph         \\
+    \textbackslash{AE}    &          \texttt{\&AElig;}        &      \texttt{\&\#x00C6;}      &  Uppercase \AE ~digraph         \\
+    $\ast$                     &          \texttt{\&ast;}          &      \texttt{\&\#x2737;}     & Pointed rectilinear black star.    \\
+    \texttt{\textbackslash'e}      &          \texttt{\&eacute;}        &      \texttt{\&\#x00E9;}      &  Lowercase \'e (e with accent acute)         \\
+    \texttt{\textbackslash`e}      &          \texttt{\&egrave;}        &      \texttt{\&\#x00E8;}      &  Lowercase \`e (e with accent grave)         \\
+    \texttt{\textbackslash''e}      &          \texttt{\&euml;}        &      \texttt{\&\#x00EB;}      &   Lowercase \"e (e with diaresis or umlaut)        \\
+    \texttt{\textbackslash'i}      &          \texttt{\&iacute;}        &      \texttt{\&\#x00ED;}      &  Lowercase \'i with accent acute         \\
+    \texttt{\textbackslash`i}      &          \texttt{\&igrave;}        &      \texttt{\&\#x00EC;}      &  Lowercase \`i with accent grave         \\
+    \_ (underscore)                     &          \texttt{\&mdash;}        &      \texttt{\&\#x2014;}      &      Dash the width of an em quad ( --- )     \\
+    \textbackslash{oe}      &          \texttt{\&oelig;}        &      \texttt{\&\#x0153;}      &     Lowercase \oe ~digraph      \\
+
+\end{tabular*}
+
+\renewcommand\arraystretch{1}
+
+
+\section*{Spacing and Lines}
+
+\hskip1em In general, to encode a medium space, the typical amount of white space between words in normally spaced prose, whether in PC-CASE of TEI-conformant XML, press the space bar. \begin{verbatim*}space between words\end{verbatim*}
+\par
+
+\hskip1em In typography, whether set by hand or using a computer, the width of a space is relative to type size. For digital typography, word processors and typesetting systems can stretch or squeeze a space to aid in paragraph justification.\par 
+
+\hskip1em When compositors set type by hand, typographic space is set by inserting individual pieces of metal type.The compositor inserts space suitable for justifying the individual line. Type is measured in standard lengths. The width of spaces and dash-style lines is defined by their relationship to the standard measure for type, the width of an em quad, a square piece of type. An em quad is the typically used to indent paragraphs and to separate sentences. Below are the two standard widths of type for generously spaced or tightly spaced copy.\par
+
+
+\vskip1em
+
+\renewcommand\arraystretch{1.5}
+
+\begin{tabular*}{0.8\textwidth}{ l c c p{3.5in} }
+    CASE Encoding               &    TEI-XML         & Unicode Ref (UTF-16 dec)       & Comment  \\
+    Press space bar.              &    Space      &  \texttt{\&\#0x2009;}     & Width may be modified for display.\\
+
+  \texttt{\~} [tilde]          &    No-Break space      &  \texttt{\&\#0xa0;}      & Used with verse for hanging punctuation.\\
+
+  \texttt{\textbackslash,}     &    No-Break thin space      &  \texttt{\&\#0x202f;}        &  Thin space, no line breaks. \\
+  
+  \texttt{$\lbrace$\textbackslash,$\rbrace$}    &    \texttt{\&thinsp;}  &  \texttt{\&\#0x202f;}        &  Relative thin space, moderately rare.\\
+
+  \texttt{$\lbrack$\textbackslash,$\rbrack$}    &    \texttt{\&brthinsp;}  &  \texttt{\&\#x2009;}        &  Breaking thin space, very rare.\\
+
+  Paragraph Indent.             &    See ``Paragraphs.''  &                         &  Em quad for paragraph indentation.\\
+  \texttt{\textbackslash quad}   &     \texttt{\&quad;}                   &       \texttt{\&\#0x2003;}                  &  Em quad space, sentence or verse.\\
+
+\end{tabular*}
+
+\renewcommand\arraystretch{1}
+
+\vskip1em
+
+\hskip1em In this \textit{Uncle Tom's Cabin} project, we are interested in some forms of typographical spacing but not others. And we distinguish between two types of space, defined and relative. A ``defined'' space is measured by em width, which can be identified using a loupe magnifier and chart below. A ``relative'' space defines a relationship between the typical type space in the line and the individual type space under consideration.\par
+
+\vskip1em
+
+\hskip1em Two printings of \textit{Uncle Tom's Cabin}, the 2-volume Jewett edition and the one-volume Jewett paperback, use thin spaces to separate a contraction into two parts. For example, the contraction ``did\,n't'' in the two-volume Jewett edition (1852) typically has a thin space before the letter ``n.'' Likewise, the word ``I\,'ll'' typically has a thin space before the apostrophe. However, it is not unusual or even noteworthy for type to be more generously spaced or more tightly spaced to serve the needs of the justify a line. One needs to determine which spacing characteristics are potentially significant, and one needs to arrive at a reasoned procedure for analysis that does not impose a concept of meaningful typographical spacing which is insensitive to the flexibility inherent in typography for creating double-justified lines.\par
+
+\vskip1em
+
+Therefore, like the animals in George Orwell's \textit{Animal Farm}, I have to treat some spaces as more equal than others. Those spaces which have potential significance are measured and recorded, and those deemed insignificant are ignored. Therefore, the the aim is to record relative spacing detail about the following typographical features:\par
+
+\begin{itemize}
+  \item Spacing in contractions like ``I\,'ll'' and ``I\,'se'' and ``did\,n't'' and ``\,'t\,was,'' typically a thin space. In general, the Jewett Illustrated (1583) edition and \textit{Era} lack these.
+  \item Spacing before tall punctuation including question mark, exclamation point, semicolon, and colon (\,?\,!\,;\,:), typically a thin space. In general, the \textit{Era} lacks these but other editions have them.
+  \item Spacing preceding or following an em dash, a thin space in some printings but not present in \textit{Era}.
+  \item Spacing following an opening quotation mark (``\,Quotation begins...'') or preceding a closing tall puncutation or quotation mark (``...character question ends\,?\,'\,''), typically a thin space
+  \item Correction spacing for awkward letter combinations such as the letter f followed by an apostrophe (so f\,' instead of f'), typically a thin space.
+\end{itemize}
+
+\par
+
+\renewcommand\arraystretch{1.5}
+
+\subsubsection*{Assigning Thin Space Relatively Define}
+\vskip1em
+
+With only these features to attend to, one must then decide what counts as equivalency. I have chosen to define a relative thin space as a space that is smaller than the typical space on the current line. Either of the following could be designated as a relative thin space:\par
+\begin{itemize}
+  \item A medium space when the lines' typical spacing is a thick space
+  \item A hair space when the lines' typical spacing is a thin space
+\end{itemize}
+
+\vskip1em
+
+When encoding, use curly braces to indicate that spacing is relative. For example, use \texttt{$\lbrace$\textbackslash ,$\rbrace$} to indicate a space that is relatively thinner than the surrounding text but is not the exact width of the thin space. Designating a possible combitation as a non-contraction also uses the same method. For example, ``there 's" in the paperback edition is typically not a contraction. However, when a line is spaced tightly, the space between the \textit{e} and the \textit{'s} may be thinner than a medium space. To indicate a relative space, type \texttt{there$\lbrace$\~{}$\rbrace$'s}.\par
+
+If a contraction typically includes a thin space, a measurement with the loupe can be used to determine whether the space is ``thinner" relative to the spacing that is typical of the line. \par
+
+The following chart establishes a baseline for the typical width of each space type within a line. Note, however, that serifs, such as on the ``f\/", can slightly close up the space, and damaged or poorly inked serifs may extend the space by 10ths of a millimeter. These measurements are made with the assistance of a loupe with a 10ths of a millimeter reference scale.\par
+
+\vskip1em
+
+\begin{tabular*}{0.8\textwidth}{ l c c c c c }
+\textbf{Measurement}             & Em Space       &  Thick Space Width &   Medium Space Width  &   Thin Space Width &   Hair Space Width \\   
+   \textit{Era} 1851--52         &                &                    &                       &                    &                  \\
+   Jewett 2-vol (1852)           &    3.9 mm      &       2.3 mm       &      1.7 mm           &     1.0 mm         &   0.7 mm         \\
+   Jewett Pback. (1852)          &    2.9 mm      &       2.0 mm       &      1.6 mm           &     0.8 mm         &   0.6 mm         \\
+   Jewett Illus. (1853)          &    3.5 mm      &       2.4 mm       &      2.0 mm           &     1.0 mm         &   0.7 mm         \\
+   H-Osg. Illus. (1879)          &    3.5 mm      &       1.8 mm       &      1.6 mm           &     1.0 mm         &   0.6 mm         \\
+\end{tabular*}
+
+\begin{tabular*}{0.8\textwidth}{ l c c c c }
+\textbf{Encoding as Relative}    & Em as Thick    &  Thick as Medium   &   Medium as Thin      &   Thin as Hair    \\   
+   \textit{Era} 1851--52         &    NA          &     NA             &        NA             &         NA        \\
+   Jewett 2-vol (1852)           &                &                    &                       &                   \\
+   Jewett Pback. (1852)          &                &                    &                       &                   \\
+   Jewett Illus. (1853)          &                &                    &                       &                   \\
+   H-Osg. Illus. (1879)          &                &                    &                       &                   \\
+\end{tabular*}
+
+\begin{tabular*}{0.8\textwidth}{ l c c c c }
+\textbf{Encoding as Relative}    & Thick as Em    &  Medium as Thick   &   Thin as Medium      &   Hair as Thin   \\   
+   \textit{Era} 1851--52         &    NA          &     NA             &        NA             &         NA       \\
+   Jewett 2-vol (1852)           &                &                    &                       &                  \\
+   Jewett Pback. (1852)          &                &                    &                       &                  \\
+   Jewett Illus. (1853)          &                &                    &                       &                  \\
+   H-Osg. Illus. (1879)          &                &                    &                       &                  \\
+\end{tabular*}
+
+
+
+
+\renewcommand\arraystretch{1.5}
+
+\subsection*{Em dashes and Em Quads}
+
+\begin{tabular*}{0.8\textwidth}{ l c c p{3.5in} }
+ Description   &     CASE and XML               &    Width (mm)      & Edition               \\
+ Em space      &   \texttt{\textbackslash quad} &                    & \textit{Era} 1851--52 \\
+ or Em Quad    &   \texttt{\&\#0x2003;}         &     3.5 mm         & Jewett 2-vol (1852)   \\
+               &                                &     3.0 mm         & Jewett Pback. (1852)  \\
+               &                                &     3.5 mm         & Jewett Illus. (1853)  \\
+               &                                &     3.6 mm         & H-Osg. Illus. (1879)  \\
+   &  &  &  \\
+ 2-em quad       &   \texttt{\textbackslash qquad}    &                    & \textit{Era} 1851--52 \\
+               &    \texttt{\&\#0x2003;}        &                    & Jewett 2-vol (1852)   \\
+               &                                &                    & Jewett Pback. (1852)  \\
+               &                                &                    & Jewett Illus. (1853)  \\
+               &                                &                    & H-Osg. Illus. (1879)  \\
+   &  &  &  \\
+ Em dash       &  \texttt{\_} (underscore)      &                    & \textit{Era} 1851--52 \\
+               &  \texttt{\&\#x2014;}           &     3.5 mm         & Jewett 2-vol (1852)   \\
+               &  \texttt{\&mdash;}             &     3.0 mm         & Jewett Pback. (1852)  \\
+               &                                &     3.6 mm         & Jewett Illus. (1853)  \\
+               &                                &     3.5 mm         & H-Osg. Illus. (1879)  \\
+   &  &  &  \\
+ 2-em dash     &   \texttt{\_\_} (2 underscores) &                   & \textit{Era} 1851--52 \\
+               &  \texttt{\&\#x2014;\&\#x2014;} &     7.2 mm         & Jewett 2-vol (1852)   \\
+               &  \texttt{\&mdash;\&mdash;}     &     5.7 mm         & Jewett Pback. (1852)  \\
+               &                                &     7.0 mm         & Jewett Illus. (1853)  \\
+               &                                &     6.8 mm         & H-Osg. Illus. (1879)  \\
+   &  &  &  \\
+
+ 3-em dash  &  \texttt{\textbackslash hrule3em}        &                 & \textit{Era} 1851--52 \\
+            &  \texttt{\textbackslash hrule3em}  &       10.5 mm         & Jewett 2-vol (1852)   \\
+            &  \texttt{TBD}                     &           NA         & Jewett Pback. (1852)  \\
+            &                                    &           NA         & Jewett Illus. (1853)  \\
+            &                                                NA         & H-Osg. Illus. (1879)  \\
+   &  &  &  \\
+
+
+
+\end{tabular*}
+
+\subsection*{Section and Chapter Divider Dashes}
+
+
+\begin{tabular*}{0.8\textwidth}{ l c c p{3.5in} }
+
+5-em dash  &  \texttt{\textbackslash hrule 5em}       &                & \textit{Era} 1851--52 \\
+            &  \texttt{\textbackslash hrule 5em}  &       17 mm         & Jewett 2-vol (1852)   \\
+            &  \texttt{\textbackslash hrule 5em}    &     15 mm         & Jewett Pback. (1852)  \\
+            &                                    &           NA         & Jewett Illus. (1853)  \\
+            &                                                NA         & H-Osg. Illus. (1879)  \\
+   &  &  &  \\
+
+6-em dash  &  \texttt{\_\_\_}                    &       TBD              & \textit{Era} 1851--52 \\
+            &  \texttt{\textbackslash hrule 6em}  &       TBD              & Jewett 2-vol (1852)   \\
+            &  \texttt{\textbackslash hrule 6em}   &      18 mm         & Jewett Pback. (1852)  \\
+            &                                    &           NA         & Jewett Illus. (1853)  \\
+            &                                                NA         & H-Osg. Illus. (1879)  \\
+   &  &  &  \\
+
+
+8-em dash  &  \texttt{\_\_\_}                    &       TBD              & \textit{Era} 1851--52 \\
+            &  \texttt{\textbackslash hrule 8em}  &       TBD              & Jewett 2-vol (1852)   \\
+            &  \texttt{\textbackslash hrule 8em}   &      28 mm         & Jewett Pback. (1852)  \\
+            &                                    &           NA         & Jewett Illus. (1853)  \\
+            &                                                NA         & H-Osg. Illus. (1879)  \\
+   &  &  &  \\
+\end{tabular*}
+
+
+
+\end{document}

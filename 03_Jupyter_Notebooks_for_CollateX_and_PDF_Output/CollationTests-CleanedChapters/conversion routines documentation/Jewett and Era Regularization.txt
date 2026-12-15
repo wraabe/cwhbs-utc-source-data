@@ -1,0 +1,19 @@
+Types of Era Regularization:
+ - Remove heading matter
+
+
+Types of Jewett & Era Regularization
+ - Insignificant line-end hyphens are removed
+ - Possibly significant line-end hyphens are noted by percent sign
+ - If would be ligature is split at line-end, formerly separate characters encoded as a ligature when normalized.
+
+
+Current Process
+
+Reg. Expr. Find:
+(_)\r\n([[:alpha:]]{1,6})\s
+
+Replace with:
+$1$2\r\n
+
+Purpose: Eliminate line-end spaces in collation, after em dashes.

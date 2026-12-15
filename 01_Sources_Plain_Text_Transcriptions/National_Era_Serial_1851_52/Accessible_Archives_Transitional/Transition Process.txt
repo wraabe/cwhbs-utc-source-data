@@ -1,0 +1,58 @@
+
+From the Accessible Archives CD source file, each chapter of Uncle Tom's Cabin was extracted. The proprietary-style CD encoding was updated to PC-CASE-compatible encoding.
+
+
+Step 1 (First Automated Clean-Up):
+
+FIND					REPLACE				REASON
+.[space][space]		.[space]    			So can find em dashes.
+![space][space]		![space]    			Because em dashes almost never following exclamation
+?[space][space]		?[space]    			points or question marks. 
+
+<TB>"				[space][space][space]``	CASE start para and ldquo
+"<CR>				"{l					CASE rdquo and end para 
+.<CR>				.{l					CASE period and end para 
+?<CR>				?{l					CASE ques and end para 
+<TB>					[space][space][space]	CASE start para
+<IT+>				{i					CASE Open Italics
+<HR>^p<JU:LF><IT->		}^p					CASE Close Chapter Head Italics (removing AA encoding)
+[space]-[space]		_ (underscore)			Replace AA [space]-[space] em dash with CASE _ em dash
+<IT->				}					CASE close italics, etc.
+
+General:
+Clean-Up So Title Header so Consistent (always proof) 
+For end italics, clean up various encodings for line ends and punctuation marks (before, after, etc.)
+
+
+Step 2 (General Clean-Up):
+ - Manually enter prose line breaks and end-of-line hyphens
+ - Review and correct while entering based on UMI microfilm.
+
+
+
+Step 3 Encode Ligatures
+
+Note: Cannot do ligatures during automated clean-up because absence of end-of-line means some would be counted as ligatures when not ligatures in text. That is, in AA text, all would be converted to ligatures because AA ignores end-of-line hyphenation. Any would-be ligature broken by line break is NOT a ligature. 
+
+
+5-step process
+FIND:			REPLACE:
+
+1) ffi			*f*f*i*l*i*g*  (see step 5)
+	
+2) ffl			*f*f*l*l*i*g*  (see step 6)
+
+NOTE: Steps 1 and 2 required so "fi" and "fl" inside 3-letter ligature not converted twice.
+
+3) fi			fi[filig]
+
+4) fl			fl[fllig]
+
+5) *f*f*i*l*i*g*	ffi[ffilig]
+
+6) *f*f*l*l*i*g*	ffl[ffllig]
+
+
+
+
+

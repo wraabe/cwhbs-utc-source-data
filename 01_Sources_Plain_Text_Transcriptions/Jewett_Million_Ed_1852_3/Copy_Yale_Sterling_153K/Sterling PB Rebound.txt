@@ -1,0 +1,39 @@
+
+Note: Upon notifying Beinecke archivists that Sterling open-stacks copy (below) an earlier printing, they said they would transfer to Beinecke Collection.
+
+
+==========
+Paperback Edition:
+==========
+
+
+Uncle Tom's cabin, or, Life among the lowly. By Harriet Beecher Stowe ...
+000 	00692cam a22002051 450
+001 	5623222
+005 	20020514200231.0
+008 	860311s1852 mau 00011 eng d
+035 	__ |9 PBW5874YL
+040 	__ |a CtY-BR |c CtY-BR
+100 	1_ |a Stowe, Harriet Beecher, |d 1811-1896.
+240 	10 |a Uncle Tom’s cabin
+245 	00 |a Uncle Tom’s cabin, or, Life among the lowly. |c By Harriet Beecher Stowe ...
+250 	__ |a 153,000 copies, - 306,000 volumes.
+260 	0_ |a Boston, |b J.P. Jewett & company; |a Cleveland, O., |b Jewett, Proctor & Worthington, |c 1852.
+300 	__ |a 2 v. |c 20 cm.
+500 	__ |a In double columns.
+650 	_0 |a Slavery |z United States |v Fiction.
+740 	01 |a Life among the lowly.
+928 	__ |a AC031197
+
+Location: 	SML, Stacks, Yale Classification
+Call Number: 	Ix St78 852c
+Status: 	Not Checked Out
+
+Subjects (Library of Congress): 	Slavery --United States --Fiction.
+Database: 	Yale University Library
+
+
+Rebound in 20th C., heavily used,
+water stains on bottom
+all pages present, including advertisements. Covers razored off, still visible.
+Advertisements of back cover

@@ -1,0 +1,374 @@
+<!--<pb xml:id="p218"/> -->
+<!--<p id="0">--><s id="0">CHAPTER XVII.<lb/><hi rend="smallcaps">the</hi> <hi rend="smallcaps">freeman's</hi> <hi rend="smallcaps">defence.</hi>~</s><!--</p>-->
+<!--{#}-->
+<!--<p id="1">--><s id="1">[T]HERE was a gentle bustle at the Quaker house, as the afternoon drew to a close.~</s>
+<s id="2">Rachel Halliday moved quietly to and fro, collecting from her household stores such needments as could be arranged in the smallest compass, for the wanderers who were to go forth that night.~</s>
+<s id="3">The afternoon shadows stretched eastward, and the round red sun stood thoughtfully on the horizon, and his beams shone yellow and calm into the little bedroom where George and his wife were sitting.~</s>
+<s id="4">He was sitting with his child on his knee, and his wife's hand in his.~</s>
+<s id="5">Both looked thoughtful and serious, and traces of tears were on their cheeks.~</s><!--</p>-->
+<!--<p id="2">--><s id="6">“Yes, Eliza,” said George, “I know all you say is true.~</s>
+<s id="7">You are a good child,—a great deal better than I am; and I will try to do as you say.~</s>
+<s id="8">I'll try to act worthy of a free man.~</s>
+<s id="9">I'll try to feel like a Christian.~</s>
+<s id="10">God Almighty knows that I've meant to do well,—tried hard to do well,—when everything has been against me; and now I'll forget all the past, and put away every hard and bitter feeling, and read my Bible, and learn to be a good man.”~</s><!--</p>-->
+<!--<p id="3">--><s id="11">“And when we get to Canada,” said Eliza, “I can help you.~</s>
+<s id="12">I can do dress-making very well; and I understand fine washing and ironing; and between us we can find something to live on.”~</s><!--</p>-->
+<!--<p id="4">--><s id="13">“Yes, Eliza, so long as we have each other and our boy.~</s>
+<s id="14">O, Eliza, if these people only knew what a blessing it is for a man to feel that his wife and child belong to <hi rend="italic">him!</hi> I've often wondered to see men that could call their wives and children <hi rend="italic">their</hi> <hi rend="italic">own</hi> fretting and worrying about anything else.~</s>
+<s id="15">Why, I feel rich and strong, though we have nothing but our bare hands.~</s>
+<s id="16">I feel as if I could scarcely ask God for any more.~</s>
+<s id="17">Yes, though I've worked hard every day, till I am twenty-five<!--<pb xml:id="p219"/> --> years old, and have not a cent of money, nor a roof to cover me, nor a spot of land to call my own, yet, if they will only let me alone now, I will be satisfied,—thankful; I will work, and send back the money for you and my boy.~</s>
+<s id="18">As to my old master, he has been paid five times over for all he ever spent for me.~</s>
+<s id="19">I don't owe him anything.”~</s><!--</p>-->
+<!--<p id="5">--><s id="20">“But yet we are not quite out of danger,” said Eliza; “we are not yet in Canada.”~</s><!--</p>-->
+<!--<p id="6">--><s id="21">“True,” said George, “but it seems as if I smelt the free air, and it makes me strong.”~</s><!--</p>-->
+<!--<p id="7">--><s id="22">At this moment, voices were heard in the outer apartment, in earnest conversation, and very soon a rap was heard on the door.~</s>
+<s id="23">Eliza started and opened it.~</s><!--</p>-->
+<!--<p id="8">--><s id="24">Simeon Halliday was there, and with him a Quaker brother, whom he introduced as Phineas Fletcher.~</s>
+<s id="25">Phineas was tall and lathy, red-haired, with an expression of great acuteness and shrewdness in his face.~</s>
+<s id="26">He had not the placid, quiet, unworldly air of Simeon Halliday; on the contrary, a particularly wide-awake and <hi rend="italic">au</hi> <hi rend="italic">fait</hi> appearance, like a man who<!--<pb xml:id="p220"/> --> rather prides himself on knowing what he is about, and keeping a bright lookout ahead; peculiarities which sorted rather oddly with his broad brim and formal phraseology.~</s><!--</p>-->
+<!--<p id="9">--><s id="27">“Our friend Phineas hath discovered something of importance to the interests of thee and thy party, George,” said Simeon; “it were well for thee to hear it.”~</s><!--</p>-->
+<!--<p id="10">--><s id="28">“That I have,” said Phineas, “and it shows the use of a man's always sleeping with one ear open, in certain places, as I've always said.~</s>
+<s id="29">Last night I stopped at a little lone tavern, back on the road.~</s>
+<s id="30">Thee remembers the place, Simeon, where we sold some apples, last year, to that fat woman, with the great ear-rings.~</s>
+<s id="31">Well, I was tired with hard driving; and, after my supper, I stretched myself down on a pile of bags in the corner, and pulled a buffalo over me, to wait till my bed was ready; and what does I do, but get fast asleep.”~</s><!--</p>-->
+<!--<p id="11">--><s id="32">“With one ear open, Phineas?” said Simeon, quietly.~</s><!--</p>-->
+<!--<p id="12">--><s id="33">“No; I slept, ears and all, for an hour or two, for I was pretty well tired; but when I came to myself a little, I found that there were some men in the room, sitting round a table, drinking and talking; and I thought, before I made much muster, I'd just see what they were up to, especially as I heard them say something about the Quakers.~</s>
+<s id="34">‘So,‘ says one, ‘they are up in the Quaker settlement, no doubt,‘ says he.~</s>
+<s id="35">Then I listened with both ears, and I found that they were talking about this very party.~</s>
+<s id="36">So I lay and heard them lay off all their plans.~</s>
+<s id="37">This young man, they said, was to be sent back to Kentucky, to his master, who was going to make an example of him, to keep all niggers from running away; and his wife two of them were going to run down to New Orleans to sell, on their own account, and they calculated to get sixteen or eighteen hundred dollars for her; and the child, they said, was going to a trader, who had bought him; and then there was the boy, Jim, and his mother, they were to go back to their masters in Kentucky.~</s>
+<s id="38">They said that there were two constables, in a town a little piece ahead, who would go in with 'em to get 'em taken up, and the young woman was to be taken before a judge; and one of the fellows, who is small and smooth-spoken, was to swear to her for his property, and get her delivered over to him to take south.~</s>
+<s id="39">They've got a right notion of the track we are going to-night; and they'll be down after us, six or eight strong.~</s>
+<s id="40">So, now, what's to be done?”~</s><!--</p>-->
+<!--<p id="13">--><s id="41">The group that stood in various attitudes, after this communication,<!--<pb xml:id="p221"/> --> were worthy of a painter.~</s>
+<s id="42">Rachel Halliday, who had taken her hands out of a batch of biscuit, to hear the news, stood with them upraised and floury, and with a face of the deepest concern.~</s>
+<s id="43">Simeon looked profoundly thoughtful; Eliza had thrown her arms around her husband, and was looking up to him.~</s>
+<s id="44">George stood with clenched hands and glowing eyes, and looking as any other man might look, whose wife was to be sold at auction, and son sent to a trader, all under the shelter of a Christian nation's laws.~</s><!--</p>-->
+<!--<p id="14">--><s id="45">“What <hi rend="italic">shall</hi> we do, George?” said Eliza, faintly.~</s><!--</p>-->
+<!--<p id="15">--><s id="46">“I know what <hi rend="italic">I</hi> shall do,” said George, as he stepped into the little room, and began examining his pistols.~</s><!--</p>-->
+<!--<p id="16">--><s id="47">“Ay, ay,” said Phineas, nodding his head to Simeon; “thou seest, Simeon, how it will work.”~</s><!--</p>-->
+<!--<p id="17">--><s id="48">“I see,” said Simeon, sighing; “I pray it come not to that.”~</s><!--</p>-->
+<!--<p id="18">--><s id="49">“I don't want to involve any one with or for me,” said George.~</s>
+<s id="50">“If you will lend me your vehicle and direct me, I will drive alone to the next stand.~</s>
+<s id="51">Jim is a giant in strength, and brave as death and despair, and so am I.”~</s><!--</p>-->
+<!--<p id="19">--><s id="52">“Ah, well, friend,” said Phineas, “but thee'll need a driver, for all that.~</s>
+<s id="53">Thee's quite welcome to do all the fighting, thee knows; but I know a thing or two about the road, that thee doesn't.”~</s><!--</p>-->
+<!--<p id="20">--><s id="54">“But I don't want to involve you,” said George.~</s><!--</p>-->
+<!--<p id="21">--><s id="55">“Involve,” said Phineas, with a curious and keen expression of face.~</s>
+<s id="56">“When thee does involve me, please to let me know.”~</s><!--</p>-->
+<!--<p id="22">--><s id="57">“Phineas is a wise and skilful man,” said Simeon.~</s>
+<s id="58">“Thee does well, George, to abide by his judgment; and,” he added, laying his hand kindly on George's shoulder, and pointing to the pistols, “be not over hasty with these,—young blood is hot.”~</s><!--</p>-->
+<!--<p id="23">--><s id="59">“I will attack no man,” said George.~</s>
+<s id="60">“All I ask of this country is to be let alone, and I will go out peaceably; but,"—he paused, and his brow darkened and his face worked,—</s>
+<s id="61">“I've had a sister sold in that New Orleans market.~</s>
+<s id="62">I know what they are sold for; and am I going to stand by and see them take my wife and sell her, when God has given me a pair of strong arms to defend her?~</s>
+<s id="63">No; God help me!~</s>
+<s id="64">I'll fight to the last breath, before they shall take my wife and son.~</s>
+<s id="65">Can you blame me?”~</s><!--</p>-->
+<!--<pb xml:id="p222"/> -->
+<!--<p id="24">--><s id="66">“Mortal man cannot blame thee, George.~</s>
+<s id="67">Flesh and blood could not do otherwise,” said Simeon.~</s>
+<s id="68">“Woe unto the world because of offences, but woe unto them through whom the offence cometh.”~</s><!--</p>-->
+<!--<p id="25">--><s id="69">“Would not even you, sir, do the same, in my place?”~</s><!--</p>-->
+<!--<p id="26">--><s id="70">“I pray that I be not tried,” said Simeon; “the flesh is weak.”~</s><!--</p>-->
+<!--<p id="27">--><s id="71">“I think my flesh would be pretty tolerable strong, in such a case,” said Phineas, stretching out a pair of arms like the sails of a windmill.~</s>
+<s id="72">“I an't sure, friend George, that I shouldn't hold a fellow for thee, if thee had any accounts to settle with him.”~</s><!--</p>-->
+<!--<p id="28">--><s id="73">“If man should <hi rend="italic">ever</hi> resist evil,” said Simeon, “then George should feel free to do it now: but the leaders of our people taught a more excellent way; for the wrath of man worketh not the righteousness of God; but it goes sorely against the corrupt will of man, and none can receive it save they to whom it is given.~</s>
+<s id="74">Let us pray the Lord that we be not tempted.”~</s><!--</p>-->
+<!--<p id="29">--><s id="75">“And so <hi rend="italic">I</hi> do,” said Phineas; “but if we are tempted too much,—why, let them look out, that's all.”~</s><!--</p>-->
+<!--<p id="30">--><s id="76">“It's quite plain thee wasn't born a Friend,” said Simeon, smiling.~</s>
+<s id="77">“The old nature hath its way in thee pretty strong as yet.”~</s><!--</p>-->
+<!--<p id="31">--><s id="78">To tell the truth, Phineas had been a hearty, two-fisted backwoodsman, a vigorous hunter, and a dead shot at a buck; but, having wooed a pretty Quakeress, had been moved by the power of her charms to join the society in his neighborhood, and though he was an honest, sober, and efficient member, and nothing particular could be alleged against him, yet the more spiritual among them could not but discern an exceeding lack of savor in his developments.~</s><!--</p>-->
+<!--<p id="32">--><s id="79">“Friend Phineas will ever have ways of his own,” said Rachel Halliday, smiling; “but we all think that his heart is in the right place, after all.”~</s><!--</p>-->
+<!--<p id="33">--><s id="80">“Well,” said George, “isn't it best that we hasten our flight?”~</s><!--</p>-->
+<!--<p id="34">--><s id="81">“I got up at four o'clock, and came on with all speed, full two or three hours ahead of them, if they start at the time they planned.~</s>
+<s id="82">It isn't safe to start till dark, at any rate; for there are some evil persons in the villages ahead, that might be disposed to meddle with us, if they saw our wagon, and that would delay us more than the waiting; but in two hours<!--<pb xml:id="p223"/> --> I think we may venture.~</s>
+<s id="83">I will go over to Michael Cross, and engage him to come behind on his swift nag, and keep a bright lookout on the road, and warn us if any company of men come on.~</s>
+<s id="84">Michael keeps a horse that can soon get ahead of most other horses; and he could shoot ahead and let us know, if there were any danger.~</s>
+<s id="85">I am going out now to warn Jim and the old woman to be in readiness, and to see about the horse.~</s>
+<s id="86">We have a pretty fair start, and stand a good chance to get to the stand before they can come up with us.~</s>
+<s id="87">So, have good courage, friend George; this isn't the first ugly scrape that I've been in with thy people,” said Phineas, as he closed the door.~</s><!--</p>-->
+<!--<p id="35">--><s id="88">“Phineas is pretty shrewd,” said Simeon.~</s>
+<s id="89">“He will do the best that can be done for thee, George.”~</s><!--</p>-->
+<!--<p id="36">--><s id="90">“All I am sorry for,” said George, “is the risk to you.”~</s><!--</p>-->
+<!--<p id="37">--><s id="91">“Thee'll much oblige us, friend George, to say no more about that.~</s>
+<s id="92">What we do we are conscience bound to do; we can do no other way.~</s>
+<s id="93">And now, mother,” said he, turning to Rachel, “hurry thy preparations for these friends, for we must not send them away fasting.”~</s><!--</p>-->
+<!--<p id="38">--><s id="94">And while Rachel and her children were busy making corn-cake, and cooking ham and chicken, and hurrying on the <hi rend="italic">et</hi> <hi rend="italic">ceteras</hi> of the evening meal, George and his wife sat in their little room, with their arms folded about each other, in such talk as husband and wife have when they know that a few hours may part them forever.~</s><!--</p>-->
+<!--<p id="39">--><s id="95">“Eliza,” said George, “people that have friends, and houses, and lands, and money, and all those things, <hi rend="italic">can't</hi> love as we do, who have nothing but each other.~</s>
+<s id="96">Till I knew you, Eliza, no creature ever had loved me, but my poor, heart-broken mother and sister.~</s>
+<s id="97">I saw poor Emily that morning the trader carried her off.~</s>
+<s id="98">She came to the corner where I was lying asleep, and said, ‘Poor George, your last friend is going.~</s>
+<s id="99">What will become of you, poor boy?‘~</s>
+<s id="100">And I got up and threw my arms round her, and cried and sobbed, and she cried too; and those were the last kind words I got for ten long years; and my heart all withered up, and felt as dry as ashes, till I met you.~</s>
+<s id="101">And your loving me,—why, it was almost like raising one from the dead!~</s>
+<s id="102">I've been a new man ever since!~</s>
+<s id="103">And now, Eliza, I'll give my last drop of blood, but they <hi rend="italic">shall</hi> <hi rend="italic">not</hi> take you from me.~</s>
+<s id="104">Whoever gets you must walk over my dead body.”~</s><!--</p>-->
+<!--<pb xml:id="p224"/> -->
+<!--<p id="40">--><s id="105">“O Lord, have mercy!” said Eliza, sobbing.~</s>
+<s id="106">“If he will only let us get out of this country together, that is all we ask.”~</s><!--</p>-->
+<!--<p id="41">--><s id="107">“Is God on their side?” said George, speaking less to his wife than pouring out his own bitter thoughts.~</s>
+<s id="108">“Does he see all they do?~</s>
+<s id="109">Why does he let such things happen?~</s>
+<s id="110">And they tell us that the Bible is on their side; certainly all the power is.~</s>
+<s id="111">They are rich, and healthy, and happy; they are members of churches, expecting to go to heaven; and they get along so easy in the world, and have it all their own way; and poor, honest, faithful Christians—Christians as good or better than they—are lying in the very dust under their feet.~</s>
+<s id="112">They buy 'em and sell 'em, and make trade of their heart's blood, and groans and tears,—and God <hi rend="italic">lets</hi> them.”~</s><!--</p>-->
+<!--<p id="42">--><s id="113">“Friend George,” said Simeon, from the kitchen, “listen to this Psalm; it may do thee good.”~</s><!--</p>-->
+<!--<p id="43">--><s id="114">George drew his seat near the door, and Eliza, wiping her tears, came forward also to listen, while Simeon read as follows:—~</s><!--</p>-->
+<!--<p id="44">--><s id="115">“‘But as for me, my feet were almost gone; my steps had wellnigh slipped.~</s>
+<s id="116">For I was envious of the foolish, when I saw the prosperity of the wicked.~</s>
+<s id="117">They are not in trouble like other men, neither are they plagued like other men.~</s>
+<s id="118">Therefore, pride compasseth them as a chain; violence covereth them as a garment.~</s>
+<s id="119">Their eyes stand out with fatness; they have more than heart could wish.~</s>
+<s id="120">They are corrupt, and speak wickedly concerning oppression; they speak loftily.~</s>
+<s id="121">Therefore his people return, and the waters of a full cup are wrung out to them, and they say, How doth God know? and is there knowledge in the Most High?‘~</s>
+<!--<!--<p id="45"/>--><s id="122">-->Is not that the way thee feels, George?”~</s><!--</p>-->
+<!--<p id="46">--><s id="123">“It is so, indeed,” said George,—“as well as I could have written it myself.”~</s><!--</p>-->
+<!--<p id="47">--><s id="124">“Then, hear,” said Simeon: “‘When I thought to know this, it was too painful for me until I went unto the sanctuary of God.~</s>
+<s id="125">Then understood I their end.~</s>
+<s id="126">Surely thou didst set them in slippery places, thou castedst them down to destruction.~</s>
+<s id="127">As a dream when one awaketh, so, O Lord, when thou awakest, thou shalt despise their image.~</s>
+<s id="128">Nevertheless, I am continually with thee; thou hast holden me by my right hand.~</s>
+<s id="129">Thou shalt guide me by thy counsel, and afterwards receive me to glory.~</s>
+<s id="130">It is good for me to draw near unto God.~</s>
+<s id="131">I have put my trust in the Lord God.‘”~</s><!--</p>-->
+<!--<pb xml:id="p225"/> -->
+<!--<p id="48">--><s id="132">The words of holy trust, breathed by the friendly old man, stole like sacred music over the harassed and chafed spirit of George; and after he ceased, he sat with a gentle and subdued expression on his fine features.~</s><!--</p>-->
+<!--<p id="49">--><s id="133">“If this world were all, George,” said Simeon, “thee might, indeed, ask, Where is the Lord?~</s>
+<s id="134">But it is often those who have least of all in this life whom he chooseth for the kingdom.~</s>
+<s id="135">Put thy trust in him, and, no matter what befalls thee here, he will make all right hereafter.”~</s><!--</p>-->
+<!--<p id="50">--><s id="136">If these words had been spoken by some easy, self-indulgent exhorter, from whose mouth they might have come merely as pious and rhetorical flourish, proper to be used to people in distress, perhaps they might not have had much effect; but coming from one who daily and calmly risked fine and imprisonment for the cause of God and man, they had a weight that could not but be felt, and both the poor, desolate fugitives found calmness and strength breathing into them from it.~</s><!--</p>-->
+<!--<p id="51">--><s id="137">And now Rachel took Eliza's hand kindly, and led the way to the supper-table.~</s>
+<s id="138">As they were sitting down, a light tap sounded at the door, and Ruth entered.~</s><!--</p>-->
+<!--<p id="52">--><s id="139">“I just ran in,” she said, “with these little stockings for the boy,—three pair, nice, warm woollen ones.~</s>
+<s id="140">It will be so cold, thee knows, in Canada.~</s>
+<s id="141">Does thee keep up good courage, Eliza?” she added, tripping round to Eliza's side of the table, and shaking her warmly by the hand, and slipping a seed-cake into Harry's hand.~</s>
+<s id="142">“I brought a little parcel of these for him,” she said, tugging at her pocket to get out the package.~</s>
+<s id="143">“Children, thee knows, will always be eating.”~</s><!--</p>-->
+<!--<p id="53">--><s id="144">“O, thank you; you are too kind,” said Eliza.~</s><!--</p>-->
+<!--<p id="54">--><s id="145">“Come, Ruth, sit down to supper,” said Rachel.~</s><!--</p>-->
+<!--<p id="55">--><s id="146">“I couldn't, any way.~</s>
+<s id="147">I left John with the baby, and some biscuits in the oven; and I can't stay a moment, else John will burn up all the biscuits, and give the baby all the sugar in the bowl.~</s>
+<s id="148">That's the way he does,” said the little Quakeress, laughing.~</s>
+<s id="149">“So, good by, Eliza; good by, George; the Lord grant thee a safe journey”; and, with a few tripping steps, Ruth was out of the apartment.~</s><!--</p>-->
+<!--<p id="56">--><s id="150">A little while after supper, a large covered wagon drew up before the door; the night was clear starlight; and Phineas jumped briskly down from his seat to arrange his passengers.~</s>
+<s id="151">George walked out of the door, with his child on one arm and his wife on the other.~</s>
+<s id="152">His step was firm, his face settled and resolute.~</s>
+<s id="153">Rachel and Simeon came out after them.~</s><!--</p>-->
+<!--<pb xml:id="p226"/> -->
+<!--<p id="57">--><s id="154">“You get out, a moment,” said Phineas to those inside, “and let me fix the back of the wagon, there, for the women-folks and the boy.”~</s><!--</p>-->
+<!--<p id="58">--><s id="155">“Here are the two buffaloes,” said Rachel.~</s>
+<s id="156">“Make the seats as comfortable as may be; it's hard riding all night.”~</s><!--</p>-->
+<!--<p id="59">--><s id="157">Jim came out first, and carefully assisted out his old mother, who clung to his arm, and looked anxiously about, as if she expected the pursuer every moment.~</s><!--</p>-->
+<!--<p id="60">--><s id="158">“Jim, are your pistols all in order?” said George, in a low, firm voice.~</s><!--</p>-->
+<!--<p id="61">--><s id="159">“Yes, indeed,” said Jim.~</s><!--</p>-->
+<!--<p id="62">--><s id="160">“And you've no doubt what you shall do, if they come?”~</s><!--</p>-->
+<!--<p id="63">--><s id="161">“I rather think I haven't,” said Jim, throwing open his broad chest, and taking a deep breath.~</s>
+<s id="162">“Do you think I'll let them get mother again?”~</s><!--</p>-->
+<!--<p id="64">--><s id="163">During this brief colloquy, Eliza had been taking her leave of her kind friend, Rachel, and was handed into the carriage by Simeon, and, creeping into the back part with her boy, sat down among the buffalo-skins.~</s>
+<s id="164">The old woman was next handed in and seated, and George and Jim placed on a rough board seat front of them, and Phineas mounted in front.~</s><!--</p>-->
+<!--<p id="65">--><s id="165">“Farewell, my friends,” said Simeon, from without.~</s><!--</p>-->
+<!--<p id="66">--><s id="166">“God bless you!” answered all from within.~</s><!--</p>-->
+<!--<p id="67">--><s id="167">And the wagon drove off, rattling and jolting over the frozen road.~</s><!--</p>-->
+<!--<p id="68">--><s id="168">There was no opportunity for conversation, on account of the roughness of the way and the noise of the wheels.~</s>
+<s id="169">The vehicle, therefore, rumbled on, through long, dark stretches of woodland,—over wide, dreary plains,—up hills, and down valleys,—and on, on, on they jogged, hour after hour.~</s>
+<s id="170">The child soon fell asleep, and lay heavily in his mother's lap.~</s>
+<s id="171">The poor, frightened old woman at last forgot her fears; and even Eliza, as the night waned, found all her anxieties insufficient to keep her eyes from closing.~</s>
+<s id="172">Phineas seemed, on the whole, the briskest of the company, and beguiled his long drive with whistling certain very unquaker-like songs, as he went on.~</s><!--</p>-->
+<!--<p id="69">--><s id="173">But about three o'clock George's ear caught the hasty and decided click of a horse's hoof coming behind them at some distance, and jogged Phineas by the elbow.~</s>
+<s id="174">Phineas pulled up his horses, and listened.~</s><!--</p>-->
+<!--<p id="70">--><s id="175">“That must be Michael,” he said;~</s>
+<s id="176">“I think I know the sound of his gallop”; and he rose up and stretched his head anxiously back over the road.~</s><!--</p>-->
+<!--<pb xml:id="p227"/> -->
+<!--<p id="71">--><s id="177">A man riding in hot haste was now dimly descried at the top of a distant hill.~</s><!--</p>-->
+<!--<p id="72">--><s id="178">“There he is, I do believe!” said Phineas.~</s>
+<s id="179">George and Jim both sprang out of the wagon, before they knew what they were doing.~</s>
+<s id="180">All stood intensely silent, with their faces turned towards the expected messenger.~</s>
+<s id="181">On he came. Now he went down into a valley, where they could not see him; but they heard the sharp, hasty tramp, rising nearer and nearer; at last they saw him emerge on the top of an eminence, within hail.~</s><!--</p>-->
+<!--<p id="73">--><s id="182">“Yes, that's Michael!” said Phineas; and, raising his voice, “Halloa, there, Michael!”~</s><!--</p>-->
+<!--<p id="74">--><s id="183">“Phineas! is that thee?”~</s><!--</p>-->
+<!--<p id="75">--><s id="184">“Yes; what news—they coming?”~</s><!--</p>-->
+<!--<p id="76">--><s id="185">“Right on behind, eight or ten of them, hot with brandy, swearing and foaming like so many wolves.”~</s><!--</p>-->
+<!--<p id="77">--><s id="186">And, just as he spoke, a breeze brought the faint sound of galloping horsemen towards them.~</s><!--</p>-->
+<!--<p id="78">--><s id="187">“In with you,—quick, boys, <hi rend="italic">in!</hi>” said Phineas.~</s>
+<s id="188">“If you must fight, wait till I get you a piece ahead.”~</s>
+<s id="189">And, with the word, both jumped in, and Phineas lashed the horses to a run, the horseman keeping close beside them. The wagon rattled, jumped, almost flew, over the frozen ground; but plainer, and still plainer, came the noise of pursuing horsemen behind.~</s>
+<s id="190">The women heard it, and, looking anxiously out, saw, far in the rear, on the brow of a distant hill, a party of men looming up against the red-streaked sky of early dawn.~</s>
+<s id="191">Another hill, and their pursuers had evidently caught sight of their wagon, whose white cloth-covered top made it conspicuous at some distance, and a loud yell of brutal triumph came forward on the wind.~</s>
+<s id="192">Eliza sickened, and strained her child closer to her bosom; the old woman prayed and groaned, and George and Jim clenched their pistols with the grasp of despair.~</s>
+<s id="193">The pursuers gained on them fast; the carriage made a sudden turn, and brought them near a ledge of a steep overhanging rock, that rose in an isolated ridge or clump in a large lot, which was, all around it, quite clear and smooth.~</s>
+<s id="194">This isolated pile, or range of rocks, rose up black and heavy against the brightening sky, and seemed to promise shelter and concealment.~</s>
+<s id="195">It was a place well known to Phineas, who had been familiar with the spot in his hunting days; and it was to gain this point he had been racing his horses.~</s><!--</p>-->
+<!--<p id="79">--><s id="196">“Now for it!” said he, suddenly checking his horses, and<!--<pb xml:id="p228"/> --> springing from his seat to the ground.~</s>
+<s id="197">“Out with you, in a twinkling, every one, and up into these rocks with me.~</s>
+<s id="198">Michael, thee tie thy horse to the wagon, and drive ahead to Amariah's, and get him and his boys to come back and talk to these fellows.”~</s><!--</p>-->
+<!--<p id="80">--><s id="199">In a twinkling they were all out of the carriage.~</s><!--</p>-->
+<!--<p id="81">--><s id="200">“There,” said Phineas, catching up Harry, “you, each of you, see to the women; and run, <hi rend="italic">now</hi>, if you ever <hi rend="italic">did</hi> run!”~</s><!--</p>-->
+<!--<p id="82">--><s id="201">There needed no exhortation.~</s>
+<s id="202">Quicker than we can say it, the whole party were over the fence, making with all speed for the rocks, while Michael, throwing himself from his horse, and fastening the bridle to the wagon, began driving it rapidly away.~</s><!--</p>-->
+<!--<p id="83">--><s id="203">“Come ahead,” said Phineas, as they reached the rocks, and saw, in the mingled starlight and dawn, the traces of a rude but plainly marked footpath leading up among them; “this is one of our old hunting-dens.~</s>
+<s id="204">Come up!”~</s><!--</p>-->
+<!--<p id="84">--><s id="205">Phineas went before, springing up the rocks like a goat, with the boy in his arms.~</s>
+<s id="206">Jim came second, bearing his trembling old mother over his shoulder, and George and Eliza brought up the rear.~</s>
+<s id="207">The party of horsemen came up to the fence, and, with mingled shouts and oaths, were dismounting, to prepare to follow them.~</s>
+<s id="208">A few moments' scrambling brought them to the top of the ledge; the path then passed between a narrow defile, where only one could walk at a time, till suddenly they came to a rift or chasm more than a yard in breadth, and beyond which lay a pile of rocks, separate from the rest of the ledge, standing full thirty feet high, with its sides steep and perpendicular as those of a castle.~</s>
+<s id="209">Phineas easily leaped the chasm, and set down the boy on a smooth, flat platform of crisp white moss, that covered the top of the rock.~</s><!--</p>-->
+<!--<p id="85">--><s id="210">“Over with you!” he called; “spring, now, once, for your lives!” said he, as one after another sprang across.~</s>
+<s id="211">Several fragments of loose stone formed a kind of breastwork, which sheltered their position from the observation of those below.~</s><!--</p>-->
+<!--<p id="86">--><s id="212">“Well, here we all are,” said Phineas, peeping over the stone breastwork to watch the assailants, who were coming tumultuously up under the rocks.~</s>
+<s id="213">“Let 'em get us, if they can.~</s>
+<s id="214">Whoever comes here has to walk single file between those two rocks, in fair range of your pistols, boys, d'ye see?”~</s><!--</p>-->
+<!--<pb xml:id="p229"/> -->
+<!--<p id="87">--><s id="215">“I do see,” said George; “and now, as this matter is ours, let us take all the risk, and do all the fighting.”~</s><!--</p>-->
+<!--<p id="88">--><s id="216">“Thee's quite welcome to do the fighting, George,” said Phineas, chewing some checkerberry-leaves as he spoke; “but I may have the fun of looking on, I suppose.~</s>
+<s id="217">But see, these fellows are kinder debating down there, and looking up, like hens when they are going to fly up on to the roost.~</s>
+<s id="218">Hadn't thee better give 'em a word of advice, before they come up, just to tell 'em handsomely they'll be shot if they do?”~</s><!--</p>-->
+<!--<p id="89">--><s id="219">The party beneath, now more apparent in the light of the dawn, consisted of our old acquaintances, Tom Loker and Marks, with two constables, and a posse consisting of such rowdies at the last tavern as could be engaged by a little brandy to go and help the fun of trapping a set of niggers.~</s><!--</p>-->
+<!--<p id="90">--><s id="220">“Well, Tom, yer coons are farly treed,” said one.~</s><!--</p>-->
+<!--<p id="91">--><s id="221">“Yes, I see 'em go up right here,” said Tom; “and here's a path.~</s>
+<s id="222">I'm for going right up.~</s>
+<s id="223">They can't jump down in a hurry, and it won't take long to ferret 'em out.”~</s><!--</p>-->
+<!--<p id="92">--><s id="224">“But, Tom, they might fire at us from behind the rocks,” said Marks.~</s>
+<s id="225">“That would be ugly, you know.”~</s><!--</p>-->
+<!--<p id="93">--><s id="226">“Ugh!” said Tom, with a sneer.~</s>
+<s id="227">“Always for saving your skin, Marks!~</s>
+<s id="228">No danger! niggers are too plaguy scared!”~</s><!--</p>-->
+<!--<p id="94">--><s id="229">“I don't know why I <hi rend="italic">shouldn't</hi> save my skin,” said Marks.~</s>
+<s id="230">“It's the best I've got; and niggers <hi rend="italic">do</hi> fight like the devil, sometimes.”~</s><!--</p>-->
+<!--<p id="95">--><s id="231">At this moment, George appeared on the top of a rock above them, and, speaking in a calm, clear voice, said,—~</s><!--</p>-->
+<!--<p id="96">--><s id="232">“Gentlemen, who are you, down there, and what do you want?”~</s><!--</p>-->
+<!--<p id="97">--><s id="233">“We want a party of runaway niggers,” said Tom Loker.~</s>
+<s id="234">“One George Harris, and Eliza Harris, and their son, and Jim Selden, and an old woman.~</s>
+<s id="235">We've got the officers, here, and a warrant to take 'em; and we're going to have 'em, too.~</s>
+<s id="236">D'ye hear? An't you George Harris, that belongs to Mr. Harris, of Shelby county, Kentucky?”~</s><!--</p>-->
+<!--<p id="98">--><s id="237">“I am George Harris.~</s>
+<s id="238">A Mr. Harris, of Kentucky, did call me his property.~</s>
+<s id="239">But now I'm a free man, standing on God's free soil; and my wife and my child I claim as mine.~</s>
+<s id="240">Jim and his mother are here.~</s>
+<s id="241">We have arms to defend ourselves, and we mean to do it.~</s>
+<s id="242">You can come up, if you like; but the first one of you that comes within the range of our<!--<pb xml:id="p230"/> --> bullets is a dead man, and the next, and the next; and so on till the last.”~</s><!--</p>-->
+<!--<p id="99">--><s id="243">“O, come! come!” said a short, puffy man, stepping forward, and blowing his nose as he did so.~</s>
+<s id="244">“Young man, this an't no kind of talk at all for you.~</s>
+<s id="245">You see, we're officers of justice.~</s>
+<s id="246">We've got the law on our side, and the power, and so forth; so you'd better give up peaceably, you see; for you'll certainly have to give up, at last.”~</s><!--</p>-->
+<!--<p id="100">--><s id="247">“I know very well that you've got the law on your side, and the power,” said George, bitterly.~</s>
+<s id="248">“You mean to take my wife to sell in New Orleans, and put my boy like a calf in a trader's pen, and send Jim's old mother to the brute that whipped and abused her before, because he couldn't abuse her son.~</s>
+<s id="249">You want to send Jim and me back to be whipped and tortured, and ground down under the heels of them that you call masters; and your laws <hi rend="italic">will</hi> bear you out in it,—more shame for you and them!~</s>
+<s id="250">But you haven't got us. We don't own your laws; we don't own your country; we stand here as free, under God's sky, as you are; and, by the great God that made us, we'll fight for our liberty till we die.”~</s><!--</p>-->
+<!--<p id="101">--><s id="251">George stood out in fair sight, on the top of the rock, as he made his declaration of independence; the glow of dawn gave a flush to his swarthy cheek, and bitter indignation and despair gave fire to his dark eye; and, as if appealing from man to the justice of God, he raised his hand to heaven as he spoke.~</s><!--</p>-->
+<!--<p id="102">--><s id="252">If it had been only a Hungarian youth, now bravely defending in some mountain fastness the retreat of fugitives escaping from Austria into America, this would have been sublime heroism; but as it was a youth of African descent, defending the retreat of fugitives through America into Canada, of course we are too well instructed and patriotic to see any heroism in it; and if any of our readers do, they must do it on their own private responsibility.~</s>
+<s id="253">When despairing Hungarian fugitives make their way, against all the search-warrants and authorities of their lawful government, to America, press and political cabinet ring with applause and welcome.~</s>
+<s id="254">When despairing African fugitives do the same thing,—it is—what <hi rend="italic">is</hi> it?~</s><!--</p>-->
+<!--<p id="103">--><s id="255">Be it as it may, it is certain that the attitude, eye, voice, manner, of the speaker, for a moment struck the party below to silence.~</s>
+<s id="256">There is something in boldness and determination that for a time hushes even the rudest nature.~</s>
+<s id="257">Marks was the<!--<pb xml:id="p231"/> --> only one who remained wholly untouched.~</s>
+<s id="258">He was deliberately cocking his pistol, and, in the momentary silence that followed George's speech, he fired at him.~</s><!--</p>-->
+<!--<p id="104">--><s id="259">“Ye see ye get jist as much for him dead as alive in Kentucky,” he said, coolly, as he wiped his pistol on his coat-sleeve.~</s><!--</p>-->
+<!--<p id="105">--><s id="260">George sprang backward,—Eliza uttered a shriek,—the ball had passed close to his hair, had nearly grazed the cheek of his wife, and struck in the tree above.~</s><!--</p>-->
+<!--<p id="106">--><s id="261">“It's nothing, Eliza,” said George, quickly.~</s><!--</p>-->
+<!--<p id="107">--><s id="262">“Thee'd better keep out of sight, with thy speechifying,” said Phineas; “they're mean scamps.”~</s><!--</p>-->
+<!--<p id="108">--><s id="263">“Now, Jim,” said George, “look that your pistols are all right, and watch that pass with me.~</s>
+<s id="264">The first man that shows himself I fire at; you take the second, and so on.~</s>
+<s id="265">It won't do, you know, to waste two shots on one.”~</s><!--</p>-->
+<!--<p id="109">--><s id="266">“But what if you don't hit?”~</s><!--</p>-->
+<!--<p id="110">--><s id="267">“I <hi rend="italic">shall</hi> hit,” said George, coolly.~</s><!--</p>-->
+<!--<p id="111">--><s id="268">“Good! now, there's stuff in that fellow,” muttered Phineas, between his teeth.~</s><!--</p>-->
+<!--<p id="112">--><s id="269">The party below, after Marks had fired, stood, for a moment, rather undecided.~</s><!--</p>-->
+<!--<p id="113">--><s id="270">“I think you must have hit some on 'em,” said one of the men.~</s>
+<s id="271">“I heard a squeal!”~</s><!--</p>-->
+<!--<p id="114">--><s id="272">“I'm going right up for one,” said Tom.~</s>
+<s id="273">“I never was afraid of niggers, and I an't going to be now.~</s>
+<s id="274">Who goes after?” he said, springing up the rocks.~</s><!--</p>-->
+<!--<p id="115">--><s id="275">George heard the words distinctly.~</s>
+<s id="276">He drew up his pistol, examined it, pointed it towards that point in the defile where the first man would appear.~</s><!--</p>-->
+<!--<p id="116">--><s id="277">One of the most courageous of the party followed Tom, and, the way being thus made, the whole party began pushing up the rock,—the hindermost pushing the front ones faster than they would have gone of themselves.~</s>
+<s id="278">On they came, and in a moment the burly form of Tom appeared in sight, almost at the verge of the chasm.~</s><!--</p>-->
+<!--<p id="117">--><s id="279">George fired,—the shot entered his side—but, though wounded, he would not retreat, but, with a yell like that of a mad bull, he was leaping right across the chasm into the party.~</s><!--</p>-->
+<!--<p id="118">--><s id="280">“Friend,” said Phineas, suddenly stepping to the front, and meeting him with a push from his long arms, “thee isn't wanted here.”~</s><!--</p>-->
+<!--<pb xml:id="p232"/> -->
+<!--<pb xml:id="p233"/> -->
+<!--<p id="119">--><s id="281">Down he fell into the chasm, crackling down among trees, bushes, logs, loose stones, till he lay, bruised and groaning, thirty feet below.~</s>
+<s id="282">The fall might have killed him, had it not been broken and moderated by his clothes catching in the branches of a large tree; but he came down with some force, however,—more than was at all agreeable or convenient.~</s><!--</p>-->
+<!--<p id="120">--><s id="283">“Lord help us, they are perfect devils!” said Marks, heading the retreat down the rocks with much more of a will than he had joined the ascent, while all the party came tumbling precipitately after him,—the fat constable, in particular, blowing and puffing in a very energetic manner.~</s><!--</p>-->
+<!--<p id="121">--><s id="284">“I say, fellers,” said Marks, “you jist go round and pick up Tom, there, while I run and get on to my horse, to go back for help,—that's you”; and, without minding the hootings and jeers of his company, Marks was as good as his word, and was soon seen galloping away.~</s><!--</p>-->
+<!--<p id="122">--><s id="285">“Was ever such a sneaking varmint?” said one of the men; “to come on his business, and he clear out and leave us this yer way!”~</s><!--</p>-->
+<!--<p id="123">--><s id="286">“Well, we must pick up that feller,” said another.~</s>
+<s id="287">“Cuss me if I much care whether he is dead or alive.”~</s><!--</p>-->
+<!--<p id="124">--><s id="288">The men, led by the groans of Tom, scrambled and crackled through stumps, logs, and bushes, to where that hero lay groaning and swearing, with alternate vehemence.~</s><!--</p>-->
+<!--<p id="125">--><s id="289">“Ye keep it agoing pretty loud, Tom,” said one.~</s>
+<s id="290">“Ye much hurt?”~</s><!--</p>-->
+<!--<p id="126">--><s id="291">“Don't know.~</s>
+<s id="292">Get me up, can't ye?~</s>
+<s id="293">Blast that infernal Quaker!~</s>
+<s id="294">If it hadn't been for him, I'd a pitched some on 'em down here, to see how they liked it.”~</s><!--</p>-->
+<!--<p id="127">--><s id="295">With much labor and groaning, the fallen hero was assisted to rise; and, with one holding him up under each shoulder, they got him as far as the horses.~</s><!--</p>-->
+<!--<p id="128">--><s id="296">“If you could only get me a mile back to that ar tavern.~</s>
+<s id="297">Give me a handkerchief or something, to stuff into this place, and stop this infernal bleeding.”~</s><!--</p>-->
+<!--<p id="129">--><s id="298">George looked over the rocks, and saw them trying to lift the burly form of Tom into the saddle.~</s>
+<s id="299">After two or three ineffectual attempts, he reeled, and fell heavily to the ground.~</s><!--</p>-->
+<!--<p id="130">--><s id="300">“O, I hope he isn't killed!” said Eliza, who, with all the party, stood watching the proceeding.~</s><!--</p>-->
+<!--<p id="131">--><s id="301">“Why not?” said Phineas; “serves him right.”~</s><!--</p>-->
+<!--<p id="132">--><s id="302">“Because, after death comes the judgment,” said Eliza.~</s><!--</p>-->
+<!--<pb xml:id="p234"/> -->
+<!--<p id="133">--><s id="303">“Yes,” said the old woman, who had been groaning and praying, in her Methodist fashion, during all the encounter, “it's an awful case for the poor crittur's soul.”~</s><!--</p>-->
+<!--<p id="134">--><s id="304">“On my word, they're leaving him, I do believe,” said Phineas.~</s><!--</p>-->
+<!--<p id="135">--><s id="305">It was true; for after some appearance of irresolution and consultation, the whole party got on their horses and rode away.~</s>
+<s id="306">When they were quite out of sight, Phineas began to bestir himself.~</s><!--</p>-->
+<!--<p id="136">--><s id="307">“Well, we must go down and walk a piece,” he said.~</s>
+<s id="308">“I told Michael to go forward and bring help, and be along back here with the wagon; but we shall have to walk a piece along the road, I reckon, to meet them.~</s>
+<s id="309">The Lord grant he be along soon! It's early in the day; there won't be much travel afoot yet awhile; we an't much more than two miles from our stopping-place. If the road hadn't been so rough last night, we could have outrun 'em entirely.”~</s><!--</p>-->
+<!--<p id="137">--><s id="310">As the party neared the fence, they discovered in the distance, along the road, their own wagon coming back, accompanied by some men on horseback.~</s><!--</p>-->
+<!--<p id="138">--><s id="311">“Well, now, there's Michael, and Stephen, and Amariah,” exclaimed Phineas, joyfully.~</s>
+<s id="312">“Now we <hi rend="italic">are</hi> made,—as safe as if we'd got there.”~</s><!--</p>-->
+<!--<p id="139">--><s id="313">“Well, do stop, then,” said Eliza, “and do something for that poor man; he's groaning dreadfully.”~</s><!--</p>-->
+<!--<p id="140">--><s id="314">“It would be no more than Christian,” said George; “let's take him up and carry him on.”~</s><!--</p>-->
+<!--<p id="141">--><s id="315">“And doctor him up among the Quakers!” said Phineas; “pretty well, that!~</s>
+<s id="316">Well, I don't care if we do.~</s>
+<s id="317">Here, let's have a look at him”; and Phineas, who, in the course of his hunting and backwoods life, had acquired some rude experience of surgery, kneeled down by the wounded man, and began a careful examination of his condition.~</s><!--</p>-->
+<!--<p id="142">--><s id="318">“Marks,” said Tom, feebly, “is that you, Marks?”~</s><!--</p>-->
+<!--<p id="143">--><s id="319">“No; I reckon 'tan't, friend,” said Phineas.~</s>
+<s id="320">“Much Marks cares for thee, if his own skin's safe.~</s>
+<s id="321">He's off, long ago.”~</s><!--</p>-->
+<!--<p id="144">--><s id="322">“I believe I'm done for,” said Tom.~</s>
+<s id="323">“The cussed sneaking dog, to leave me to die alone!~</s>
+<s id="324">My poor old mother always told me 'twould be so.”~</s><!--</p>-->
+<!--<p id="145">--><s id="325">“La sakes! jist hear the poor crittur.~</s>
+<s id="326">He's got a mammy, now,” said the old negress.~</s>
+<s id="327">“I can't help kinder pityin' on him.”~</s><!--</p>-->
+<!--<pb xml:id="p235"/> -->
+<!--<p id="146">--><s id="328">“Softly, softly; don't thee snap and snarl, friend,” said Phineas, as Tom winced and pushed his hand away.~</s>
+<s id="329">“Thee has no chance, unless I stop the bleeding.”~</s>
+<s id="330">And Phineas busied himself with making some off-hand surgical arrangements with his own pocket-handkerchief, and such as could be mustered in the company.~</s><!--</p>-->
+<!--<p id="147">--><s id="331">“You pushed me down there,” said Tom, faintly.~</s><!--</p>-->
+<!--<p id="148">--><s id="332">“Well, if I hadn't, thee would have pushed us down, thee sees,” said Phineas, as he stooped to apply his bandage.~</s>
+<s id="333">“There, there,—let me fix this bandage.~</s>
+<s id="334">We mean well to thee; we bear no malice.~</s>
+<s id="335">Thee shall be taken to a house where they'll nurse thee first-rate,—as well as thy own mother could.”~</s><!--</p>-->
+<!--<p id="149">--><s id="336">Tom groaned, and shut his eyes.~</s>
+<s id="337">In men of his class, vigor and resolution are entirely a physical matter, and ooze out with the flowing of the blood; and the gigantic fellow really looked piteous in his helplessness.~</s><!--</p>-->
+<!--<p id="150">--><s id="338">The other party now came up.~</s>
+<s id="339">The seats were taken out of the wagon.~</s>
+<s id="340">The buffalo-skins, doubled in fours, were spread all along one side, and four men, with great difficulty, lifted the heavy form of Tom into it.~</s>
+<s id="341">Before he was gotten in, he fainted entirely.~</s>
+<s id="342">The old negress, in the abundance of her compassion, sat down on the bottom, and took his head in her lap.~</s>
+<s id="343">Eliza, George, and Jim bestowed themselves, as well as they could, in the remaining space, and the whole party set forward.~</s><!--</p>-->
+<!--<p id="151">--><s id="344">“What do you think of him?” said George, who sat by Phineas, in front.~</s><!--</p>-->
+<!--<p id="152">--><s id="345">“Well, it's only a pretty deep flesh-wound; but, then, tumbling and scratching down that place didn't help him much.~</s>
+<s id="346">It has bled pretty freely,—pretty much dreaned him out, courage and all,—but he'll get over it, and may be learn a thing or two by it.”~</s><!--</p>-->
+<!--<p id="153">--><s id="347">“I'm glad to hear you say so,” said George.~</s>
+<s id="348">“It would always be a heavy thought to me, if I'd caused his death, even in a just cause.”~</s><!--</p>-->
+<!--<p id="154">--><s id="349">“Yes,” said Phineas, “killing is an ugly operation, any way they'll fix it,—man or beast.~</s>
+<s id="350">I've been a great hunter, in my day, and I tell thee I've seen a buck that was shot down, and a dying, look that way on a feller with his eye, that it reely most made a feller feel wicked for killing on him; and human creatures is a more serious consideration yet, bein', as thy wife<!--<pb xml:id="p236"/> --> says, that the judgment comes to 'em after death.~</s>
+<s id="351">So I don't know as our people's notions on these matters is too strict; and, considerin' how I was raised, I fell in with them pretty considerably.”~</s><!--</p>-->
+<!--<p id="155">--><s id="352">“What shall you do with this poor fellow?” said George.~</s><!--</p>-->
+<!--<p id="156">--><s id="353">“O, carry him along to Amariah's.~</s>
+<s id="354">There's old Grandmam Stephens there,—Dorcas, they call her,—she's most an amazin' nurse.~</s>
+<s id="355">She takes to nursing real natural, and an't never better suited than when she gets a sick body to tend.~</s>
+<s id="356">We may reckon on turning him over to her for a fortnight or so.”~</s><!--</p>-->
+<!--<p id="157">--><s id="357">A ride of about an hour more brought the party to a neat farm-house, where the weary travellers were received to an abundant breakfast.~</s>
+<s id="358">Tom Loker was soon carefully deposited in a much cleaner and softer bed than he had ever been in the habit of occupying.~</s>
+<s id="359">His wound was carefully dressed and bandaged, and he lay languidly opening and shutting his eyes on the white window-curtains and gently gliding figures of his sick-room, like a weary child.~</s>
+<s id="360">And here, for the present, we shall take our leave of one party.~</s><!--</p>-->
+{p

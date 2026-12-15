@@ -1,0 +1,26 @@
+<p n="0"><s n="0">PREFACE.</s></p>
+<lb type="21mm"/>
+<p n="1"><s n="1"><hi rend="smallcaps">The</hi> scenes of this story, as its title indicates, lie among a race hitherto ignored by the associations of polite and refined society; an exotic race, whose ancestors, born beneath a tropic sun, brought with them, and perpetuated to their descendants, a character so essentially unlike the hard and dominant Anglo-Saxon race, as for many years to have won from it only misunderstanding and contempt. </s></p>
+<p n="2"><s n="2">But another and better day is dawning; every influence of literature, of poetry and of art, in our times, is becoming more and more in unison with the great master chord of Christianity, “good will to man.” </s></p>
+<p n="3"><s n="3">The poet, the painter and the artist, now seek out and embellish the common and gentler humanities of life, and, under the allurements of fiction, breathe a humanizing and subduing influence, favorable to the development of the great principles of Christian brotherhood. </s></p>
+<p n="4"><s n="4">The hand of benevolence is everywhere stretched out, searching into abuses, righting wrongs, alleviating distresses, and bringing to the knowledge and sympathies of the world the lowly, the oppressed, and the forgotten. </s></p>
+<p n="5"><s n="5">In this general movement, unhappy Africa at last is remembered; Africa, who began the race of civilization and human progress in the dim, gray dawn of early time, but who, for centuries, has lain bound and bleeding at the foot of civilized and Christianized humanity, imploring compassion in vain. </s></p>
+<p n="6"><s n="6">But the heart of the dominant race, who have been her conquerors, her hard masters, has at length been turned towards her in mercy; and it has been seen how far nobler it is in nations to protect the feeble than to oppress them. </s>
+<s n="7">Thanks be to God, the world has at last outlived the slave-trade! </s></p>
+<p n="7"><s n="8">The object of these sketches is to awaken sympathy and feeling for the African race, as they exist among us; to show their wrongs and sorrows, under a system so necessarily cruel and unjust as to defeat and do away the good effects of all that can be attempted for them, by their best friends, under it. </s></p>
+<p n="8"><s n="9">In doing this, the author can sincerely disclaim any invidious feeling towards those individuals who, often without any fault of their own, are involved in the trials and embarrassments of the legal relations of slavery. </s></p>
+<p n="9"><s n="10">Experience has shown her that some of the noblest of minds and hearts are often thus involved; and no one knows better than they do, that what may be gathered of the evils of slavery from sketches like these is not the half that could be told, of the unspeakable whole. </s></p>
+<p n="10"><s n="11">In the northern states these representations may, perhaps, be thought caricatures; in the southern states are witnesses who know their fidelity. </s>
+<s n="12">What personal knowledge the author has had, of the truth of incidents such as here are related, will appear in its time. </s></p>
+<p n="11"><s n="13">It is a comfort to hope, as so many of the world's sorrows and wrongs have, from age to age, been lived down, so a time shall come when sketches similar to these shall be valuable only as memorials of what has long ceased to be. </s></p>
+<p n="12"><s n="14">When an enlightened and Christianized community shall have, on the shores of Africa, laws, language and literature, drawn from among us, may then the scenes of the house of bondage be to them like the remembrance of Egypt to the Israelite,—a motive of thankfulness to Him who hath redeemed them! </s></p>
+<p n="13"><s n="15">For, while politicians contend, and men are swerved this way and that by conflicting tides of interest and passion, the great cause of human liberty is in the hands of One, of whom it is said: </s></p>
+<lg @n="14">
+<l @n="0">‘‘He shall not fail nor be discouraged</l>
+<l @n="1">~Till He have set judgment in the earth."</l>
+<l @n="2">‘‘He shall deliver the needy when he crieth,</l>
+<l @n="3">~The poor, and him that hath no helper."</l>
+<l @n="4">‘‘He shall redeem their soul from deceit and violence,</l>
+<l @n="5">~And precious shall their blood be in His sight."</l>
+</lg>
+

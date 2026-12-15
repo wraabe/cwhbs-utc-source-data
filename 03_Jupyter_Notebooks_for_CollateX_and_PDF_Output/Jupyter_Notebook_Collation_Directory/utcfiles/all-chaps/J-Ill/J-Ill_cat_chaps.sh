@@ -1,0 +1,2 @@
+#!/bin/zsh
+cat EJICh01.xml EJIch02.xml EJIch03.xml EJIch04.xml EJIch05.xml EJIch06.xml EJIch07.xml EJIch08.xml EJIch09.xml EJIch10.xml EJIch11.xml EJIch12.xml EJIch13.xml EJIch14.xml EJIch15.xml EJIch16.xml EJIch17.xml EJIch18.xml EJIch19.xml EJIch20.xml EJIch21.xml EJIch22.xml EJIch23.xml EJIch24.xml EJIch25.xml EJIch26.xml EJIch27.xml EJIch28.xml EJIch29.xml EJIch30.xml EJIch31.xml EJIch32.xml EJIch33.xml EJIch34.xml EJIch35.xml EJIch36.xml EJIch37.xml EJIch38.xml EJIch39.xml EJIch40.xml EJIch41.xml EJIch42.xml EJIch43.xml EJIch44.xml EJIch45.xml > J-Ill_All-Chaps.xml

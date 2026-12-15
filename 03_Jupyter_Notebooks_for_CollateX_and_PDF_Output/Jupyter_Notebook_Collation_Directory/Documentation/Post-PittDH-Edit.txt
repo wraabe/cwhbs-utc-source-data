@@ -1,0 +1,119 @@
+Test on ch01. See 8th RegEx, for ``utcfiles'' chapter subfolder. Must be tested before replace all. Other Reg-Exes, if pass text on one file, may be applied to all files. Then, text files must be cleared, with ``touch'' bash that replaces all listed files.
+
+1st RegEx:
+Find:
+	collationHTML2\ =\ collate_pretokenized_json\(json_input,output='html2'\)
+Replace: 
+	collationHTML2\ =\ collate\(collation,output='html2',segmentation=False\)
+
+
+2nd RegEx:
+Find:
+	collationTextVert\ =\ collate_pretokenized_json\(json_input,output='table',layout='vertical'\)
+
+
+Replace: 
+	collationTextVert\ =\ collate\(collation,output='table',layout='vertical',segmentation=True\) 
+
+	
+3rd RegEx:
+Find:
+	collationTextHoriz\ =\ collate_pretokenized_json\(json_input,output='table',layout='horizontal'\)
+
+
+Replace: 
+	collationTextHoriz\ =\ collate\(collation,output='table',layout='horizontal',segmentation=True\) 
+
+
+
+4th RegEx:
+
+Find:
+	collationJSON\ =\ collate_pretokenized_json\(json_input,output='json'\)
+
+Replace: 
+	collationJSON\ =\ collate\(collation,output='json'\)
+
+
+
+5th RegEx:
+
+Find:
+	sHoriz\ =\ str\(collationTextHoriz\)
+
+Replace: 
+	sHoriz\ =\ str\(collationTextHoriz\)\ \#\ or\ str\(collationTextHoriz\)\ or\ str\(collation\)
+
+
+6th RegEx:
+
+Find:
+	sVert\ =\ str\(collationTextVert\)
+
+Replace: 
+	sVert\ =\ str\(collationTextVert\)\ \#\ or\ str\(collationTextVert\)\ or\ str\(collation\)
+
+CHECKPOINTED HERE
+
+7th RegEx:
+
+Find:
+	fh\.write\(sHoriz\)
+
+Replace: 
+	\# fh\.write\(sHoriz\)
+
+
+8th RegEx:
+
+Find:
+	\"\ \ \ \ \#\ print\(json_input\)
+
+Replace: 
+	\"\ \ \ \ collation\ =\ Collation\.create\_from\_dict\(json\_input\)
+
+
+Find:
+	open\(\'utcfiles\/\'
+
+Replace: 
+	open\(\'utcfiles\/ch00\/\'
+
+
+10th RegEx:
+
+Find:
+	os\.listdir\(\'utcfiles\'\)
+
+Replace: 
+	os\.listdir\(\'utcfiles\/ch00\/\'\)
+
+
+START_HERE
+
+
+July 2022 Update (thanks to consult, with Ronald H. Dekker and Leif-Jöran Olsson):
+
+* 1) Add:    `collation = Collation.create_from_dict(json_input)` Note: Add (Required), or Broken.
+* 2) For each: `collationJSON = collate_pretokenized_json(json_input,output='json')` Note: Broken.
+* Change to: `collationJSON = collate(collation,output='json')`  Note: Fixed.
+* 3) For each: `collationJSON = collate_pretokenized_json(json_input,output='json')` Note: Broken.
+* Change to: `collationJSON = collate(collation,output='json')`  Note: Fixed.
+* `segmentation=False` for `HTML2` (because color-coded)
+* `segmentation=True` for `collationTextVert` (variants easier to detect in print output)
+* `segmentation=True` for `collationTextHoriz` (variants easier to detect in print output)
+
+July 2022 Update (other clean-up):
+
+* For each: `os.listdir('utcfiles')`
+* Change to:   `os.listdir('utcfiles/ch**')` Change ** to chapter number. Why? No more moving files around.
+* For MS chapters, do twice (see file names, 'ch01_wMS.txt' and 'ch01_noMS.txt')
+* rem `fh.write(sHoriz)` because no added value for print processing.
+
+
+Next Stpes: 
+ - Search for utcfiles
+ - Search collation_ch
+ - Run
+ - Save and Checkpoint
+ - Close and Halt

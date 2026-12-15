@@ -1,0 +1,2 @@
+#!/bin/zsh
+cat DJMCh01.xml DJMch02.xml DJMch03.xml DJMch04.xml DJMch05.xml DJMch06.xml DJMch07.xml DJMch08.xml DJMch09.xml DJMch10.xml DJMch11.xml DJMch12.xml DJMch13.xml DJMch14.xml DJMch15.xml DJMch16.xml DJMch17.xml DJMch18.xml DJMch19.xml DJMch20.xml DJMch21.xml DJMch22.xml DJMch23.xml DJMch24.xml DJMch25.xml DJMch26.xml DJMch27.xml DJMch28.xml DJMch29.xml DJMch30.xml DJMch31.xml DJMch32.xml DJMch33.xml DJMch34.xml DJMch35.xml DJMch36.xml DJMch37.xml DJMch38.xml DJMch39.xml DJMch40.xml DJMch41.xml DJMch42.xml DJMch43.xml DJMch44.xml DJMch45.xml > JM_All-Chaps.xml

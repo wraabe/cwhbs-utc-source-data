@@ -1,0 +1,226 @@
+Era
+
+<s id="121">I'm gwine to open the door; </s>
+<!--<p id=“155”/>--><s id="122">and, suiting the action to the word, the door flew open, and the light of the tallow candle which Tom had hastily lighted fell on the haggard face and dark, wild eyes of the fugitive. </s></p>
+
+J2V
+
+<s id="121">I'm gwine to open the door.” </s></p>
+<p id="55"><s id="122">And, suiting the action to the word, the door flew open, and the light of the tallow candle, which Tom had hastily <pb xml:id="p62"/><pb xml:id="p63"/> lighted, fell on the haggard face and dark, wild eyes of the fugitive. </s></p>
+
+Era
+ - Acknowledge the paragraph break in J2V with paragraph milestone inside comment.
+ - ID the paragraph milestone so J2V and others sequential. Add “/“ to signal milestone.
+
+J2V
+ - Set paragraph element to match source text.
+
+
+Consequences:
+ - Extra sentence in Era to match sentence and paragraph break in J2V (or any other text)
+
+=============
+=============
+
+
+<s id="121">I'm gwine to open the door; <!--<p id="####"/><s id="#####"/>--> and, suiting the action to the word, the door flew open, and the light of the tallow candle which Tom had hastily lighted fell on the haggard face and dark, wild eyes of the fugitive. </s></p>
+
+What coding says: 1) a commented paragraph and sentence milestone occurs here. 2) It's numbered.
+
+J2V
+
+<s id="121">I'm gwine to open the door.” <p id="####"/><s id="#####"/> And, suiting the action to the word, the door flew open, and the light of the tallow candle, which Tom had hastily <pb xml:id="p62"/><pb xml:id="p63"/> lighted, fell on the haggard face and dark, wild eyes of the fugitive. </s></p>
+
+What coding says: 1) a paragraph and sentence milestone occurs here. 2) It's numbered.
+
+
+REVIEW PARAGRAPH ENCODING IN 5-13, TO MATCH 4 AND 14.
+
+
+Start with 238, chapter 9 (Era and J2V)
+
+Eye dialect: 
+
+alternate spelling would not change the pronunciation, so author thereby signals the illiteracy of the speaker.
+
+Did Stowe do it?
+
+Sam: imminent versus eminent
+
+Chloe: berry and bery
+
+Symmes
+
+Mr. Symmes, who helps Eliza up
+
+on't is
+
+d' ye or d'\,ye
+
+
+Problems in conversion:
+Remaining 		\[nfr:(.*?)\\nfr\]
+
+Troubling words:
+ - better\,’n
+ - thing\,’s
+ - mus’\,n’t
+ - more\,’n
+ - Dun\,no
+ - she\,’d\,’s
+ - is\,’t
+ - per\,cent
+ - swearin'\,'s
+ - ’T\,an't
+ - ’T\,isn’t
+
+
+To search for:
+ - small caps in titles [DONE]
+ - ~ as first character in verse
+ - Two spaces before </s>
+ - Zero spaces before </s>
+ - %
+ - quads that don’t matter
+
+J2V PROBLEM:
+
+}.}c in chapter title
+
+
+ - Installment 258 epigraph
+ - Center Joel Parker in ch. 12
+
+
+FIND: (.*)\}c\n
+Replace: <rendition xml:id="center">\1</rendition>\n
+
+To do:
+
+Note: Removing title details on first page of each edition (and j2v v2 1st page) Need to consider semicolon versus colon in introductory essay. 
+
+Encoding of footnotes.
+
+Asterisks as characters
+
+{\smfont} and {\regfont}
+
+\hrulewidth\dem needs to be fixed.
+
+\sc{} with an apostrophe or em dash inside
+
+&ldquo;
+
+
+&amp;
+
+
+Remove [err: .*? /err] but keep [nfr: .*? /nfr] until copy-paste done. 
+
+do *k like section breaks.
+
+{\medskip}
+
+
+
+
+
+21 January Corrections
+
+1) Corrected{quad} in j2vch04_Era233.txt, line 159
+ - Fixed Pre-Regularization Installments
+ - Fixed Pre-Regularization AllChaps
+ - Fixed CollateXcleaned
+ - Did not correct CollateXcleaned Copy or ideal copies or states copies
+
+2) Replaced . . . etc. with .~.~.~ etc. in Era installs 256, 257, and 260
+ - Fixed Pre-Regularization Installments
+ - Fixed Pre-Regularization AllChaps
+ - Fixed CollateXcleaned
+ - Did not correct ideal copies or states copies
+
+3) Repaired all paragraph milestone tags:
+ - Proper:
+<!—Sentence here-—> </s>
+<!--<p id=“0000”/>—->
+ - Wrong variants found:
+   Non-comment paragraphs with / but not within comment
+   Closing paragraph mark preceding milestone paragraph
+   Missing closing sentence tag
+
+4) Replaced em dash space </s> with em dash </s> (no space).
+
+5) Replaced \sc{} with an apostrophe, em dash, or period with <hi rend="smallcaps">\1</hi>
+
+
+6) Render all Centers
+
+FIND: (.*)\}c\n
+Replace: <rendition xml:id="center">\1</rendition>\n
+
+7) Added column breaks back to Era
+  - Inadvertently removed during clean-up
+  - Removed them from start of installments (part of general clean-up of source)
+
+
+8) Put \quad and \qquad between brackets, i.e., {\quad} and {\qquad}
+   Find: ([^\{])(\\qquad)
+   Replace: \1\{\2\}
+
+   Find: ([^\{])(\\quad)
+   Replace: \1\{\2\}
+
+
+9) Put all *k between rendition
+
+	<rendition xml:id=“right”></rendition>
+
+
+
+
+
+
+
+Era_1to19.txt
+53Illus_1to19.txt
+79HO_1to19.txt
+j2v_1to19.txt
+pb_1to19.txt
+Era_ch20_end.txt
+53Illus_ch20_end.txt
+j2v_ch20_end.txt
+79HOch20_end.txt
+pbch20_end.txt
+
+
+1 to 20
+
+Era <p id="2177">	<s id="4538">
+J2V <p id="2177”>	<s id="4538”>
+PB  <p id="2177”>	<s id="4538”>
+53  <p id="2177”>	<s id="4538”>
+79  <p id="2177">	<s id="4538">
+
+21 to End
+Era <p id="2206">	<s id="4355">
+J2V <p id="2206">	<s id="4355">
+PB  <p id="2206">	<s id="4355">
+53  <p id="2206">	<s id="4355">
+79  <p id="2206">	<s id="4355">
+
+
+
+
+
+
+(—|;\ |\!\ |\‘\ |,\ |\?\ )</s>\n<s id="\d*?">(\“?\'?[a-z]) with case sensitive
+
+
+Do not use \”
+
+(—|;\ |,\ )</s>\n<s id="\d*?">(\“?\'?[a-z]) with case insensitive
+
+
+Something wrong with format of 4 and 4&ast; signature for j2v, chapter 20.
+
+

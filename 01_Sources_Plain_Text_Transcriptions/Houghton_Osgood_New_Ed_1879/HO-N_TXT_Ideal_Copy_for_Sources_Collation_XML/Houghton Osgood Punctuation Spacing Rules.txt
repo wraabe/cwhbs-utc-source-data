@@ -1,0 +1,24 @@
+Houghton Osgood General Characteristics
+
+No space before short punctuation, comma and period.
+
+Thin space before apostrophe in contractions, but no space before apostrophe in possessive forms. To be encoded manually.
+
+Thin space before long punctuation, semicolon, exclamation mark, question mark. Not encoded manually, to be encoded automatically.
+
+Thin space after opening quote, single or double. Not encoded manually, to be encoded automatically.
+
+Thin space before closing quote, single or double, if preceded by long punctuation (e.g., semicolon, exclamation mark, question mark). Not encoded manually, to be encoded automatically.
+
+Hair space before and after syntactical em dash, no space before and after omitted word signaled by two-em dash.
+
+
+Single Note on words
+
+Illustrated, Page 451
+Is%
+n't
+
+is two words 
+
+

@@ -1,0 +1,170 @@
+<pb xml:id="p404"/>
+<p id="0"><s id="0">CHAPTER XXXII.<lb/><hi rend="smallcaps">dark</hi> <hi rend="smallcaps">places.</hi> </s></p>
+{#}
+<p id="1"><s id="1">“The dark places of the earth are full of the habitations of cruelty.” </s></p>
+{#}
+<p id="2"><s id="2"><hi rend="smallcaps">Trailing</hi> wearily behind a rude wagon, and over a ruder road, Tom and his associates faced onward. </s></p>
+<p id="3"><s id="3">In the wagon was seated Simon Legree; and the two women, still fettered together,<pb xml:id="p405"/> were stowed away with some baggage in the back part of it; and the whole company were seeking Legree's plantation, which lay a good distance off. </s></p>
+<p id="4"><s id="4">It was a wild, forsaken road, now winding through dreary pine barrens, where the wind whispered mournfully, and now over log causeways, through long cypress swamps, the doleful trees rising out of the slimy, spongy ground, hung with long wreaths of funereal black moss, while ever and anon the loathsome form of the moccasin snake might be seen sliding among broken stumps and shattered branches that lay here and there, rotting in the water. </s></p>
+<p id="5"><s id="5">It is disconsolate enough, this riding, to the stranger, who, with well-filled pocket and well-appointed horse, threads the lonely way on some errand of business; but wilder, drearier, to the man enthralled, whom every weary step bears further from all that man loves and prays for. </s></p>
+<p id="6"><s id="6">So one should have thought, that witnessed the sunken and dejected expression on those dark faces; the wistful, patient weariness with which those sad eyes rested on object after object that passed them in their sad journey. </s></p>
+<p id="7"><s id="7">Simon rode on, however, apparently well pleased, occasionally pulling away at a flask of spirit, which he kept in his pocket. </s></p>
+<p id="8"><s id="8">“I say, <hi rend="italic">you!</hi>” he said, as he turned back and caught a glance at the dispirited faces behind him! </s>
+<s id="9">“Strike up a song, boys,—come!” </s></p>
+<p id="9"><s id="10">The men looked at each other, and the “<hi rend="italic">come</hi>” was repeated, with a smart crack of the whip which the driver carried in his hands. </s>
+<s id="11">Tom began a Methodist hymn,— </s></p>
+<lg id="10">
+<l id="12">“Jerusalem, my happy home,</l>
+<l id="13">{\quad}Name ever dear to me!</l>
+<l id="14">When shall my sorrows have an end,</l>
+<l id="15">{\quad}Thy joys when shall—"</l>
+</lg>
+<p id="11"><s id="16">“Shut up, you black cuss!” roared Legree; “did ye think I wanted any o' yer infernal old Methodism? </s>
+<s id="17">I say, tune up, now, something real rowdy,—quick!” </s></p>
+<p id="12"><s id="18">One of the other men struck up one of those unmeaning songs, common among the slaves. </s></p>
+<lg id="13">
+<l id="19">“Mas'r see'd me cotch a coon,</l>
+<l id="20">{\quad}High boys, high!</l>
+<l id="21">He laughed to split,—d'ye see the moon,</l>
+<l id="22">{\quad}Ho! ho! ho! boys, ho!</l>
+<l id="23">Ho! yo! hi—e! oh!"</l>
+</lg>
+<pb xml:id="p406"/>
+<p id="14"><s id="24">The singer appeared to make up the song to his own pleasure, generally hitting on rhyme, without much attempt at reason; and all the party took up the chorus, at intervals,— </s></p>
+<lg id="15">
+<l id="25">“Ho! ho! ho! boys, ho!</l>
+<l id="26">High—e—oh! high—e—oh!"</l>
+</lg>
+<p id="16"><s id="27">It was sung very boisterously, and with a forced attempt at merriment; but no wail of despair, no words of impassioned prayer, could have had such a depth of woe in them as the wild notes of the chorus. </s>
+<s id="28">As if the poor, dumb heart, threatened,—prisoned,—took refuge in that inarticulate sanctuary of music, and found there a language in which to breathe its prayer to God! </s>
+<s id="29">There was a prayer in it, which Simon could not hear. </s>
+<s id="30">He only heard the boys singing noisily, and was well pleased; he was making them “keep up their spirits.” </s></p>
+<p id="17"><s id="31">“Well, my little dear,” said he, turning to Emmeline, and laying his hand on her shoulder, “we're almost home!” </s></p>
+<p id="18"><s id="32">When Legree scolded and stormed, Emmeline was terrified; but when he laid his hand on her, and spoke as he now did, she felt as if she had rather he would strike her. </s>
+<s id="33">The expression of his eyes made her soul sick, and her flesh creep. </s>
+<s id="34">Involuntarily she clung closer to the mulatto woman by her side, as if she were her mother. </s></p>
+<p id="19"><s id="35">“You didn't ever wear ear-rings,” he said, taking hold of her small ear with his coarse fingers. </s></p>
+<p id="20"><s id="36">“No, Mas'r!” said Emmeline, trembling and looking down. </s></p>
+<p id="21"><s id="37">“Well, I'll give you a pair, when we get home, if you're a good girl. </s>
+<s id="38">You needn't be so frightened; I don't mean to make you work very hard. </s>
+<s id="39">You'll have fine times with me, and live like a lady,—only be a good girl.” </s></p>
+<p id="22"><s id="40">Legree had been drinking to that degree that he was inclining to be very gracious; and it was about this time that the enclosures of the plantation rose to view. </s>
+<s id="41">The estate had formerly belonged to a gentleman of opulence and taste, who had bestowed some considerable attention to the adornment of his grounds. </s>
+<s id="42">Having died insolvent, it had been purchased, at a bargain, by Legree, who used it, as he did everything else, merely as an implement for money-making. </s>
+<s id="43">The place had that ragged, forlorn appearance, which is always produced<pb xml:id="p407"/> by the evidence that the care of the former owner has been left to go to utter decay. </s></p>
+<p id="23"><s id="44">What was once a smooth-shaven lawn before the house, dotted here and there with ornamental shrubs, was now covered with frowsy tangled grass, with horse-posts set up, here and there, in it, where the turf was stamped away, and the ground littered with broken pails, cobs of corn, and other slovenly remains. </s>
+<s id="45">Here and there, a mildewed jessamine or honeysuckle hung raggedly from some ornamental support, which had been pushed to one side by being used as a horse-post. </s>
+<s id="46">What once was a large garden was now all grown over with weeds, through which, here and there, some solitary exotic reared its forsaken head. </s>
+<s id="47">What had been a conservatory had now no window-sashes, and on the mouldering shelves stood some dry, forsaken flower-pots, with sticks in them, whose dried leaves showed they had once been plants. </s></p>
+<p id="24"><s id="48">The wagon rolled up a weedy gravel walk, under a noble avenue of China trees, whose graceful forms and ever-springing foliage seemed to be the only things there that neglect could not daunt or alter,—like noble spirits, so deeply rooted in goodness, as to flourish and grow stronger amid discouragement and decay. </s></p>
+<p id="25"><s id="49">The house had been large and handsome. </s>
+<s id="50">It was built in a manner common at the south; a wide veranda of two stories running round every part of the house, into which every outer door opened, the lower tier being supported by brick pillars. </s></p>
+<p id="26"><s id="51">But the place looked desolate and uncomfortable; some windows stopped up with boards, some with shattered panes, and shutters hanging by a single hinge,—all telling of coarse neglect and discomfort. </s></p>
+<p id="27"><s id="52">Bits of board, straw, old decayed barrels and boxes, garnished the ground in all directions; and three or four ferocious-looking dogs, roused by the sound of the wagon-wheels, came tearing out, and were with difficulty restrained from laying hold of Tom and his companions, by the effort of the ragged servants who came after them. </s></p>
+<p id="28"><s id="53">“Ye see what ye'd get!” said Legree, caressing the dogs with grim satisfaction, and turning to Tom and his companions. </s>
+<!--<p id="29"/>--><s id="54">“Ye see what ye'd get, if ye try to run off. </s>
+<s id="55">These yer dogs has been raised to track niggers; and they'd jest as soon chaw one on ye up as eat their supper. So, mind yerself! </s>
+<s id="56">How<pb xml:id="p408"/> now, Sambo!” he said, to a ragged fellow, without any brim to his hat, who was officious in his attentions. </s>
+<!--<p id="30"/>--><s id="57">“How have things been going?” </s></p>
+<p id="31"><s id="58">“Fust-rate, Mas'r.” </s></p>
+<p id="32"><s id="59">“Quimbo,” said Legree to another, who was making zealous demonstrations to attract his attention, “ye minded what I telled ye?” </s></p>
+<p id="33"><s id="60">“Guess I did, didn't I?” </s></p>
+<p id="34"><s id="61">These two colored men were the two principal hands on the plantation. </s>
+<s id="62">Legree had trained them in savageness and brutality as systematically as he had his bull-dogs; and, by long practice in hardness and cruelty, brought their whole nature to about the same range of capacities. </s>
+<s id="63">It is a common remark, and one that is thought to militate strongly against the character of the race, that the negro overseer is always more tyrannical and cruel than the white one. </s>
+<s id="64">This is simply saying that the negro mind has been more crushed and debased than the white. </s>
+<s id="65">It is no more true of this race than of every oppressed<pb xml:id="p409"/> race, the world over. </s>
+<s id="66">The slave is always a tyrant, if he can get a chance to be one. </s></p>
+<p id="35"><s id="67">Legree, like some potentates we read of in history, governed his plantation by a sort of resolution of forces. </s>
+<s id="68">Sambo and Quimbo cordially hated each other; the plantation hands, one and all, cordially hated them; and, by playing off one against another, he was pretty sure, through one or the other of the three parties, to get informed of whatever was on foot in the place. </s></p>
+<p id="36"><s id="69">Nobody can live entirely without social intercourse; and Legree encouraged his two black satellites to a kind of coarse familiarity with him,—a familiarity, however, at any moment liable to get one or the other of them into trouble; for, on the slightest provocation, one of them always stood ready, at a nod, to be a minister of his vengeance on the other. </s></p>
+<p id="37"><s id="70">As they stood there now by Legree, they seemed an apt illustration of the fact that brutal men are lower even than animals. </s>
+<s id="71">Their coarse, dark, heavy features; their great eyes, rolling enviously on each other; their barbarous, guttural, half-brute intonation; their dilapidated garments fluttering in the wind,—were all in admirable keeping with the vile and unwholesome character of everything about the place. </s></p>
+<p id="38"><s id="72">“Here, you Sambo,” said Legree, “take these yer boys down to the quarters; and here's a gal I've got for <hi rend="italic">you</hi>,” said he, as he separated the mulatto woman from Emmeline, and pushed her towards him;—“I promised to bring you one, you know.” </s></p>
+<pb xml:id="p410"/>
+<p id="39"><s id="73">The woman gave a sudden start, and, drawing back, said suddenly,— </s></p>
+<p id="40"><s id="74">“O, Mas'r! I left my old man in New Orleans.” </s></p>
+<p id="41"><s id="75">“What of that, you——; won't you want one here? </s>
+<s id="76">None o' your words,—go 'long!” said Legree, raising his whip. </s></p>
+<p id="42"><s id="77">“Come, mistress,” he said to Emmeline, “you go in here with me.” </s></p>
+<p id="43"><s id="78">A dark, wild face was seen, for a moment, to glance at the window of the house; and, as Legree opened the door, a female<pb xml:id="p411"/> voice said something, in a quick, imperative tone. </s>
+<!--<p id="44"/>--><s id="79">Tom, who was looking, with anxious interest, after Emmeline, as she went in, noticed this, and heard Legree answer, angrily, </s>
+<!--<p id="45"/>--><s id="80">“You may hold your tongue! I'll do as I please, for all you!” </s></p>
+<p id="46"><s id="81">Tom heard no more; for he was soon following Sambo to the quarters. </s>
+<s id="82">The quarters was a little sort of street of rude shanties, in a row, in a part of the plantation, far off from the house. </s>
+<s id="83">They had a forlorn, brutal, forsaken air. </s>
+<s id="84">Tom's heart sunk when he saw them. </s>
+<s id="85">He had been comforting himself with the thought of a cottage, rude, indeed, but one which he might make neat and quiet, and where he might have a shelf for his Bible, and a place to be alone out of his laboring hours. </s>
+<s id="86">He looked into several; they were mere rude shells, destitute of any species of furniture, except a heap of straw, foul with dirt, spread confusedly over the floor, which was merely the bare ground, trodden hard by the tramping of innumerable feet. </s></p>
+<p id="47"><s id="87">“Which of these will be mine?” said he, to Sambo, submissively. </s></p>
+<p id="48"><s id="88">“Dunno; ken turn in here, I s'pose,” said Sambo; “spects thar's room for another thar; thar's a pretty smart heap o' niggers to each on 'em, now; sure, I dunno what I's to do with more.” </s></p>
+<rendition xml:id="center">{\qquad}&ast; {\qquad}&ast; {\qquad}&ast; {\qquad}&ast; {\qquad}&ast; {\qquad}</rendition>
+<pb xml:id="p411"/>
+<p id="49"><s id="89"></s></p>
+<p id="50"><s id="90">It was late in the evening when the weary occupants of the shanties came flocking home,—men and women, in soiled and tattered garments, surly and uncomfortable, and in no mood to look pleasantly on new-comers. </s>
+<s id="91">The small village was alive with no inviting sounds; hoarse, guttural voices contending at the handmills where their morsel of hard corn was yet to be ground into meal, to fit it for the cake that was to constitute their only supper. </s>
+<s id="92">From the earliest dawn of the day, they had been in the fields, pressed to work under the driving lash of the overseers; for it was now in the very heat and hurry of the season, and no means was left untried to press every one up to the top of their capabilities. </s>
+<s id="93">“True,” says the negligent lounger; “picking cotton isn't hard work.” </s>
+<s id="94">Isn't it? </s>
+<s id="95">And it isn't much inconvenience, either, to have one drop of water fall on your head; yet the worst torture of the inquisition is produced by drop after drop, drop after drop, falling moment after moment, with monotonous succession, on the same spot; and work, in itself not hard, becomes so, by being pressed, hour after hour, with unvarying, unrelenting sameness, with not even the consciousness<pb xml:id="p412"/> of free-will to take from its tediousness. </s>
+<s id="96">Tom looked in vain among the gang, as they poured along, for companionable faces. </s>
+<s id="97">He saw only sullen, scowling, imbruted men, and feeble, discouraged women, or women that were not women,—the strong pushing away the weak,—the gross, unrestricted animal selfishness of human beings, of whom nothing good was expected and desired; and who, treated in every way like brutes, had sunk as nearly to their level as it was possible for human beings to do. </s>
+<s id="98">To a late hour in the night the sound of the grinding was protracted; for the mills were few in number compared with the grinders, and the weary and feeble ones were driven back by the strong, and came on last in their turn. </s></p>
+<p id="51"><s id="99">“Ho yo!” said Sambo, coming to the mulatto woman, and throwing down a bag of corn before her; “what a cuss yo' name?” </s></p>
+<p id="52"><s id="100">“Lucy,” said the woman. </s></p>
+<p id="53"><s id="101">“Wal, Lucy, yo' my woman now. </s>
+<s id="102">Yo' grind dis yer corn, and get <hi rend="italic">my</hi> supper baked, ye har?” </s></p>
+<p id="54"><s id="103">“I an't your woman, and I won't be!” said the woman, with the sharp, sudden courage of despair; “you go 'long!” </s></p>
+<p id="55"><s id="104">“I'll kick yo', then!” said Sambo, raising his foot threateningly. </s></p>
+<p id="56"><s id="105">“Ye may kill me, if ye choose,—the sooner the better! </s>
+<s id="106">Wish't I was dead!” said she. </s></p>
+<p id="57"><s id="107">“I say, Sambo, you go to spilin the hands, I'll tell Mas'r o' you,” said Quimbo, who was busy at the mill, from which he had viciously driven two or three tired women, who were waiting to grind their corn. </s></p>
+<p id="58"><s id="108">“And I'll tell him ye won't let the women come to the mills, yo' old nigger!” said Sambo. </s>
+<s id="109">“Yo' jes keep to yo' own row.” </s></p>
+<p id="59"><s id="110">Tom was hungry with his day's journey, and almost faint for want of food. </s></p>
+<p id="60"><s id="111">“Thar, yo'!” said Quimbo, throwing down a coarse bag, which contained a peck of corn; “thar, nigger, grab, take car' on't,—yo' won't get no more, <hi rend="italic">dis</hi> yer week.” </s></p>
+<p id="61"><s id="112">Tom waited till a late hour, to get a place at the mills; and then, moved by the utter weariness of two women, whom he saw trying to grind their corn there, he ground for them, put together the decaying brands of the fire, where many had baked cakes before them, and then went about getting his own supper. </s>
+<pb xml:id="p413"/>
+<s id="113">It was a new kind of work there,—a deed of charity, small as it was; but it woke an answering touch in their hearts,—an expression of womanly kindness came over their hard faces; they mixed his cake for him, and tended its baking; and Tom sat down by the light of the fire, and drew out his Bible,—for he had need of comfort. </s></p>
+<p id="62"><s id="114">“What's that?” said one of the women. </s></p>
+<p id="63"><s id="115">“A Bible,” said Tom. </s></p>
+<p id="64"><s id="116">“Good Lord! han't seen un since I was in Kentuck.” </s></p>
+<p id="65"><s id="117">“Was you raised in Kentuck?” said Tom, with interest. </s></p>
+<p id="66"><s id="118">“Yes, and well raised, too; never spected to come to dis yer!” said the woman, sighing. </s></p>
+<p id="67"><s id="119">“What's dat ar book, any way?” said the other woman. </s></p>
+<p id="68"><s id="120">“Why, the Bible.” </s></p>
+<p id="69"><s id="121">“Laws a me! what's dat?” said the woman. </s></p>
+<p id="70"><s id="122">“Do tell! you never hearn on't?” said the other woman. </s>
+<s id="123">“I used to har Missis a readin' on't, sometimes, in Kentuck; but, laws o' me! we don't har nothin' here but crackin' and swarin.” </s></p>
+<p id="71"><s id="124">“Read a piece, anyways!” said the first woman, curiously, seeing Tom attentively poring over it. </s></p>
+<p id="72"><s id="125">Tom read,—“Come unto <hi rend="smallcaps">Me</hi>, all ye that labor and are heavy laden, and I will give you rest.” </s></p>
+<p id="73"><s id="126">“Them's good words, enough,” said the woman; “who says 'em?” </s></p>
+<pb xml:id="p414"/>
+<p id="74"><s id="127">“The Lord,” said Tom. </s></p>
+<p id="75"><s id="128">“I jest wish I know'd whar to find him,” said the woman. “I would go; 'pears like I never should get rested agin. </s>
+<s id="129">My flesh is fairly sore, and I tremble all over, every day, and Sambo's allers a jawin' at me, 'cause I doesn't pick faster; and nights it's most midnight 'fore I can get my supper; and den 'pears like I don't turn over and shut my eyes, 'fore I hear de horn blow to get up, and at it agin in de mornin'. </s>
+<s id="130">If I knew whar de Lord was, I'd tell him.” </s></p>
+<p id="76"><s id="131">“He's here, he's everywhere,” said Tom. </s></p>
+<p id="77"><s id="132">“Lor, you an't gwine to make me believe dat ar! I know de Lord an't here,” said the woman; “'tan't no use talking, though. </s>
+<s id="133">I's jest gwine to camp down, and sleep while I ken.” </s></p>
+<p id="78"><s id="134">The women went off to their cabins, and Tom sat alone, by the smouldering fire, that flickered up redly in his face. </s></p>
+<p id="79"><s id="135">The silver, fair-browed moon rose in the purple sky, and looked down, calm and silent, as God looks on the scene of misery and oppression,—looked calmly on the lone black man, as he sat, with his arms folded, and his Bible on his knee. </s></p>
+<p id="80"><s id="136">“Is God <hi rend="smallcaps">here</hi>?” </s>
+<s id="137">Ah, how is it possible for the untaught heart to keep its faith, unswerving, in the face of dire misrule, and palpable, unrebuked injustice? </s>
+<s id="138">In that simple heart waged a fierce conflict: the crushing sense of wrong, the foreshadowing of a whole life of future misery, the wreck of all past hopes, mournfully tossing in the soul's sight, like dead corpses of wife, and child, and friend, rising from the dark wave, and surging in the face of the half-drowned mariner! </s>
+<s id="139">Ah, was it easy <hi rend="italic">here</hi> to believe and hold fast the great password of Christian faith, “that God <hi rend="smallcaps">is</hi>, and is the <hi rend="smallcaps">rewarder</hi> of them that diligently seek him"? </s></p>
+<p id="81"><s id="140">Tom rose, disconsolate, and stumbled into the cabin that had been allotted to him. </s>
+<s id="141">The floor was already strewn with weary sleepers, and the foul air of the place almost repelled him; but the heavy night-dews were chill, and his limbs weary, and, wrapping about him a tattered blanket, which formed his only bed-clothing, he stretched himself in the straw and fell asleep. </s></p>
+<p id="82"><s id="142">In dreams, a gentle voice came over his ear; he was sitting on the mossy seat in the garden by Lake Pontchartrain, and Eva, with her serious eyes bent downward, was reading to him from the Bible; and he heard her read,— </s></p>
+<p id="83"><s id="143">“When thou passest through the waters, I will be with thee, and the rivers they shall not overflow thee; when thou walkest<pb xml:id="p415"/> through the fire, thou shalt not be burned, neither shall the flame kindle upon thee; for I am the Lord thy God, the Holy One of Israel, thy Saviour.” </s></p>
+<p id="84"><s id="144">Gradually the words seemed to melt and fade, as in a divine music; the child raised her deep eyes, and fixed them lovingly on him, and rays of warmth and comfort seemed to go from them to his heart; and, as if wafted on the music, she seemed to rise on shining wings, from which flakes and spangles of gold fell off like stars, and she was gone. </s></p>
+<p id="85"><s id="145">Tom woke. </s>
+<s id="146">Was it a dream? </s>
+<s id="147">Let it pass for one. </s>
+<s id="148">But who shall say that that sweet young spirit, which in life so yearned to comfort and console the distressed, was forbidden of God to assume this ministry after death? </s></p>
+<lg id="86">
+<l id="149">“It is a beautiful belief,</l>
+<l id="150">{\quad}That ever round our head</l>
+<l id="151">Are hovering, on angel wings,</l>
+<l id="152">{\quad}The spirits of the dead."</l>
+</lg>

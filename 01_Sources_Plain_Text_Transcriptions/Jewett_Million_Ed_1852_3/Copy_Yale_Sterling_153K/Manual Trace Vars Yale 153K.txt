@@ -1,0 +1,158 @@
+
+Yale Collation Comparison:
+
+2r 3 	       \sc{ty},
+
+23a 1 up       see{?}ed	[td]	
+
+33b 8 up       you?
+
+42a 1 up       characters,
+
+49a 22 up      any one's
+
+65a 2 up       ``Yes, I\,'m a 
+
+65a 1 up       lady{ } [td]       
+
+85a 2 	       { }At [td], looks like `
+
+101b 7 up      face{,}  [td but visible if uncertain]
+
+109a 1 	       papa{~~~}said [td]
+
+151a 1 up      us{ } [td]
+
+153a 13 up     {sl}ow [td]
+
+Machine Collation:
+
+17, l. 139	pencil{ } [td]
+
+66, l. 77       sure\,{,} [td of ;]
+
+66, l. 81	sel%fi;sh,
+
+69, l. 2 	` Well [td ``]
+
+71, l. 74	i{t}\,'s [td]
+
+71, l. 144	pleasantest,\,' [td " ]
+
+73, l. 76	coul{d} no{t} [both td but nearly legible]	
+
+78, l. 77	in{-} [td]
+
+81, l. 147	things{.}" [td]
+
+82, l. 74	bell\,; so{,} [ semicolon clear but comma no tail]
+
+84, l. 77	horri{-}      [td]
+
+85, l. 2	{` }At	[td]
+
+100, l. 143	child!
+
+101, l. 1	that, [td dark comma]
+
+101, l. 2	lessons.
+
+101, l. 146?	par{ } [t illegible]
+
+105, l. 140-55
+
+closed
+sat
+bosom.
+came
+of
+mo-
+and
+for
+of
+calls
+very
+many
+darker{,}	[td comma very faint]
+she
+attend-
+he{r}		[td smudged but legible]
+
+106, l. 4 	St{ } [No period]
+
+106, l. 50-74	
+
+chamber,
+quietly
+went
+man
+the
+   Miss
+chamber
+was
+on
+call,
+account
+   They
+Ophelia's
+were
+lent
+   {``}What
+ing?"
+her
+   And,
+indignation
+   {``}Come
+tell
+   {` }What i{s} [td `` ]
+   {``}The
+this {c}hild 
+
+108, l. 67 mind."
+
+108, l. 50-74
+    WR copy good
+
+108, l. 148 pride{ }" [td]
+
+109, l. 2   O, papa   said Eva, [see above]
+
+126, l. 116 encum{ }  [td]
+
+132, l. 11  one{ } [td]
+
+136, l. 126 to 128
+
+     me{}
+     and{,} [td very faint]
+     me{ }  [td]
+
+138, l. 101 threat{ } [td]
+
+139, l. 94  whoo!
+
+144, l. 98  heaven\,,	
+
+144, l. 105 Mrs{ } | Smyth [td or absent?]
+
+151, l. 74  after us{ } [td]
+
+155, l. 144 composure{ } [td]
+
+156, l. 49  Masr!'     [error? or td]
+
+156, l. 105 how{}      [no punc] 
+
+157, l. 140 charac{ }  [td]
+
+158, l. 77  beauti{-}  [td very faint]
+
+158, l. 105 prop{}     [td]
+
+159, l. 111 expres{ }   [td]
+
+164, l. 76  child;
+
+166, l. 27  appearing{?}	[td]
+
+

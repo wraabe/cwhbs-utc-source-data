@@ -1,0 +1,418 @@
+<milestone unit="installment" n="247"/>
+<pb xml:id="p153"/><cb n="d"/>
+<p id="0"><s id="0"><hi rend="smallcaps">Chapter</hi> XVI.—<hi rend="italic">Tom's</hi> <hi rend="italic">Mistress</hi> <hi rend="italic">and</hi> <hi rend="italic">her</hi> <hi rend="italic">opinions</hi>.</s></p>
+<rendition xml:id="center"><milestone unit="line" n="2em"/></rendition>
+<p id="1"><s id="1">“And now, Marie,” said St. Clare, “your golden days are dawning. </s>
+<s id="2">Here is our practical, business-like New England cousin, who will take the whole budget of cares off your shoulders, and give you time to refresh yourself and grow young and handsome. </s>
+<s id="3">The ceremony of delivering the keys had better come off forthwith.” </s></p>
+<p id="2"><s id="4">This remark was made at the breakfast table, a few mornings after Miss Ophelia had arrived. </s></p>
+<p id="3"><s id="5">“I'm sure she's welcome,” said Marie, leaning her head languidly on her hand. </s>
+<s id="6">“I think she'll find one thing if she does, and that is, that it's we mistresses that are the slaves down here.” </s></p>
+<p id="4"><s id="7">“Oh, certainly, she will discover that, and a world of wholesome truths beside, no doubt,” said St. Clare. </s></p>
+<p id="5"><s id="8">“Talk about our keeping slaves as if we did it for our <hi rend="italic">convenience</hi>,” said Marie. </s>
+<s id="9">“Im sure if we consulted <hi rend="italic">that</hi>, we might let them all go at once.” </s></p>
+<p id="6"><s id="10">Evangeline fixed her large, serious eyes on her mother's face, with an earnest and perplexed expression, and said, simply, “What do you keep them for, mamma?” </s></p>
+<p id="7"><s id="11">“I don't know, I'm sure, except for a plague; they are the plague of my life. </s>
+<s id="12">I believe that more of my ill health is caused by them than by any other one thing; and ours, I know, are the very worst that ever anybody was plagued with.” </s></p>
+<p id="8"><s id="13">“Oh, come, Marie, you've got the blues this morning,” said St. Clare. </s>
+<s id="14">“You know 'tisn't so. </s>
+<s id="15">There's Mammy, the best creature living—what could you do without her?” </s></p>
+<p id="9"><s id="16">“Mammy is the best I ever knew,” said Marie; and yet Mammy, now, is selfish—dreadfully selfish; it's the fault of the whole race.” </s></p>
+<p id="10"><s id="17">“Selfishness <hi rend="italic">is</hi> a dreadful fault,” said St. Clare, gravely. </s></p>
+<p id="11"><s id="18">“Well, now, there's Mammy,” said Marie, “I think it's selfish of her to sleep so sound nights; she knows I need little attentions almost every hour when my worst turns are on, and yet she's so hard to wake. </s>
+<s id="19">I absolutely am worse this very morning for the efforts I had to make to wake her last night.” </s></p>
+<p id="12"><s id="20">“Hasn't she sat up with you a good many nights lately, mamma?” said Eva. </s></p>
+<p id="13"><s id="21">“How should you know that?” said Marie, sharply; “she's been complaining, I suppose.” </s></p>
+<p id="14"><s id="22">“She didn't complain; she only told me what bad nights you'd had—so many in succession.” </s></p>
+<p id="15"><s id="23">“Why don't you let Jane or Maria take her place a night or two,” said St. Clare, “and let her rest?” </s></p>
+<p id="16"><s id="24">“How can you propose it?” said Marie. </s>
+<s id="25">“St. Clare, you really are inconsiderate. </s>
+<s id="26">So nervous as I am, the least breath disturbs me, and a strange hand about me would drive me absolutely frantic. </s>
+<s id="27">If Mammy felt the interest in me she ought to, she'd wake easier—of course she would. </s>
+<s id="28">I've heard of people who had such devoted servants, but it never was <hi rend="italic">my</hi> luck;” and Marie sighed. </s></p>
+<p id="17"><s id="29">Miss Ophelia had listened to this conversation with an air of shrewd, observant gravity, and she still kept her lips tightly compressed, as if determined fully to ascertain her longitude and position before she committed herself. </s></p>
+<p id="18"><s id="30">“Now, Mammy has a <hi rend="italic">sort</hi> of goodness,” said Marie; “she's smooth and respectful, but she's selfish at heart. </s>
+<s id="31">Now, she never will be done fidgeting and worrying about that husband of hers. </s>
+<s id="32">You see, when I was married and came to live here, of course I had to bring her with me, and her husband my father couldn't spare. </s>
+<s id="33">He was a blacksmith, and of course very necessary; and I thought and said at the time, that Mammy and he had better give each other up, as it wasn't likely to be convenient for them ever to live together again. </s>
+<s id="34">I wish now I'd insisted on it, and married Mammy to somebody else; but I was foolish and indulgent, and didn't want to insist. </s>
+<s id="35">I told Mammy, at the time, that she mustn't ever expect to see him more than once or twice in her life again, for the air of father's place doesn't agree with my health, and I can't go there; and I advised her to take up with somebody else; but no—she wouldn't. </s>
+<s id="36">Mammy has a kind of obstinacy about her, in spots, that everybody don't see as I do.” </s></p>
+<p id="19"><s id="37">“Has she children?” said Miss Ophelia. </s></p>
+<p id="20"><s id="38">“Yes; she has two.” </s></p>
+<p id="21"><s id="39">“I suppose she feels the separation from them?” </s></p>
+<p id="22"><s id="40">“Well, of course I couldn't bring them. </s>
+<s id="41">They were little dirty things—I couldn't have them about; and, besides, they took up too much of her time; but I believe that Mammy has always kept up a sort of sulkiness about this. </s>
+<s id="42">She won't marry anybody else; and I do believe now, though she knows how necessary she is to me, and how feeble my health is, she would go back to her husband to-morrow if she only could. </s>
+<s id="43">I <hi rend="italic">do</hi>, indeed,” said Marie; “they are just so selfish, now, the best of them.” </s></p>
+<p id="23"><s id="44">“It's distressing to reflect upon,” said St. Clare, drily. </s></p>
+<p id="24"><s id="45">Miss Ophelia looked keenly at him, and saw the flush of mortification and repressed vexation, and the sarcastic curl of the lip, as he spoke. </s></p>
+<p id="25"><s id="46">“Now, Mammy has always been a pet with me,” said Marie. </s>
+<s id="47">“I wish some of your Northern servants could look at her closets of dresses—silks and muslins, and one real linen cambric, she has hanging there. </s>
+<s id="48">I've worked sometimes whole afternoons trimming her caps and getting her ready to go to a party. </s>
+<s id="49">As to abuse, she don't know what it is. </s>
+<s id="50">She never was whipped more than once or twice in her whole life. </s>
+<s id="51">She has her strong coffee or her tea every day, with white sugar in it. </s>
+<s id="52">Its abominable, to be sure; but St. Clare will have high life below-stairs, and they every one of them live just as they please. </s>
+<s id="53">The fact is, our servants are over-indulged. </s>
+<s id="54">I suppose it is partly our fault that they are selfish, and act like spoiled children, but I've talked to St. Clare till I am tired.” </s></p>
+<p id="26"><s id="55">“And I, too,” said St. Clare, taking up the morning paper. </s></p>
+<p id="27"><s id="56">Eva, the beautiful Eva, had stood listening to her mother, with that expression of deep and mystic earnestness which was peculiar to her. </s>
+<s id="57">She walked softly round to her mother's chair, and put her arms round her neck. </s></p>
+<p id="28"><s id="58">“Well, Eva, what now?” said Marie. </s></p>
+<p id="29"><s id="59">“Mamma, couldn't I take care of you one night—just one? </s>
+<s id="60">I know I shouldn't make you nervous, and I shouldn't sleep. </s>
+<s id="61">I often lie awake nights, thinking”—— </s></p>
+<p id="30"><s id="62">“Oh, nonsense, child—nonsense,” said Marie; “you are such a strange child.” </s></p>
+<p id="31"><s id="63">“But may I, mamma? </s>
+<s id="64">I think,” she said, timidly, “that Mammy isn't well. </s>
+<s id="65">She told me her head ached all the time lately.” </s></p>
+<p id="32"><s id="66">“Oh, that's just one of Mammy's fidgets. </s>
+<s id="67">Mammy is just like all the rest of them—makes such a fuss about every little head-ache or finger-ache; it never'll do to encourage it—never! </s>
+<s id="68">I'm principled about this matter,” said she, turning to Miss Ophelia; “you'll find the necessity of it. </s>
+<s id="69">If you encourage servants in giving way to every little disagreeable feeling, and complaining of every little ailment, you'll have your hands full. </s>
+<s id="70">I never complain myself—nobody knows what I endure. </s>
+<s id="71">I feel it a duty to bear it quietly, and I do.” </s></p>
+<p id="33"><s id="72">Miss Ophelia's round eyes expressed an undisguised amazement at this peroration,<cb n="e"/> which struck St. Clare as so supremely ludicrous, that he burst into a loud laugh. </s></p>
+<p id="34"><s id="73">“St. Clare always laughs when I make the least allusion to my ill health,” said Marie, with the voice of a suffering martyr. </s>
+<s id="74">“I only hope the day won't come when he'll remember it;” and Marie put her handkerchief to her eyes. </s></p>
+<p id="35"><s id="75">Of course there was rather a foolish silence. </s>
+<s id="76">Finally St. Clare got up, looked at his watch, and said he had an engagement down street. </s>
+<s id="77">Eva tripped away after him, and Miss Ophelia and Marie remained at the table alone. </s></p>
+<p id="36"><s id="78">“Now, that's just like St. Clare,” said the latter, withdrawing her handkerchief with somewhat of a spirited flourish when the criminal to be affected by it was no longer in sight. </s>
+<s id="79">“He never realizes, never can, never will, what I suffer, and have for years. </s>
+<s id="80">If I was one of the complaining sort, or ever made any fuss about my ailments, there would be some reason for it. </s>
+<s id="81">Men do get tired naturally of a complaining wife. </s>
+<s id="82">But I've kept things to myself, and borne, and borne, till St. Clare has got in the way of thinking I <hi rend="italic">can</hi> bear anything.” </s></p>
+<p id="37"><s id="83">Miss Ophelia did not exactly know what she was expected to answer to this. </s></p>
+<p id="38"><s id="84">While she was thinking what to say, Marie gradually wiped away her tears, and smoothed her plumage in a general sort of way, as a dove might be supposed to make toilette after a shower, and began a housewifely chat with Miss Ophelia, concerning cupboards, closets, linen presses, store-rooms, and other matters, of which the latter was by common understanding to assume the direction—giving her so many cautious directions and charges, that a head less systematic and business-like than Miss Ophelia's would have been utterly dizzied and confounded. </s></p>
+<p id="39"><s id="85">“And now,” said Marie, “I believe I've told you everything; so that when my next sick turn comes on, you'll be able to go forward entirely, without consulting me—only about Eva—she requires watching.” </s></p>
+<p id="40"><s id="86">“She seems to be a good child, <hi rend="italic">very</hi>,” said Miss Ophelia; “I never saw a better child.” </s></p>
+<p id="41"><s id="87">“Eva's peculiar,” said her mother, “very. </s>
+<s id="88">There are things about her so singular; she isn't like me, now—a particle;” and Marie sighed, as if this was a truly melancholy consideration. </s></p>
+<p id="42"><s id="89">Miss Ophelia in her own heart said, “I hope she isn't,” but had prudence enough to keep it down. </s></p>
+<p id="43"><s id="90">“Eva always was disposed to be with servants; and I think that well enough with some children. </s>
+<s id="91">Now, I always played with father's little negroes—it never did me any harm. </s>
+<s id="92">But Eva somehow always seems to put herself on an equality with every creature that comes near her. </s>
+<s id="93">It's a strange thing about the child. </s>
+<s id="94">I never have been able to break her of it. </s>
+<s id="95">St. Clare, I believe, encourages her in it. </s>
+<s id="96">The fact is, St. Clare indulges every creature under this roof but his own wife.” </s></p>
+<p id="44"><s id="97">Again Miss Ophelia sat in blank silence. </s></p>
+<p id="45"><s id="98">“Now, there's no way with servants,” said Marie, “but to <hi rend="italic">put</hi> <hi rend="italic">them</hi> <hi rend="italic">down</hi>, and keep them down. </s>
+<s id="99">It was always natural to me, from a child. </s>
+<s id="100">Eva is enough to spoil a whole house-full. </s>
+<s id="101">What she will do when she comes to keep house herself, I'm sure I don't know. </s>
+<s id="102">I hold to being <hi rend="italic">kind</hi> to servants—I always am; but you must make 'em <hi rend="italic">know</hi> <hi rend="italic">their</hi> <hi rend="italic">place</hi>. </s>
+<s id="103">Eva never does; there's no getting into the child's head the first beginning of an idea what a servant's place is! </s>
+<s id="104">You heard her offering to take care of me nights, to let Mammy sleep! </s>
+<s id="105">That's just a specimen of the way the child would be doing all the time, if she was left to herself.” </s></p>
+<p id="46"><s id="106">“Why,” said Miss Ophelia, bluntly, “I suppose you think your servants are human creatures, and ought to have some rest when they are tired.” </s></p>
+<p id="47"><s id="107">“Certainly, of course. </s>
+<s id="108">I'm very particular in letting them have everything that comes convenient. </s>
+<s id="109">Anything that doesn't put one at all out of the way, you know. </s>
+<s id="110">Mammy can make up her sleep some time or other; there's no difficulty about that. </s>
+<s id="111">She's the sleepiest concern that ever I saw; sewing, standing, or sitting, that creature will go to sleep, and sleep anywhere and everywhere. </s>
+<s id="112">No danger but Mammy gets sleep enough. </s>
+<s id="113">But this treating servants as if they were exotic flowers or china vases, is really ridiculous,” said Marie, as she plunged languidly into the depths of a voluminous and pillowy lounge, and drew towards her an elegant cut glass vinaigrette. </s></p>
+<p id="48"><s id="114">“You see,” she continued, in a faint and lady-like voice, like the last dying breath of an Arabian jessamine, or something equally ethereal, “you see, Cousin Ophelia, “I don't often speak of myself. </s>
+<s id="115">It isn't my <hi rend="italic">habit ;</hi> 'tisn't agreeable to me. </s>
+<s id="116">In fact, I haven't strength to do it. </s>
+<s id="117">But there are points where St. Clare and I differ. </s>
+<s id="118">St. Clare never understood me, never appreciated me. </s>
+<s id="119">I think it lies at the root of all my ill health. </s>
+<s id="120">St. Clare means well, I am bound to believe; but men are constitutionally selfish and inconsiderate to women. </s>
+<s id="121">That, at least, is my impression.” </s></p>
+<p id="49"><s id="122">Miss Ophelia, who had not a small share of the genuine New England caution, and a very particular horror of being drawn into family difficulties, now began to foresee something of this kind impending; so, composing her face into a grim neutrality, and drawing out of her pocket about a yard and a quarter of stocking, which she kept as a specific against what Dr. </s>
+<s id="123">Watts asserts to be a personal habit of Satan, when people have idle hands, she proceeded to knit most energetically, shutting her lips together in a way that said, as plain as words could, “You needn't try to make me speak. </s>
+<s id="124">I don't want anything to do with your affairs”—in fact, she looked about as sympathizing as a stone lion. </s>
+<s id="125">But Marie didn't care for that. </s>
+<s id="126">She had got somebody to talk to, and she felt it her duty to talk, and that was enough; and reinforcing herself by smelling again at her vinaigrette, she went on. </s></p>
+<p id="50"><s id="127">“You see I brought my own property and servants into the connection when I married St. Clare, and I am legally entitled to manage them my own way. </s>
+<s id="128">St. Clare had his fortune and his servants, and I'm well enough content he should manage them his way; but St. Clare will be interfering. </s>
+<s id="129">He has wild, extravagant notions about things, particularly about the treatment of servants. </s>
+<s id="130">He really does act as if he set his servants before me, and before himself, too, for he lets them make him all sorts of trouble, and never lifts a finger. </s>
+<s id="131">Now, about some things, St. Clare is really frightful—he frightens me—good-natured as he looks, in general. </s>
+<s id="132">Now, he has set down his foot that, come what will, there shall not be a blow struck in this house, except what he or I strike, and he does it in a way that I really dare not cross him. </s>
+<s id="133">Well, you may see what that leads to, for St. Clare wouldn't raise his hand if every one of them walked over him and I—you see how cruel it would be to require me to make the exertion. </s>
+<s id="134">Now, you know, these servants are nothing but grown-up children.” </s></p>
+<p id="51"><s id="135">“I don't know anything about it, and I thank the Lord that I don't,” said Miss Ophelia, shortly. </s></p>
+<p id="52"><s id="136">“Well, but you will have to know something, and know it to your cost, if you stay here. </s>
+<s id="137">You don't know what a provoking, stupid, careless, unreasonable, childish, ungrateful set of wretches they are.” </s></p>
+<p id="53"><s id="138">Marie seemed wonderfully supported always when she got upon this topic, and she now opened her eyes and seemed quite to forget her languor. </s></p>
+<p id="54"><s id="139">“You don't know, and you can't, the daily, hourly trials that beset a housekeeper from them everywhere and every way. </s>
+<s id="140">But it's no use to complain to St. Clare. </s>
+<s id="141">He talks the strangest stuff. </s>
+<s id="142">He says we have made them what they are, and ought to bear with them. </s>
+<s id="143">He says their faults are all owing to us, and that it would be cruel to make the fault and punish it too. </s>
+<s id="144">He says we shouldn't do any better in their place; just as if one could reason from them to us, you know.” </s></p>
+<p id="55"><s id="145">“Don't you believe that the Lord made them of one blood with us?” said Miss Ophelia, shortly. </s></p>
+<p id="56"><s id="146">“No, indeed, not I! </s>
+<s id="147">A pretty story, truly. </s>
+<s id="148">They are a degraded race.” </s></p>
+<p id="57"><s id="149">“Don't you think they've got immortal souls?” said Miss Ophelia, with increasing indignation. </s></p>
+<p id="58"><s id="150">“Oh, well,” said Marie, yawning, “that of course—nobody doubts that. </s>
+<s id="151">But as to putting<cb n="f"/> them on any sort of equality with us, you know, as if we could be compared, why, it's impossible! </s>
+<s id="152">Now, St. Clare really has talked to me as if keeping Mammy from her husband was like keeping me from mine. </s>
+<s id="153">There's no comparing in this way. </s>
+<s id="154">Mammy couldn't have the feelings that I should. </s>
+<s id="155">It's a different thing, altogether—of course it is—and yet St. Clare pretends not to see it. </s>
+<s id="156">And just as if Mammy could love her little dirty babies as I love Eva. </s>
+<s id="157">Yet St. Clare once really and soberly tried to persuade me that it was my duty, with my weak health, and all I suffer, to let Mammy go back, and take somebody else in her place. </s>
+<s id="158">That was a little too much, even for <hi rend="italic">me</hi> to bear. </s>
+<s id="159">I don't often show my feelings. </s>
+<s id="160">I make it a principle to endure everything in silence; it's a wife's hard lot, and I bear it. </s>
+<s id="161">But I did break out that time; so that he has never alluded to the subject since. </s>
+<s id="162">But I know by his looks, and little things that he says, that he thinks so as much as ever; and it's so trying, so provoking.” </s></p>
+<p id="59"><s id="163">Miss Ophelia looked very much as if she was afraid she should say something; but she rattled away with her needles in a way that had volumes of meaning in it, if Marie could only have understood it. </s></p>
+<p id="60"><s id="164">“So, you just see,” she continued, “what you've got to manage. </s>
+<s id="165">A household without any rule; where servants have it all their own way, do what they please, and have what they please, except so far as I, with my feeble health, have kept up government. </s>
+<s id="166">I keep my cowhide about, and sometimes I do lay it on, but the exertion is always too much for me. </s>
+<s id="167">If St. Clare would only have this thing done as others do”—— </s></p>
+<p id="61"><s id="168">“And how's that?” </s></p>
+<p id="62"><s id="169">“Why, send them to the calaboose, or some other place, to be flogged. </s>
+<s id="170">That's the only way. </s>
+<s id="171">If I wasn't such a poor, feeble piece, I believe I should manage with twice the energy that St. Clare does.” </s></p>
+<p id="63"><s id="172">“And how does St. Clare contrive to manage?” said Miss Ophelia. </s>
+<s id="173">“You say he never strikes a blow.” </s></p>
+<p id="64"><s id="174">“Well, men have a more commanding way, you know; it is easier for them; besides, if you ever looked full in his eye, it's peculiar—that eye; and if he speaks decidedly, there's a kind of flash. </s>
+<s id="175">I'm afraid of it myself; and the servants know they must mind. </s>
+<s id="176">I couldn't do as much by a regular storm and scolding as St. Clare can by one turn of his eye, if once he is in earnest. </s>
+<s id="177">Oh, there's no trouble about St. Clare; that's the reason he's no more feeling for me. </s>
+<s id="178">But you'll find, when you come to manage, that there's no getting along without severity—they are so bad, so deceitful, so lazy.” </s></p>
+<p id="65"><s id="179">“The old tune,” said St. Clare, sauntering in. </s>
+<s id="180">“What an awful account these wicked creatures will have to settle at last, especially for being lazy. </s>
+<s id="181">You see, cousin,” said he, as he stretched himself at full length on a lounge opposite to Marie, “it's wholly inexcusable in them, in the light of the example that Marie and I set them—this laziness.” </s></p>
+<p id="66"><s id="182">“Come, now, St. Clare, you are too bad,” said Marie. </s></p>
+<p id="67"><s id="183">“Am I, now? </s>
+<s id="184">Why, I thought I was talking good, quite remarkably for me. </s>
+<s id="185">I try to enforce your remarks, Marie, always.” </s></p>
+<p id="68"><s id="186">“You know you meant no such thing, St. Clare,” said Marie. </s></p>
+<p id="69"><s id="187">“Oh, I must have been mistaken, then. </s>
+<s id="188">Thank you, my dear, for setting me right.” </s></p>
+<p id="70"><s id="189">“You do really try to be provoking,” said Marie. </s></p>
+<p id="71"><s id="190">“Oh, come, Marie, the day is growing warm, and I have just had a long quarrel with Dolph, which has fatigued me excessively; so, pray be agreeable, now, and let a fellow repose in the light of your smile.” </s></p>
+<p id="72"><s id="191">“What's the matter about Dolph?” said Marie. </s>
+<s id="192">“That fellow's impudence has been growing to a point that is perfectly intolerable to me. </s>
+<s id="193">I only wish I had the undisputed management of him awhile. </s>
+<s id="194">I'd bring him down.” </s></p>
+<p id="73"><s id="195">“What you say, my dear, is marked with your usual acuteness and good sense,” said St. Clare. </s>
+<s id="196">“As to Dolph, the case is this—that he has so long been engaged in imitating my graces and perfections, that he has at last really mistaken himself for his master, and I have been obliged to give him a little insight into his mistake.” </s></p>
+<p id="74"><s id="197">“How?” said Marie. </s></p>
+<p id="75"><s id="198">“Why, I was obliged to let him understand, explicitly, that I preferred to keep <hi rend="italic">some</hi> of my clothes for my own personal wearing; also, I put his magnificence upon an allowance of Cologne water, and actually was so cruel as to restrict him to one dozen of my cambric handkerchiefs. </s>
+<s id="199">Dolph was particularly huffy about it, and I had to talk to him like a father, to bring him round.” </s></p>
+<p id="76"><s id="200">“Oh! St. Clare, when will you learn how to treat your servants? </s>
+<s id="201">Its abominable—the way you indulge them!” said Marie. </s></p>
+<p id="77"><s id="202">“Why, after all, what's the harm of the poor dog's wanting to be like his master; and if I haven't brought him up any better than to find his chief good in Cologne and cambric handkerchiefs, why shouldn't I give them to him?” </s></p>
+<p id="78"><s id="203">“And why haven't you brought him up better?” said Miss Ophelia, with blunt determination. </s></p>
+<p id="79"><s id="204">“Too much trouble—laziness, cousin—laziness—which ruins more souls than you can shake a stick at. </s>
+<s id="205">If it wasn't for laziness, I should have been a perfect angel myself. </s>
+<s id="206">I'm inclined to think that laziness is what your old Dr. </s>
+<s id="207">Botherem, up in Vermont, used to call the ‘essence of moral evil.‘ It's an awful consideration, certainly.” </s></p>
+<p id="80"><s id="208">“I think you slaveholders have an awful responsibility upon you,” said Miss Ophelia. </s>
+<s id="209">“I wouldn't have it for a thousand worlds. </s>
+<s id="210">You ought to educate your slaves, and treat them like reasonable creatures—like immortal creatures, that you've got to stand before the bar of God with. </s>
+<s id="211">That's my mind,” said the good lady, breaking suddenly out with a tide of zeal that had been gaining strength in her mind all the morning. </s></p>
+<p id="81"><s id="212">“Oh! come, come,” said St. Clare, getting up quickly; “what do you know about us?” </s>
+<s id="213">And he sat down to the piano, and rattled a lively piece of music. </s>
+<s id="214">St. Clare had a decided genius for music. </s>
+<s id="215">His touch was brilliant and firm, and his fingers flew over the keys with a rapid and birdlike motion—airy, and yet decided. </s>
+<s id="216">He played piece after piece, like a man who is trying to play himself into a good humor. </s>
+<s id="217">After pushing the music aside, he rose up and said, gaily—“Well, now, Cousin, you've given us a good talk, and done your duty; on the whole, I think the better of you for it. </s>
+<s id="218">I make no manner of doubt that you throw a very diamond of truth at me, though you see it hit me so directly in the face that it wasn't exactly appreciated at first.” </s></p>
+<p id="82"><s id="219">“For my part, I don't see any use in such sort of talk,” said Marie. </s>
+<s id="220">“I'm sure, if anybody does more for servants than we do, I'd like to know who—and it don't do 'em a bit good, not a particle—they get worse and worse. </s>
+<s id="221">As to talking to them, or anything like that, I'm sure I have talked till I was tired and hoarse, telling them their duty, and all that; and I'm sure they can go to church when they like—though they don't understand a word of the sermon, more than so many pigs—</s>
+<s id="222">so it ain't of any great use for them to go, as I see; but they do go—and so they have every chance; but as I said before, they are a degraded race, and always will be, and there isn't any help for them—you can't make anything of them, if you try. </s>
+<s id="223">You see, Cousin Ophelia, I've tried, and you haven't—I was born and bred among them, and I know.” </s></p>
+<p id="83"><s id="224">Miss Ophelia thought she had said enough, and therefore sat silent. </s>
+<s id="225">St. Clare whistled a tune. </s></p>
+<p id="84"><s id="226">“St. Clare, I wish you wouldn't whistle,” said Marie, “it makes my head worse.” </s></p>
+<p id="85"><s id="227">“I won't,” said St. Clare. </s>
+<s id="228">“Is there anything else you wouldn't wish me to do?” </s></p>
+<p id="86"><s id="229">“I wish you <hi rend="italic">would</hi> have some kind of sympathy for my trials—you never have any feeling for me.” </s></p>
+<p id="87"><s id="230">“My dear accusing angel!” said St. Clare. </s></p>
+<p id="88"><s id="231">“It's provoking to be talked to in that way.” </s></p>
+<p id="89"><s id="232">“Then, how will you be talked to? </s>
+<s id="233">I'll talk to order—any way you'll mention—only to give satisfaction.” </s></p>
+<p id="90"><s id="234">A gay laugh from the court rang through<cb n="g"/> the silken curtains of the verandah. </s>
+<s id="235">St. Clare stepped out, and lifting up the curtain, laughed too. </s></p>
+<p id="91"><s id="236">“What is it?” said Miss Ophelia, coming to the railing. </s></p>
+<p id="92"><s id="237">There sat Tom, on a little mossy seat in the court, every one of his buttonholes stuck full of cape jessamines, and Eva, gayly laughing, was hanging a wreath of roses round his neck; and then she sat down on his knee, like a chip-sparrow, still laughing. </s></p>
+<p id="93"><s id="238">“Oh, Tom, you look so funny!” </s></p>
+<p id="94"><s id="239">Tom had a sober, benevolent smile, and seemed, in his quiet way, to be enjoying the fun quite as much as his little mistress. </s>
+<s id="240">He lifted his eyes, when he saw his master, with a half deprecating apologetic air. </s></p>
+<p id="95"><s id="241">“How can you let her?” said Miss Ophelia. </s></p>
+<p id="96"><s id="242">“Why not?” said St. Clare. </s></p>
+<p id="97"><s id="243">“Why—I don't know—it seems so dreadful!” </s></p>
+<p id="98"><s id="244">“You would think no harm in a child's caressing a large dog, even if he was black; but a creature that can think, and reason, and feel, and is immortal, you shudder at—confess it, Cousin. </s>
+<s id="245">I know the feeling among some of you Northerners well enough. </s>
+<s id="246">Not that there is a particle of virtue in our not having it; but custom with us does what Christianity ought to do, obliterates the feeling of personal prejudice. </s>
+<s id="247">I have often noticed, in my travels North, how much stronger this was with you than with us. </s>
+<s id="248">You loathe them as you would a snake or a toad, yet you are indignant at their wrongs. </s>
+<s id="249">You would not have them abused; but you don't want to have anything to do with them yourselves. </s>
+<s id="250">You would send them to Africa, out of your sight and smell, and then send a missionary or two to do up all the self-denial of elevating them compendiously. </s>
+<s id="251">Isn't that it?” </s></p>
+<p id="99"><s id="252">“Well, Cousin,” said Miss Ophelia, thoughtfully, “there may be some truth in this.” </s></p>
+<p id="100"><s id="253">“What would the poor and lowly do without children?” said St. Clare, leaning on the railing, and watching Eva, as she tripped off, leading Tom with her. </s>
+<s id="254">“Your little child is your only true Democrat. </s>
+<s id="255">Tom, now, is a hero to Eva; his stories are wonders in her eyes, his songs and Methodist hymns are better than an opera, and the traps and little bits of trash in his pocket a mine of jewels, and he the most wonderful Tom that ever wore a black skin. </s>
+<s id="256">This is one of the roses of Eden that the Lord has dropped down expressly for the poor and lowly, who get few enough of any other kind.” </s></p>
+<p id="101"><s id="257">“It's strange, Cousin,” said Miss Ophelia;&rdquo; one might almost think you were a <hi rend="italic">professor</hi>, to hear you talk.” </s></p>
+<p id="102"><s id="258">“A professor!” said St. Clare. </s></p>
+<p id="103"><s id="259">“Yes—a professor of religion.” </s></p>
+<p id="104"><s id="260">“Not at all—not a professor, as your town-folks have it—and what is worse, I'm afraid, not a <hi rend="italic">practicer</hi>, either.” </s></p>
+<p id="105"><s id="261">“What makes you talk so, then?” </s></p>
+<p id="106"><s id="262">“Nothing is easier than talking,” said St. Clare. </s>
+<s id="263">“I believe Shakspeare makes somebody say, ‘I could sooner show ten the way to Heaven, than be one of the ten to follow my own showing.‘ Nothing like division of labor. </s>
+<s id="264">My forte lies in talking, and yours, Cousin, lies in doing.” </s></p>
+<rendition xml:id="center"><milestone unit="section" n="2em"/></rendition>
+<p id="107"><s id="265">In Tom's external situation, at this time, there was, as the world says, nothing to complain of. </s>
+<s id="266">Little Eva's fancy for him—the instinctive gratitude and loveliness of a noble nature—had led him to petition her father that he might be her especial attendant whenever she needed the escort of a servant in her walks or rides; and Tom had general orders to let everything else go, and attend to Miss Eva whenever she wanted him—orders which our readers may fancy were far from disagreeable to him. </s>
+<s id="267">He was kept well dressed, for St. Clare was fastidiously particular on this point. </s>
+<s id="268">His stable services were merely a sinecure, and consisted simply in a daily care and inspection, and directing an under servant in his duties—for Marie St. Clare declared that she could not have any smell of the horses about him when he came near her, and that he must positively not be put to any service that would make him unpleasant to her, as her nervous system was entirely inadequate to any trial of that nature—one snuff of anything disagreeable being, according to her account, quite sufficient to close the scene, and pnt an end to all her earthly trials at once. </s>
+<s id="269">Tom, therefore, in his well-brushed broadcloth suit, smooth beaver, glossy boots, faultless wristbands and collar, with his grave, good-natured black face, looked respectable enough to be a Bishop of Carthage, as men of his color were in other ages. </s></p>
+<p id="108"><s id="270">Then, too, he was in a beautiful place—a consideration to which his sensitive race are never indifferent; and he did enjoy with a quiet joy the birds, the flowers, the fountains, the perfume and light and beauty of the court, the silken hangings and pictures and lustres and statuettes and gilding, that made the parlors within a kind of Aladdin's palace to him. </s></p>
+<p id="109"><s id="271">If ever Africa shall show an elevated and cultivated race—and come it must some time—her turn to figure in the great drama of human improvement—life will awake there with a gorgeousness and splendor of which our cold Western tribes faintly have conceived. </s>
+<s id="272">In that far-off mystic land of gold and gems and spices and waving palms and wondrous flowers and miraculous fertility, will awake new forms of art, new styles of splendor; and the negro race, no longer despised and trodden down, will perhaps show forth some of the latest and most magnificent revelations of human life. </s>
+<s id="273">Certainly they will in their gentleness, their lowly docility of mind, their aptitude to repose on a superior mind and rest on a higher power, their childlike simplicity of affection and facility of forgiveness. </s>
+<s id="274">In all these they will exhibit the highest form of the peculiarly <hi rend="italic">Christian</hi> <hi rend="italic">life</hi>—and perhaps, as God chasteneth whom he loveth, he hath chosen poor Africa, in the furnace of affliction, to make her the highest and noblest in that kingdom which he will set up, when every other kingdom has been tried, and failed—for the first shall be last, and the last first. </s></p>
+<p id="110"><s id="275">Was this what Marie St. Clare was thinking of, as she stood, gorgeously dressed, on the verandah, on Sunday morning, clasping a diamond bracelet on her slender wrist? </s>
+<s id="276">Most likely it was. </s>
+<s id="277">Or if it wasn't that, it was something else; for Marie patronized good things, and she was going now, in full force, diamonds, silk, and lace, and jewels, and all, to a fashionable church, to be very religious. </s>
+<s id="278">Marie always made a point to be very pious on Sundays. </s>
+<s id="279">There she stood, so slender, so elegant, so airy and undulating in all her motions, her lace scarf enveloping her like a mist. </s>
+<s id="280">She looked a graceful creature, and she felt very good, and very elegant indeed. </s>
+<s id="281">Miss Ophelia stood at her side, a perfect contrast. </s>
+<s id="282">It was not that she had not as handsome a silk dress and shawl, and as fine a pocket handkerchief, but stiffness and squareness, and bolt uprightness, enveloped her with as indefinite yet appreciable a presence as did grace her elegant neighbor; not the grace of God, however, that is quite another thing! </s></p>
+<p id="111"><s id="283">“Where's Eva?” said Marie. </s></p>
+<p id="112"><s id="284">“The child stopped on the stairs, to say something to Mammy.” </s></p>
+<p id="113"><s id="285">And what was Eva saying to Mammy on the stairs? </s>
+<s id="286">Listen, reader, and you will hear, though Marie does not. </s></p>
+<p id="114"><s id="287">“Dear Mammy, I know your head is aching dreadfully.” </s></p>
+<p id="115"><s id="288">“Lord bless you, Miss Eva, my head allers aches lately. </s>
+<s id="289">You don't need to worry.” </s></p>
+<p id="116"><s id="290">“Well, I'm glad you're going out; and here,” and the little girl threw her arms around her, “Mammy, you shall take my vinaigrette.” </s></p>
+<p id="117"><s id="291">“What! your beautiful gold thing thar, with them diamonds! </s>
+<s id="292">Lor, miss, 'twouldn't be proper, no ways.” </s></p>
+<p id="118"><s id="293">“Why not? </s>
+<s id="294">You need it, and I don't. </s>
+<s id="295">Mamma always uses it for headache, and it'll make you feel better. </s>
+<s id="296">No, you shall take it, to please me, now.” </s></p>
+<p id="119"><s id="297">“Do hear the darlin talk!” said Mammy, as Eva thrust it into her bosom, and kissing her, ran down stairs to her mother. </s></p>
+<p id="120"><s id="298">“What were you stopping for?” </s></p>
+<p id="121"><s id="299">“I was just stopping to give Mammy my vinaigrette, to take to church with her.” </s></p>
+<p id="122"><s id="300">“Eva!” said Marie, stamping impatiently, “your gold vinaigrette to <hi rend="italic">Mammy!</hi> </s>
+<s id="301">When[<pb xml:id="p154"/> column a] will you learn what's proper? </s>
+<s id="302">Go right and take it back this moment!” </s></p>
+<p id="123"><s id="303">Eva looked downcast and aggrieved, and turned slowly. </s></p>
+<p id="124"><s id="304">“I say, Marie, let the child alone; she shall do as she pleases,” said St. Clare. </s></p>
+<p id="125"><s id="305">“St. Clare, how will she ever get along in the world?” said Marie. </s></p>
+<p id="126"><s id="306">“The Lord knows,” said St. Clare; “but she'll get along in heaven better than you or I.” </s></p>
+<p id="127"><s id="307">“Oh, papa, don't,” said Eva, softly touching his elbow; “it troubles mother.” </s></p>
+<p id="128"><s id="308">“Well, Cousin, are you ready to go to meeting?” said Miss Ophelia, turning square about on St. Clare. </s></p>
+<p id="129"><s id="309">“I'm not going, thank you.” </s></p>
+<p id="130"><s id="310">“I do wish St. Clare ever would go to church,” said Marie; “but he hasn't a particle of religion about him. </s>
+<s id="311">It really isn't respectable.” </s></p>
+<p id="131"><s id="312">“I know it,” said St. Clare. </s>
+<s id="313">“You ladies go to church to learn how to get along in the world, I suppose, and your piety sheds respectability on us. </s>
+<s id="314">If I did go at all, I would go where Mammy goes—there's something to keep a fellow awake there, at least.” </s></p>
+<p id="132"><s id="315">“What! those shouting Methodists? </s>
+<s id="316">Horrible!” said Marie. </s></p>
+<p id="133"><s id="317">“Anything but the dead sea of your respectable churches, Marie. </s>
+<s id="318">Positively it's too much to ask of a man. </s>
+<s id="319">Eva, do you like to go? </s>
+<s id="320">Come, stay at home and play with me.” </s></p>
+<p id="134"><s id="321">“Thank you, papa, but I'd rather go to church.” </s></p>
+<p id="135"><s id="322">“Isn't it dreadful tiresome?” said St. Clare. </s></p>
+<p id="136"><s id="323">“I think it is tiresome some,” said Eva; and I am sleepy, too, but I try to keep awake.” </s></p>
+<p id="137"><s id="324">“What do you go for, then?” </s></p>
+<p id="138"><s id="325">“Why, you know, papa,” she said, in a whisper, “Cousin told me that God wants to have us; and he gives us everything, you know, and it isn't much to do it if he wants us to. </s>
+<s id="326">It isn't so very tiresome, after all.” </s></p>
+<p id="139"><s id="327">“You sweet little obliging soul,” said St. Clare, kissing her, “go along, that's a good girl, and pray for me.” </s></p>
+<p id="140"><s id="328">“Certainly, I always do,” said the child, as she sprung after her mother into the carriage. </s></p>
+<p id="141"><s id="329">St. Clare stood on the steps and kissed his hand to her as the carriage drove away; large tears were in his eyes. </s></p>
+<p id="142"><s id="330">“Oh, Evangeline! rightly named,” he said; “hath not God made thee an evangel to me?” </s></p>
+<p id="143"><s id="331">So he felt a moment, and then—he smoked a cigar and read the <hi rend="italic">Picayune</hi>, and forgot his little gospel. </s>
+<s id="332">Was he much unlike other folks? </s></p>
+<p id="144"><s id="333">“You see, Evangeline,” said her mother, “it's always right and proper to be kind to servants, but it isn't proper to treat them <hi rend="italic">just</hi> as we would our relations or people in our own class of life. </s>
+<s id="334">Now, if Mammy was sick, you wouldn't want to put her in your own bed.” </s></p>
+<p id="145"><s id="335">“I should feel just like it, mamma,” said Eva, “because then it would be handier to take care of her, and because, you know, my bed is better than hers.” </s></p>
+<p id="146"><s id="336">[note: Begin misplaced. \note]Marie was in utter despair at the entire want of moral perception evinced in this reply. </s></p>
+<p id="147"><s id="337">“What can I do to make this child understand me?” she said. </s></p>
+<p id="148"><s id="338">“Nothing,” said Miss Ophelia, significantly. </s></p>
+<p id="149"><s id="339">Eva looked sorry and disconcerted for a moment; but children, luckily, do not keep to one impression long, and in a few moments she was merrily laughing at various things which she saw from the coach windows as it rattled along. </s></p>
+<p id="150"><s id="340">“Well, ladies,” said St. Clare, as they were comfortably seated at the dinner table, “and what was the bill of fare at church to-day?” </s></p>
+<p id="151"><s id="341">“Oh, Dr. G—— preached a splendid sermon,” said Marie. </s>
+<s id="342">“It was just such a sermon as you ought to hear; it expressed all my views exactly.” </s></p>
+<p id="152"><s id="343">“It must have been very improving,” said St. Clare. </s>
+<s id="344">“The subject must have been an extensive one.” </s></p>
+<p id="153"><s id="345">“Well, I mean all my views about society and such things,” said Marie. </s>
+<s id="346">“The text was, ‘He hath made everything beautiful in its season;‘ and he showed how all the orders and distinctions in society came from God; and that it was so appropriate, you know, and beautiful, that some should be high and some low, and that some were born to rule and some to serve, and all that, you know, and he applied it so well to all this ridiculous fuss that is made about slavery, and he proved distinctly that the Bible was on our side, and supported all our institutions so convincingly. </s>
+<s id="347">I only wish you'd heard him.” </s></p>
+<p id="154"><s id="348">“Oh, I didn't need it,” said St. Clare. </s>
+<s id="349">“I can learn what does me as much good as that from the Picayune any time, and smoke a cigar besides, which I can't do, you know, in a church.” </s></p>
+<p id="155"><s id="350">“Why,” said Miss Ophelia, “don't you believe in these views?” </s></p>
+<p id="156"><s id="351">“Who—I? </s>
+<s id="352">You know I'm such a graceless dog that these religious aspects of such subjects don't edify me much. </s>
+<s id="353">If I was to say anything on this slavery matter, I would say out fair and square, ‘we're in for it—we've got 'em, and mean to keep 'em—it's for our convenience and our interest—for that's the long and short of it—that's just the whole of what all this sanctied stuff amounts to, after all; and I think that will be intelligible to everybody, everywhere.” </s></p>
+<p id="157"><s id="354">“I do think, Augustine, you are so irreverent,” said Marie. </s>
+<s id="355">“I think it's shocking to hear you talk.” </s></p>
+<p id="158"><s id="356">“Shocking! it's the truth. </s>
+<s id="357">This religious talk on such matters—why don't they carry it a little farther, and show the beauty, in its season, of a fellow's taking a glass too much, and sitting a little too late over his cards, and various providential arrangements of that sort, which are pretty frequent among us young men—we'd like to hear that those are right and godly, too.” </s></p>
+<p id="159"><s id="358">“Well,” said Miss Ophelia, “do you think slavery right or wrong?” </s></p>
+<p id="160"><s id="359">“I'm not going to have any of your horrid New England directness, Cousin,” said St. Clare, gaily. </s>
+<s id="360">“If I answer that question, I know you'll be at me with half a dozen others, each one harder than the last, and I'm not a-going to define my position. </s>
+<s id="361">I am one of the sort that lives by throwing stones at other people's glass houses, but I never mean to put up one for them to stone.” </s></p>
+<p id="161"><s id="362">“That's just the way he's always talking,” said Marie; “you can't get any satisfaction out of him. </s>
+<s id="363">I believe it's just because he don't like religion, that he's always running out in this way he's been doing.” </s></p>
+<p id="162"><s id="364">“Religion!” said St. Clare, in a tone that made both ladies look at him. </s>
+<s id="365">“Religion! Is what you hear at church religion? </s>
+<s id="366">Is that which can bend and turn, and descend and ascend, to fit every crooked phase of selfish, worldly society, religion? </s>
+<s id="367">Is that religion which is less scrupulous, less generous, less just, less considerate for man, than even my own ungodly, worldly, blinded nature? </s>
+<s id="368">No! When I look for a religion, I must look for something above me, and not something beneath.” </s></p>
+<p id="163"><s id="369">“Then you don't believe that the Bible justifies slavery,” said Miss Ophelia. </s></p>
+<p id="164"><s id="370">“The Bible was my <hi rend="italic">mother's</hi> book,” said St. Clare. </s>
+<s id="371">“By it she lived and died, and I would be very sorry to think it did. </s>
+<s id="372">I'd as soon desire to have it proved that my mother could drink brandy, chew tobacco, and swear, by way of satisfying me that I did right in doing the same. </s>
+<s id="373">It wouldn't make me at all more satisfied with these things in myself, and it would take from me the comfort of respecting her; and it really is a comfort in this world to have anything one can respect. </s>
+<s id="374">In short, you see,” said he, suddenly resuming his gay tone, “all I want is that different things be kept in different boxes. </s>
+<s id="375">The whole frame-work of society, both in Europe and America, is made up of various things which will not stand the scrutiny of any very ideal standard of morality. </s>
+<s id="376">It's pretty generally understood that men don't aspire after the absolute right, but only to do about as well as the rest of the world. </s>
+<s id="377">Now, when any one speaks up like a man, and says slavery is necessary to us; we can't get along without it; we should be beggared if we give it up, and, of course, we mean to hold on to it—this is strong, clear, well-defined language; it has the respectability of truth to it, and, if we may judge by their practice, the majority of the world will bear us out in it. </s>
+<s id="378">But when he begins to put on a long face, and snuffle, and quote Scripture, I incline to think he isn't much better than he should be.
+<p id="165"><s id="379">“You are very uncharitable,” said Marie. </s></p>
+<p id="166"><s id="380">“Well,” said St. Clare, “suppose that something should bring down the price of cotton once and forever, and make the whole slave property a drug in the market, don't you think we should soon have another version of the scripture doctrine? </s>
+<s id="381">What a flood of light would pour into the church all at once, and how immediately it would be discovered that everything in the Bible and reason went the other way!” </s></p>
+<p id="167"><s id="382">“Well, at any rate,” said Marie, as she reclined herself on a lounge, “I'm thankful I'm born where slavery exists, and I believe it's right; indeed, I feel it must be; and, at any rate, I'm sure I couldn't get along without it.” </s></p>
+<p id="168"><s id="383">“I say, what do you think, Pussy?” said her father to Eva, who came in at this moment with a flower in her hand. </s></p>
+<p id="169"><s id="384">“What about, papa?” </s></p>
+<p id="170"><s id="385">“Why, which do you like the best, to live as they do at your uncle's up in Vermont, or to have a housefull of servants as we do?” </s></p>
+<p id="171"><s id="386">“Oh, of course our way is the pleasantest,” said Eva? </s></p>
+<p id="172"><s id="387">“Why so?” said St. Clare, stroking her head. </s></p>
+<p id="173"><s id="388">“Why, it makes so many more round you to love, you know,” said Eva, looking up earnestly. </s></p>
+<p id="174"><s id="389">“Now, that's just like Eva,” said Marie—“just one of her odd speeches.” </s></p>
+<p id="175"><s id="390">“Is it an odd speech, papa?” said Eva, whisperingly, as she got upon his knee. </s></p>
+<p id="176"><s id="391">“Rather, as this world goes, Pussy,” said St. Clare. [note: End misplaced section. \note] </s>
+<s id="392">But where has my little Eva been all dinner-time?” </s></p>
+<p id="177"><s id="393">“Oh, I've been up in Tom's room, hearing him sing, and Aunt Dinah gave me my dinner.” </s></p>
+<p id="178"><s id="394">“Hearing Tom sing, hey!” </s></p>
+<p id="179"><s id="395">“Oh, yes! he sings such beautiful things about the New Jerusalem, and bright angels, and the land of Canaan.” </s></p>
+<p id="180"><s id="396">“I dare say; it's better than the <hi rend="italic">opera</hi>, isn't it?” </s></p>
+<p id="181"><s id="397">“Yes, and he's going to teach them to me.” </s></p>
+<p id="182"><s id="398">“Singing lessons, hey! you <hi rend="italic">are</hi> coming on.” </s></p>
+<p id="183"><s id="399">“Yes, he sings for me, and I read to him in my Bible, and he explains what it means, you know.” </s></p>
+<p id="184"><s id="400">“On my word,” said Marie, laughing, “that is the latest joke of the season.” </s></p>
+<p id="185"><s id="401">“Tom isn't a bad hand, now, at explaining Scripture, I'll dare swear,” said St. Clare. </s>
+<s id="402">“Tom has a natural genius for religion. </s>
+<s id="403">I wanted the horses out early this morning, and I stole up to Tom's cubiculum there, over the stables, and there I heard him holding a meeting by himself; and, in fact, I haven't heard anything quite so savory as Tom's prayer this some time. </s>
+<s id="404">He put in for me with a zeal that was quite apostolic.” </s></p>
+<p id="186"><s id="405">“Perhaps he guessed you were listening. </s>
+<s id="406">I've heard of that trick before.” </s></p>
+<p id="187"><s id="407">“If he did, he wasn't very politic, for he gave the Lord his opinion of me pretty freely. </s>
+<s id="408">Tom seemed to think there was decidedly room for improvement in me, and seemed very earnest that I should be converted.” </s></p>
+<p id="188"><s id="409">“I hope you'll lay it to heart,” said Miss Ophelia. </s></p>
+<p id="189"><s id="410">“I suppose you are much of the same opinion,” said St. Clare. </s>
+<s id="411">“Well, we shall see, shan't we, Eva?” </s></p>
+$l<hi rend="smallcaps">TO BE CONTINUED.</hi>$r}c
+{p

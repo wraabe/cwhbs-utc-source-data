@@ -1,0 +1,23 @@
+
+
+Fixed f ligatures
+Fixed italics and small caps
+Fixed EOL hyphens and em dashes
+
+
+Using ReGex to review contraction spacing.Completed no_num_hardcov PB: ch 1, 2, 4, 8, 20, 21, 30
+
+on 't|on\\,'t|'t is|'t\\,is|'t will|'t\\,will|dar 's|dar\\,'s|there 's|there\\,'s|'t was|'t\\,was|t'\ other|t'\\,other|t'\ would|t'\\,would|un\ 's|un\\,'s|ar\ 's|ar\\,'s|we\ 's|we\\,'s|'t\ all|'t\\,all|than\ 's|than\\,'s|what\ 's|what\\,'s|they\ 's|they\\,'s|there\ 's|there\\,'s|ther\ 's|ther\\,'s|can\ 't|can\\,'t|ye\ 'll|ye\\,'ll|it\ 's|it\\,'s|it\ 'll|it\\,'ll|what\ 's|what\\,'s|that\ 's|that\\,'s|gal\ 's|gal\\,'s|tom\ 's|tom\\,'s|let\\,'s|let 's|lizy\ 's|lizy\\,'s|thar 's|thar\\,'s|what 's|what\\,'s|'t\\,were|'t were|ye 'r|ye\\,'r|who\ 's|who\\,'s
+
+
+Add:
+
+
+First line, suitable for insertion in NoteTab REGEX (but remove end-of-line break), is a list of inconsistently or ambiguosly spaced contractions. Not case sesnsitive.
+
+
+\,	Thin space, matches measurement
+{\,}	Relative thin space: 1) medium space in thickly spaced type 2) hair space in thinly spaced type
+~	Medium space, matches typical measurement
+{~}	Relative medium space: 1) thin space in thinly spaced type 2) thick space in thickly spaced type
+ 

@@ -1,0 +1,8 @@
+Transcription files are named by installment (National Era Consecutive issue number sequence), not chapter. 
+
+See "Clifton_Waller_Barrett_CASE_Updated_Encoding" for chapter number and Era issue number embedded in file name. 
+
+A "c" number corresponds to J-2v first edition. 
+
+An "mc" number refers to "modified," that since chapter number sequence in *Era* no longer corresponds after several partial chapters reprinted in installments
+one may identify a chapter by the familiar first-edition designation, which does not correspond to the transcribed Era chapter number.  

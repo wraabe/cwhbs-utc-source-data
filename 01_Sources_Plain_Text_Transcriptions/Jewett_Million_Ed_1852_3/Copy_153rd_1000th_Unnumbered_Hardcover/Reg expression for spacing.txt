@@ -1,0 +1,15 @@
+HC 3, 5 and 6 are done
+
+Also see PB-pers-hardcov-Cleanup of encoding.txt
+
+Finding Spaces in Contractions
+
+Reg. Expr.: \s('m|'ll|'s|'ve|'d|'r|n't|is|'t|'r)
+
+Replace w/: \\\,$1
+
+
+
+Reg. Expr.: ([ei]|\s)('m|'ll|'s|'ve|'d|'r|n't|is|'t|'r|an't)|t'\s
+
+Replace w/: \\\,$2

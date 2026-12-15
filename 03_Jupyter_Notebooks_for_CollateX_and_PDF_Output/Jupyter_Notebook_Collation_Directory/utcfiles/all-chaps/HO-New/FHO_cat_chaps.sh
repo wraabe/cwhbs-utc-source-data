@@ -1,0 +1,2 @@
+#!/bin/zsh
+cat FHOCh01.xml FHOch02.xml FHOch03.xml FHOch04.xml FHOch05.xml FHOch06.xml FHOch07.xml FHOch08.xml FHOch09.xml FHOch10.xml FHOch11.xml FHOch12.xml FHOch13.xml FHOch14.xml FHOch15.xml FHOch16.xml FHOch17.xml FHOch18.xml FHOch19.xml FHOch20.xml FHOch21.xml FHOch22.xml FHOch23.xml FHOch24.xml FHOch25.xml FHOch26.xml FHOch27.xml FHOch28.xml FHOch29.xml FHOch30.xml FHOch31.xml FHOch32.xml FHOch33.xml FHOch34.xml FHOch35.xml FHOch36.xml FHOch37.xml FHOch38.xml FHOch39.xml FHOch40.xml FHOch41.xml FHOch42.xml FHOch43.xml FHOch44.xml FHOch45.xml > Era_All-Chaps.xml

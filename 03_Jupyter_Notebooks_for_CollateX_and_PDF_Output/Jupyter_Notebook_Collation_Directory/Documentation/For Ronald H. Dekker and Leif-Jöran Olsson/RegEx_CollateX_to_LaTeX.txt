@@ -1,0 +1,90 @@
+
+============
+BASIC PATERN
+============
+
+\edtext{~~~~}{\variant{~~~~ {\quad}\textit{SIGLUM}}{\varExplain{
+}}
+}
+
+============
+\edtext{~~~}{\Aendnote{] ~~~{\quad}\textit{SIGLUM}
+}}
+
+
+============
+HISTORICAL No MS VERTICAL
+============
+
+RegEx Find: 
+
+(^\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|)
+                    ^ (w/o MS)
+
+RegEx Rep: 
+\\edtext\{\2\}\{\\Aendnote\{\] \4\{\\quad\}\\textit\{Era}\;\ \6\{\\quad\}\\textit\{J-M};\ \8\{\\quad\}\\textit\{J-Ill};\ \10\{\\quad\}\\textit\{HO-New}\n\}\}
+
+============
+VARIANT No MS VERTICAL
+============
+
+RegEx Find:
+(^\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|)
+
+RegEx Replace (with Explain):
+\\edtext\{\2\}\{\\variant\{\4\{\\quad\}\\textit\{Era}\;\ \6\{\\quad\}\\textit\{J-M};\ \8\{\\quad\}\\textit\{J-Ill};\ \10\{\\quad\}\\textit\{HO-New}\{\\quad\}//\n\}\{\\varExplain\{\{\\quad\}\/\/\{\\quad\}\n\n\n\}\}\}
+
+RegEx Replace (no Explain):
+\\edtext\{\2\}\{\\variant\{\4\{\\quad\}\\textit\{Era}\;\ \6\{\\quad\}\\textit\{J-M};\ \8\{\\quad\}\\textit\{J-Ill};\ \10\{\\quad\}\\textit\{HO-New}\{\\quad\}//\n\}\}
+
+
+============
+VARIANT With MS HORIZONTAL
+============
+
+\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|
+
+\\edtext\{\2\}\{\\variant\{\1\{\\quad\}\\textit\{MS}\;\ \3{\\quad\}\\textit\{Era};\ \4{\\quad\} \\textit\{J-M};\ \5{\\quad\}\\textit\{J-Ill};\ \6{\\quad\}\\textit\{HO-New\}\{\\quad\}//\n\}\{\\varExplain\{\{\\quad\}\/\/\{\\quad\}\n\n\n\}\}\}
+
+
+============
+HISTORICAL With MS HORIZONTAL
+============
+
+\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|\n\|\ [A-F]\ \|\ (.*)\|
+
+\\edtext\{\3\}\{\\Aendnote\{\] \1\{\\quad\}\\textit\{MS}\;\ \3{\\quad\}\\textit\{Era};\ \4{\\quad\} \\textit\{J-M};\ \5{\\quad\}\\textit\{J-Ill};\ \6{\\quad\}\\textit\{HO-New\}\n\}\}
+
+
+============
+HISTORICAL WITH MS VERTICAL
+============
+
+RegEx Find: 
+
+(^\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|)
+                    ^ (w/o MS)
+
+RegEx Rep: (w/ MS)
+\\edtext\{\4\}\{\\Aendnote\{\] \2\{\\quad\}\\textit\{MS}\;\ \6\{\\quad\}\\textit\{Era};\ \8\{\\quad\}\\textit\{J-M};\ \10\{\\quad\}\\textit\{J-Ill};\ \12\{\\quad\}\\textit\{HO-New}\n\}\}
+
+
+
+
+
+============
+VARIANT WITH MS VERTICAL
+============
+
+(^\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|[\s]*)([\S]*)([\s]*\|)
+
+
+RegEx Replace:
+\\edtext\{\4\}\{\\variant\{\2\{\\quad\}\\textit\{MS}\;\ \6\{\\quad\}\\textit\{Era};\ \8\{\\quad\}\\textit\{J-M};\ \10\{\\quad\}\\textit\{J-Ill};\ \12\{\\quad\}\\textit\{HO-New}\{\\quad\}//\n\}\{\\varExplain\{\{\\quad\}\/\/\{\\quad\}\n\n\n\}\}\}
+
+
+
+
+
+
+

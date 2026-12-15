@@ -1,0 +1,18 @@
+State vs. Ideal Copy
+
+JPB
+
+State has following:
+ - "[td: /td]" means type damage, discernible or partially visible in one copy, very unlikely as correction or alteration. The td reading is approximated if partially visible but not transcribed if not visible in copy.  
+
+State does NOT have:
+ - inferred reading
+ - obvious error
+
+
+Ideal Copy has: 
+ - "[nfr:  /nfr]"  inferred reading, i.e., probable type damage but not visible in any copy. The inferred reading is transcribed even if not visible. 
+ - "[err: /err]" means obvious error
+
+Ideal Copy does NOT have:
+ - type damage

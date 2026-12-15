@@ -1,0 +1,215 @@
+<pb xml:id="p38"/>
+<p id="0"><s id="0">CHAPTER X.<lb/><hi rend="smallcaps">the</hi> <hi rend="smallcaps">property</hi> <hi rend="smallcaps">is</hi> <hi rend="smallcaps">carried</hi> <hi rend="smallcaps">off.</hi> </s></p>
+{#}
+<p id="1"><s id="1"><hi rend="smallcaps">The</hi> February morning looked gray and drizzling through the window of Uncle Tom's cabin. </s>
+<s id="2">It looked on downcast faces, the images of mournful hearts. </s>
+<s id="3">The little table stood out before the fire, covered with an ironing-cloth; a coarse but clean shirt or two, fresh from the iron, hung on the back of a chair by the fire, and Aunt Chloe had another spread out before her on the table. </s>
+<s id="4">Carefully she rubbed and ironed every fold and every hem, with the most scrupulous exactness, every now and then raising her hand to her face to wipe off the tears that were coursing down her cheeks. </s></p>
+<p id="2"><s id="5">Tom sat by, with his Testament open on his knee, and his head leaning upon his hand;—but neither spoke. </s>
+<s id="6">It was yet early, and the children lay all asleep together in their little rude trundle-bed. </s></p>
+<p id="3"><s id="7">Tom, who had, to the full, the gentle, domestic heart, which, woe for them! has been a peculiar characteristic of his unhappy race, got up and walked silently to look at his children. </s></p>
+<p id="4"><s id="8">“It's the last time!” he said. </s></p>
+<p id="5"><s id="9">Aunt Chloe did not answer, only rubbed away over and over on the coarse shirt, already as smooth as hands could make it; and finally setting her iron suddenly down with a despairing plunge, she sat down to the table, and “lifted up her voice and wept.” </s></p>
+<p id="6"><s id="10">“S'pose we must be resigned; but O, Lord! how ken I? </s>
+<s id="11">If I know'd anything whar you's goin', or how they'd sarve you! </s>
+<s id="12">Missis says she'll try and 'deem ye, in a year or two; but Lor! nobody never comes up that goes down thar! </s>
+<s id="13">They kills 'em! </s>
+<s id="14">I've hearn 'em tell how dey works 'em up on dem ar plantations.” </s></p>
+<p id="7"><s id="15">“There'll be the same God there, Chloe, that there is here.” </s></p>
+<p id="8"><s id="16">“Well,” said Aunt Chloe, “s'pose dere will; but de Lord lets drefful things happen sometimes.[nfr: sometimes<.> /nfr] </s>
+<s id="17">I don't seem to get no comfort dat way.” </s></p>
+<p id="9"><s id="18">“I'm in the Lord's hands,” said Tom; “nothin' can go no furder than he lets it;—and thar's <hi rend="italic">one</hi> thing I can thank him for. </s>
+<s id="19">It's <hi rend="italic">me</hi> that's sold and going down, and not you nur the chil'en. </s>
+<s id="20">Here you're safe;—what comes will come only on me; and the Lord, he'll help me,—I know he will.” </s></p>
+<p id="10"><s id="21">Ah, brave, manly heart,—smothering thine own sorrow, to comfort thy beloved ones! </s>
+<s id="22">Tom<pb xml:id="p39"/> spoke with a thick utterance, and with a bitter choking in his throat,—but he spoke brave and strong. </s></p>
+<p id="11"><s id="23">“Let's think on our marcies!” he added, tremulously, as if he was quite sure he needed to think on them very hard indeed. </s></p>
+<p id="12"><s id="24">“Marcies!” said Aunt Chloe; “don't see no marcy in 't! 'tan't right! tan't right it should be so! </s>
+<s id="25">Mas'r never ought ter left it so that ye <hi rend="italic">could</hi> be took for his debts. </s>
+<s id="26">Ye've arnt him all he gets for ye, twice over. </s>
+<s id="27">He owed ye yer freedom, and ought ter gin 't to yer years ago. </s>
+<s id="28">Mebbe he can't help himself now, but I feel it's wrong. </s>
+<s id="29">Nothing can't beat that ar out o' me. </s>
+<s id="30">Sich a faithful crittur as ye've been,—and allers sot his business 'fore yer own every way,—and reckoned on him more than yer own wife and chil'en! </s>
+<s id="31">Them as sells heart's love and heart's blood, to get out thar scrapes, de Lord'll be up to 'em!” </s></p>
+<p id="13"><s id="32">“Chloe! now, if ye love me, ye won't talk so, when perhaps jest the last time we'll ever have together! </s>
+<s id="33">And I'll tell ye, Chloe, it goes agin me to hear one word agin Mas'r. </s>
+<s id="34">Wan't he put in my arms a baby?—it's natur I should think a heap of him. </s>
+<s id="35">And he couldn't be spected to think so much of poor Tom. </s>
+<s id="36">Mas'rs is used to havin' all these yer things done for 'em, and nat'lly they don't think so much on't. </s>
+<s id="37">They can't be spected to, no way. </s>
+<s id="38">Set him 'longside of other Mas'rs—who's had the treatment and the livin' I've had? </s>
+<s id="39">And he never would have let this yer come on me, if he could have seed it aforehand. </s>
+<s id="40">I know he wouldn't.” </s></p>
+<p id="14"><s id="41">“Wal, any way, thar's wrong about it <hi rend="italic">somewhar</hi>,” said Aunt Chloe, in whom a stubborn sense of justice was a predominant trait; “I can't jest make out whar 'tis, but thar's wrong somewhar, I'm <hi rend="italic">clar</hi> o' that.” </s></p>
+<p id="15"><s id="42">“Yer ought to look up to the Lord above—he's above all—thar don't a sparrow fall without him.” </s></p>
+<p id="16"><s id="43">“It don't seem to comfort me, but I spect it orter,” said Aunt Chloe. “But dar's no use talkin'; I'll jes wet up de corn-cake, and get ye one good breakfast, 'cause nobody knows when you'll get another.” </s></p>
+<p id="17"><s id="44">In order to appreciate the sufferings of the negroes sold south, it must be remembered that all the instinctive affections of that race are peculiarly strong. </s>
+<s id="45">Their local attachments are very abiding. </s>
+<s id="46">They are not naturally daring and enterprising, but home-loving and affectionate. </s>
+<s id="47">Add to this all the terrors with which ignorance invests the unknown, and add to this, again, that selling to the south is set before the negro from childhood as the last severity of punishment. </s>
+<s id="48">The threat that terrifies more than whipping or torture of any kind is the threat of being sent down river. </s>
+<s id="49">We have ourselves heard this feeling expressed by them, and seen the unaffected horror with which they will sit in their gossiping hours, and tell frightful stories of that “down river,” which to them is </s></p>
+<lg id="18">
+<l id="50">“That undiscovered country, from whose bourn</l>
+<l id="51">No traveller returns."</l>
+</lg>
+<p id="19"><s id="52">A missionary among the fugitives in Canada told us that many of the fugitives confessed themselves to have escaped from comparatively kind masters, and that they were induced to brave the perils of escape, in almost every case, by the desperate horror with which they regarded being sold south,—a doom which was hanging either over themselves or their husbands, their wives or children. </s>
+<s id="53">This nerves the African, naturally patient, timid and unenterprising, with heroic courage, and leads him to suffer hunger, cold, pain, the perils of the wilderness, and the more dread penalties of re-capture. </s></p>
+<p id="20"><s id="54">The simple morning meal now smoked on the table, for Mrs. Shelby had excused Aunt Chloe's attendance at the great house that morning. </s>
+<s id="55">The poor soul had expended all her little energies on this farewell feast,—had killed and dressed her choicest chicken, and prepared her corn-cake with scrupulous exactness, just to her husband's taste, and brought out certain mysterious jars on the mantel-piece, some preserves that were never produced except on extreme occasions. </s></p>
+<p id="21"><s id="56">“Lor, Pete,” said Mose, triumphantly, “han't we got a buster of a breakfast!” at the same time catching at a fragment of the chicken. </s></p>
+<p id="22"><s id="57">Aunt Chloe gave him a sudden box on the ear. “Thar, now! crowing over the last breakfast your poor daddy's gwine to have to home!” </s></p>
+<p id="23"><s id="58">“O, Chloe!” said Tom, gently. </s></p>
+<p id="24"><s id="59">“Wal, I can't help it,” said Aunt Chloe, hiding her face in her apron; “I's so tossed about, it makes me act ugly.” </s></p>
+<p id="25"><s id="60">The boys stood quite still, looking first at their father and then at their mother, while the baby, climbing up her clothes, began an imperious, commanding cry. </s></p>
+<p id="26"><s id="61">“Thar!” said Aunt Chloe, wiping her eyes and taking up the baby; “now I's done, I hope,—now do eat something. </s>
+<s id="62">This yer's my nicest chicken. </s>
+<s id="63">Thar, boys, ye shall have some, poor critturs! </s>
+<s id="64">Yer mammy's been cross to yer.” </s></p>
+<p id="27"><s id="65">The boys needed no second invitation, and went in with great zeal for the eatables; and it was well they did so, as otherwise there would have been very little performed to any purpose by the party. </s></p>
+<p id="28"><s id="66">“Now,” said Aunt Chloe, bustling about after breakfast, “I must put up yer clothes. </s>
+<s id="67">Jest like as not, he'll take 'em all away. </s>
+<s id="68">I know thar ways—mean as dirt, they is! </s>
+<s id="69">Wal, now, yer flannels for rhumatis is in this corner; so be car'ful, 'cause there won't nobody make ye no more. </s>
+<s id="70">Then here's yer old shirts, and these yer is new ones. </s>
+<s id="71">I toed off these yer stockings last night, and put de ball in em to mend with. </s>
+<s id="72">But Lor! who'll ever mend for ye?” and Aunt Chloe, again overcome, laid her head on the box side, and sobbed. </s>
+<s id="73">“To think on't! no crittur to do for ye, sick or well? </s>
+<s id="74">I don't railly think I ought ter be good now!” </s></p>
+<p id="29"><s id="75">The boys, having eaten everything there was on the breakfast-table, began now to take some thought of the case; and, seeing their mother crying, and their father looking very sad, began to whimper and put their hands to their eyes. </s>
+<s id="76">Uncle Tom had the baby on his knee, and was letting her enjoy herself to the utmost extent, scratching his face and pulling his hair, and occasionally breaking out into clamorous explosions of delight, evidently arising out of her own internal reflections. </s></p>
+<p id="30"><s id="77">“Ay, crow away, poor crittur!” said Aunt Chloe; “ye'll have to come to it, too! ye'll live to see yer husband sold, or mebbe be sold yerself; and these yer boys, they's to be sold, I s'pose, too, jest like as not, when they gets good for somethin'; an't no use in niggers havin nothin'!” </s></p>
+<p id="31"><s id="78">Here one of the boys called out, “Thar's Missis a-comin in!” </s></p>
+<pb xml:id="p40"/>
+<p id="32"><s id="79">“She can't do no good; what's she coming for?” said Aunt Chloe. </s></p>
+<p id="33"><s id="80">Mrs. Shelby entered. </s>
+<s id="81">Aunt Chloe set a chair for her in a manner decidedly gruff and crusty.[nfr: crusty<.> /nfr] 
+She did not seem to notice either the action or the manner. </s>
+<s id="82">She looked pale and anxious. </s></p>
+<p id="34"><s id="83">“Tom,” she said, “I come to—” and stopping suddenly, and regarding the silent group, she sat down in the chair, and, covering her face with her handkerchief, began to sob. </s></p>
+<p id="35"><s id="84">“Lor, now, Missis, don't—don't!” said Aunt Chloe, bursting out in her turn; and for a few moments they all wept in company. </s>
+<s id="85">And in those tears they all shed together, the high and the lowly, melted away all the heart-burnings and anger of the oppressed. </s>
+<s id="86">O, ye who visit the distressed, do ye know that everything your money can buy, given with a cold, averted face, is not worth one honest tear shed in real sympathy? </s></p>
+<p id="36"><s id="87">“My good fellow,” said Mrs. Shelby, “I can't give you anything to do you any good. </s>
+<s id="88">If I give you money, it will only be taken from you. </s>
+<s id="89">But I tell you solemnly, and before God, that I will keep trace of you, and bring you back as soon as I can command the money;—and, till then, trust in God!” </s></p>
+<p id="37"><s id="90">Here the boys called out that Mas'r Haley was coming, and then an unceremonious kick pushed open the door. </s>
+<s id="91">Haley stood there in very ill humor, having ridden hard the night before, and being not at all pacified by his ill success in recapturing his prey. </s></p>
+<p id="38"><s id="92">“Come,” said he, “ye nigger, ye'r ready? </s>
+<s id="93">Servant, ma'am!” said he, taking off his hat, as he saw Mrs. Shelby. </s></p>
+<p id="39"><s id="94">Aunt Chloe shut and corded the box, and, getting up, looked gruffly on the trader, her tears seeming suddenly turned to sparks of fire. </s></p>
+<p id="40"><s id="95">Tom rose up meekly, to follow his new master, and raised up his heavy box on his shoulder. </s>
+<s id="96">His wife took the baby in her arms to go with him to the wagon, and the children, still crying, trailed on behind. </s></p>
+<p id="41"><s id="97">Mrs. Shelby, walking up to the trader, detained him for a few moments, talking with him in an earnest manner; and while she was thus talking, the whole family party proceeded to a wagon, that stood ready harnessed at the door. </s>
+<s id="98">A crowd of all the old and young hands on the place stood gathered around it, to bid farewell to their old associate. </s>
+<s id="99">Tom had been looked up to, both as a head servant and a Christian teacher, by all the place, and there was much honest sympathy and grief about him, particularly among the women. </s></p>
+<p id="42"><s id="100">“Why, Chloe, you bar it better'n we do!” said one of the women, who had been weeping freely, noticing the gloomy calmness with which Aunt Chloe stood by the wagon. </s></p>
+<p id="43"><s id="101">“I's done <hi rend="italic">my</hi> tears!” she said, looking grimly at the trader, who was coming up. “I does not feel to cry 'fore dat ar old limb, no how!” </s></p>
+<p id="44"><s id="102">“Get in!” said Haley to Tom, as he strode through the crowd of servants, who looked at him with lowering brows. </s></p>
+<p id="45"><s id="103">Tom got in, and Haley, drawing out from under the wagon-seat a heavy pair of shackles, made them fast around each ankle. </s></p>
+<p id="46"><s id="104">A smothered groan of indignation ran through the whole circle, and Mrs. Shelby spoke from the veranda,— </s></p>
+<p id="47"><s id="105">“Mr. Haley, I assure you that precaution is entirely unnecessary.” </s></p>
+<p id="48"><s id="106">“Do'n know, ma'am; I've lost one five hundred dollars from this yer place, and I can't afford to run no more risks.” </s></p>
+<p id="49"><s id="107">“What else could she spect on him?” said Aunt Chloe, indignantly, while the two boys, who now seemed to comprehend at once their father's destiny, clung to her gown, sobbing and groaning vehemently. </s></p>
+<p id="50"><s id="108">“I'm sorry,” said Tom, “that Mas'r George happened to be away.” </s></p>
+<p id="51"><s id="109">George had gone to spend two or three days with a companion on a neighboring estate, and having departed early in the morning, before Tom's misfortune had been made public, had left without hearing of it. </s></p>
+<p id="52"><s id="110">“Give my love to Mas'r George,” he said, earnestly. </s></p>
+<p id="53"><s id="111">Haley whipped up the horse, and, with a steady, mournful look, fixed to the last on the old place, Tom was whirled away. </s></p>
+<p id="54"><s id="112">Mr. Shelby at this time was not at home. </s>
+<s id="113">He had sold Tom under the spur of a driving necessity, to get out of the power of a man whom he dreaded,—and his first feeling, after the consummation of the bargain, had been that of relief. </s>
+<s id="114">But his wife's expostulations awoke his half-slumbering regrets; and Tom's manly disinterestedness increased the unpleasantness of his feelings. </s>
+<s id="115">It was in vain that he said to himself that he had a <hi rend="italic">right</hi> to do it,—that everybody did it,—and that some did it without even the excuse of necessity;—he could not satisfy his own feelings; and that he might not witness the unpleasant scenes of the consummation, he had gone on a short business tour up the country, hoping that all would be over before he returned. </s></p>
+<p id="55"><s id="116">Tom and Haley rattled on along the dusty road, whirling past every old familiar spot, until the bounds of the estate were fairly passed, and they found themselves out on the open pike. </s>
+<s id="117">After they had ridden about a mile, Haley suddenly drew up at the door of a blacksmith's shop, when, taking out with him a pair of handcuffs, he stepped into the shop, to have a little alteration in them. </s></p>
+<p id="56"><s id="118">“These yer's a little too small for his build,” said Haley, showing the fetters, and pointing out to Tom. </s></p>
+<p id="57"><s id="119">“Lor! now, if thar an't Shelby's Tom. </s>
+<s id="120">He han't sold him, now?” said the smith. </s></p>
+<p id="58"><s id="121">“Yes, he has,” said Haley. </s></p>
+<p id="59"><s id="122">“Now, ye don't! well, reely,” said the smith, “who'd a thought it! </s>
+<s id="123">Why, ye needn't go to fetterin' him up this yer way. </s>
+<s id="124">He's the faithfulest, best crittur—” </s></p>
+<p id="60"><s id="125">“Yes, yes,” said Haley; “but your good fellers are just the critturs to want ter run off. </s>
+<s id="126">Them stupid ones, as doesn't care whar they go, and shifless, drunken ones, as don't care for nothin', they'll stick by, and like as not be rather pleased to be toted round; but these yer prime fellers, they hates it like sin. </s>
+<s id="127">No way but to fetter 'em; got legs,—they'll use 'em,—no mistake.” </s></p>
+<p id="61"><s id="128">“Well,” said the smith, feeling among his tools, “them plantations down thar, stranger, an't jest the place a Kentuck nigger wants to go to; they dies thar tol'able fast, don't they?” </s></p>
+<p id="62"><s id="129">“Wal, yes, tol'able fast, ther dying is; what with the 'climating and one thing and another, they dies so as to keep the market up pretty brisk,” said Haley. </s></p>
+<p id="63"><s id="130">“Wal, now, a feller can't help thinkin' it's a<pb xml:id="p41"/> mighty pity to have a nice, quiet, likely feller, as good un as Tom is, go down to be fairly ground up on one of them ar sugar plantations.” </s></p>
+<p id="64"><s id="131">“Wal, he's got a fa'r chance. </s>
+<s id="132">I promised to do well by him. </s>
+<s id="133">I'll get him in house-servant in some good old family, and then, if he stands the fever and 'climating, he'll have a berth good as any nigger ought ter ask for.” </s></p>
+<p id="65"><s id="134">“He leaves his wife and chil'en up here, s'pose?” </s></p>
+<p id="66"><s id="135">“Yes; but he'll get another thar. </s>
+<s id="136">Lord, thar's women enough everywhar,” said Haley. </s></p>
+<p id="67"><s id="137">Tom was sitting very mournfully on the outside of the shop while this conversation was going on. </s>
+<s id="138">Suddenly he heard the quick, short click of a horse's hoof behind him; and, before he could fairly awake from his surprise, young Master George sprang into the wagon, threw his arms tumultuously round his neck, and was sobbing and scolding with energy. </s></p>
+<p id="68"><s id="139">“I declare, it's real mean! </s>
+<s id="140">I don't care what they say, any of 'em! </s>
+<s id="141">It's a nasty, mean shame! </s>
+<s id="142">If I was a man, they shouldn't do it,—they should not, <hi rend="italic">so!</hi>” said George, with a kind of subdued howl. </s></p>
+<p id="69"><s id="143">“O! Mas'r George! this does me good!” said Tom. </s>
+<s id="144">“I couldn't bar to go off without seein' ye! </s>
+<s id="145">It does me real good, ye can't tell!” </s>
+<s id="146">Here Tom made some movement of his feet, and George's eye fell on the fetters. </s></p>
+<p id="70"><s id="147">“What a shame!” he exclaimed, lifting his hands. “I'll knock that old fellow down—I will!” </s></p>
+<p id="71"><s id="148">“No you won't, Mas'r George; and you must not talk so loud. </s>
+<s id="149">It won't help me any, to anger him.” </s></p>
+<p id="72"><s id="150">“Well, I won't, then, for your sake; but only to think of it—isn't it a shame? </s>
+<s id="151">They never sent for me, nor sent me any word, and, if it hadn't been for Tom Lincon, I shouldn't have heard it. </s>
+<s id="152">I tell you, I blew 'em up well, all of 'em, at home!” </s></p>
+<p id="73"><s id="153">“That ar wasn't right, I'm 'feard, Mas'r George.” </s></p>
+<p id="74"><s id="154">“Can't help it! I say it's a shame! </s>
+<s id="155">Look here, Uncle Tom,” said he, turning his back to the shop, and speaking in a mysterious tone, “<hi rend="italic">I've</hi> <hi rend="italic">brought</hi> <hi rend="italic">you</hi> <hi rend="italic">my</hi> <hi rend="italic">dollar!</hi>” </s></p>
+<p id="75"><s id="156">“O! I couldn't think o' takin' on't, Mas'r George, no ways in the world!” said Tom, quite moved. </s></p>
+<p id="76"><s id="157">“But you <hi rend="italic">shall</hi> take it!” said George; “look here—I told Aunt Chloe I'd do it, and she advised me just to make a hole in it, and put a string through, so you could hang it round your neck, and keep it out of sight; else this mean scamp would take it away. </s>
+<s id="158">I tell ye, Tom, I want to blow him up! it would do me good!” </s></p>
+<p id="77"><s id="159">“No, don't, Mas'r George, for it won't do <hi rend="italic">me</hi> any good.” </s></p>
+<p id="78"><s id="160">“Well, I won't, for your sake,” said George, busily tying his dollar round Tom's neck; “but there, now, button your coat tight over it, and keep it, and remember, every time you see it, that I'll come down after you, and bring you back. </s>
+<s id="161">Aunt Chloe and I have been talking about it. </s>
+<s id="162">I told her not to fear; I'll see to it, and I'll tease father's life out, if he don't do it.” </s></p>
+<p id="79"><s id="163">“O! Mas'r George, ye mustn't talk so 'bout yer father!” </s></p>
+<p id="80"><s id="164">“Lor, Uncle Tom, I don't mean anything bad.” </s></p>
+<p id="81"><s id="165">“And now, Mas'r George,” said Tom, “ye must be a good boy; 'member how many hearts is sot on ye. </s>
+<s id="166">Al'ays keep close to yer mother. </s>
+<s id="167">Don't be gettin' into any of them foolish ways boys has of gettin' too big to mind their mothers. </s>
+<s id="168">Tell ye what, Mas'r George, the Lord gives good many things twice over; but he don't give ye a mother but once. </s>
+<s id="169">Ye'll never see sich another woman, Mas'r George, if ye live to be a hundred years old. </s>
+<s id="170">So, now, you hold on to her, and grow up, and be a comfort to her, thar's my own good boy,—you will now, won't ye?” </s></p>
+<p id="82"><s id="171">“Yes, I will, Uncle Tom,” said George, seriously. </s></p>
+<p id="83"><s id="172">“And be careful of yer speaking, Mas'r George. </s>
+<s id="173">Young boys, when they comes to your age, is wilful, sometimes—it's natur they should be. </s>
+<s id="174">But real gentlemen, such as I hopes you'll be, never lets fall no words that isn't 'spectful to thar parents. </s>
+<s id="175">Ye an't 'fended, Mas'r George?” </s></p>
+<p id="84"><s id="176">“No, indeed, Uncle Tom; you always did give me good advice.” </s></p>
+<p id="85"><s id="177">“I's older, ye know,” said Tom, stroking the boy's fine, curly head with his large, strong hand, but speaking in a voice as tender as a woman's, “and I sees all that's bound up in you. </s>
+<s id="178">O, Mas'r George, you has everything,—l'arnin', privileges, readin', writin',—and you'll grow up to be a great, l'arned, good man, and all the people on the place and your father and mother'll be so proud on ye! </s>
+<s id="179">Be a good Mas'r, like yer father; and be a Christian, like yer mother. 'Member yer Creator in the days o' yer youth, Mas'r George.” </s></p>
+<p id="86"><s id="180">“I'll be <hi rend="italic">real</hi> good, Uncle Tom, I tell you,” said George. </s>
+<s id="181">“I'm going to be a <hi rend="italic">first-rater;</hi> and don't you be discouraged. </s>
+<s id="182">I'll have you back to the place, yet. </s>
+<s id="183">As I told Aunt Chloe this morning, I'll build your house all over, and you shall have a room for a parlor with a carpet on it, when I'm a man. </s>
+<s id="184">O, you'll have good times yet!” </s></p>
+<p id="87"><s id="185">Haley now came to the door, with the handcuffs in his hands. </s></p>
+<p id="88"><s id="186">“Look here, now, Mister,” said George, with an air of great superiority, as he got out, “I shall let father and mother know how you treat Uncle Tom!” </s></p>
+<p id="89"><s id="187">“You're welcome,” said the trader. </s></p>
+<p id="90"><s id="188">“I should think you'd be ashamed to spend all your life buying men and women, and chaining them, like cattle! </s>
+<s id="189">I should think you'd feel mean!” said George. </s></p>
+<p id="91"><s id="190">“So long as your grand folks wants to buy men and women, I'm as good as they is,” said Haley; “'tan't any meaner sellin' on 'em, than 'tis buyin'!” </s></p>
+<p id="92"><s id="191">“I'll never do either, when I'm a man,” said George; “I'm ashamed, this day, that I'm a Kentuckian. </s>
+<s id="192">I always was proud of it before;” and George sat very straight on his horse, and looked round with an air, as if he expected the state would be impressed with his opinion. </s></p>
+<p id="93"><s id="193">“Well, good-by, Uncle Tom; keep a stiff upper lip,” said George. </s></p>
+<p id="94"><s id="194">“Good-by, Mas'r George,” said Tom, looking fondly and admiringly at him. “God Almighty bless you! </s>
+<s id="195">Ah! Kentucky han't got many like you!” he said, in the fulness of his heart, as the frank, boyish face was lost to his view. </s>
+<s id="196">Away he went, and Tom looked, till the clatter of his horse's heels died away, the last sound or sight of his home. </s>
+<s id="197">But over his heart there seemed to be a warm spot, where those young hands had<pb xml:id="p42"/> placed that precious dollar. </s>
+<s id="198">Tom put up his hand, and held it close to his heart. </s></p>
+<p id="95"><s id="199">“Now, I tell ye what, Tom,” said Haley, as he came up to the wagon, and threw in the handcuffs, “I mean to start fa'r with ye, as I gen'ally do with my niggers; and I'll tell ye now, to begin with, you treat me fa'r, and I'll treat you fa'r; I an't never hard on my niggers. </s>
+<s id="200">Calculates to do the best for 'em I can. </s>
+<s id="201">Now, ye see, you'd better jest settle down comfortable, and not be tryin' no tricks; because nigger's tricks of all sorts I'm up to, and it's no use. </s>
+<s id="202">If niggers is quiet, and don't try to get off, they has good times with me; and if they don't, why, it's thar fault, and not mine.” </s></p>
+<p id="96"><s id="203">Tom assured Haley that he had no present intentions of running off. </s>
+<s id="204">In fact, the exhortation seemed rather a superfluous one to a man with a great pair of iron fetters on his feet. </s>
+<s id="205">But Mr. Haley had got in the habit of commencing his relations with his stock with little exhortations of this nature, calculated, as he deemed, to inspire cheerfulness and confidence, and prevent the necessity of any unpleasant scenes. </s></p>
+<p id="97"><s id="206">And here, for the present, we take our leave of Tom, to pursue the fortunes of other characters in our story. </s></p>
+<rendition xml:id="center"><milestone unit="line" n="12mm"/></rendition>
+{p

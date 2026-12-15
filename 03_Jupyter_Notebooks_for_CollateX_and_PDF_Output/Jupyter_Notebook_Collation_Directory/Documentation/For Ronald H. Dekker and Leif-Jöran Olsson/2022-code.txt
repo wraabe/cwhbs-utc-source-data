@@ -1,0 +1,30 @@
+# Code, Updated 2022
+
+for num in range(0,10):
+    json_input = witnessSet.generate_json_input(str(num)) 
+    # print(json_input)
+    
+    # Ronald Dekker's code
+    collation = Collation.create_from_dict(json_input)
+    
+    collationHTML2= collate(collation, output='html2', segmentation=False) 
+                                                # or , segmentation=False)
+    collationTextVert= collate(collation, output='table',layout='vertical') 
+                                                                      # or , segmentation=False)
+    collationTextHoriz= collate(collation, output='table',layout='horizontal') 
+                                                                     # or , segmentation=False)
+    collationJSON= collate(collation, output='json')
+    
+    
+    line_no = str(json_input)
+    space = str('\n\n')
+    sHoriz = str(collationTextHoriz) # or str(collationTextHoriz) or str(collation)
+    sVert = str(collationTextVert) # or str(collationTextVert) or str(collation)
+    fh = open("collation_ch02.txt","a")
+    # fh.write(line_no)
+    fh.write(WitnessRef)
+    fh.write(space)
+    fh.write(sHoriz)
+    fh.write(space)
+    fh.write(sVert)
+    fh.close()

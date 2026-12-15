@@ -1,0 +1,299 @@
+<!--<p id="0">--><s id="0"></s><!--</p>-->
+<!--<p id="1">--><s id="1">* Slowly the weary dispirited creatures wound their way into the room & with crouching reluctance presented their baskets to be weighed~</s><!--</p>-->
+<!--<p id="2">--><s id="2">Legree noted on a slate on the side of which was pasted a list of names, the amount~</s><!--</p>-->
+<!--<p id="3">--><s id="3">Toms basket was weighed & approved & he looked with an anxious glance for the success of the woman he had befriended~</s><!--</p>-->
+<!--<p id="4">--><s id="4">Tottering with weakness she came forward & delivered her basket.—</s>
+<s id="5">it was of full weight as Legree well perceived but affecting anger he said~</s><!--</p>-->
+<!--<p id="5">--><s id="6">What you lazy beast! short again!~</s>
+<s id="7">stand aside youl catch it pretty soon~</s><!--</p>-->
+<!--<p id="6">--><s id="8">The woman gave a groan of utter despair & sat down on a board~</s><!--</p>-->
+<!--<p id="7">--><s id="9">The person who has been called Misse Cassy now came forward & with a haughty negligent air delivered her basket.~</s>
+<s id="10">As she delivered it Legree looked in her eyes with a sneering yet inquiring glance~</s><!--</p>-->
+<!--<p id="8">--><s id="11">She fixed her black eyes steadily on him, her lips moved slightly & she said something in French—what it was, no one knew but Legree's face became perfectly<!--<pb xml:id="p2"/> --> demonaical in its expression as she spoke—he half raised his hand as if to strike—a gesture which she regarded with fierce disdain as she turned & walked away~</s><!--</p>-->
+<!--<p id="9">--><s id="12">And now said Legree come here you Tom—ye see I telled ye I didnt buy ye jist for the common work—I mean to promote ye & make a driver of ye & to night ye may jist as well begin to get yer hand in~</s>
+<s id="13">now ye jist take this yer gal & flog her~</s>
+<s id="14">ye'v seen enough ont to know how~</s><!--</p>-->
+<!--<p id="10">--><s id="15">I beg mass'rs pardon said Tom—hopes massr wont set me at that—its what I ant used to  never did—& cant do, no way possible~</s><!--</p>-->
+<!--<p id="11">--><s id="16">Ye'l larn a pretty smart chance of things ye never  did know, before I've done with ye said Legree, taking up a cow hide & striking Tom a heavy blow across the cheek & following up the infliction by a shower of blows~</s><!--</p>-->
+<!--<p id="12">--><s id="17">“There!” he said as he stopped to rest~</s>
+<s id="18">now will ye tell me ye cant do it?~</s><!--</p>-->
+<!--<p id="13">--><s id="19">“Yes mass'r,” said Tom putting up his hand to wipe the blood that trickled down his face Im willin to work—night & day & work while theres life & breath in me—but this yer<!--<pb xml:id="p3"/> --> thing I cant feel it right to do—& massr I <hi rend="underline">never</hi> shall do it—<hi rend="underline">never</hi>!~</s><!--</p>-->
+<!--<p id="14">--><s id="20">Tom had a remarkably smooth soft voice & a habitually respectful manner that had given Legree an idea that he would be cowardly & easily subdued—</s>
+<s id="21">when he spoke these last words a thrill of amazement went thru every one—  the poor woman clasped her hands & said “Oh Lord!” & every one involuntarily looked at each other and drew in their breath as if to prepare for the storm that was about to burst~</s><!--</p>-->
+<!--<p id="15">--><s id="22">Legree looked stupified & confounded but at last burst forth~</s><!--</p>-->
+<!--<p id="16">--><s id="23">What! ye blasted black beast!~</s>
+<s id="24">tell <hi rend="underline">me</hi> ye don't think it <hi rend="underline">right</hi> to do what I tell ye—</s>
+<s id="25">what have any of you cussed cattle to do with thinking whats right!——</s>
+<s id="26">Il put a stop to it~</s>
+<s id="27">Why what do ye think ye are?~</s>
+<s id="28">may be ye think ye'r a gentleman master Tom to be a telling your master what's right, & what ant~</s>
+<s id="29">So you pretend its wrong to flog the gal~</s><!--</p>-->
+<!--<p id="17">--><s id="30">“I think so Massr,” said Tom The poor crittur s sick & feeble—'twould be down right cruel & its what I never will do nor begin to—</s>
+<s id="31">Mass'r if you mean to  kill me, kill me—but as to my raising my had agin any one here I never~</s><!--</p>-->
+<!--<p id="18">--><s id="32"></s><!--</p>-->
+<!--<p id="19">--><s id="33"></s>
+<s id="34"></s><!--</p>-->
+<!--<p id="20">--><s id="35"></s>
+<s id="36"></s>
+<s id="37"></s>
+<s id="38"></s><!--</p>-->
+<!--<p id="21">--><s id="39"></s>
+<s id="40"></s><!--</p>-->
+<!--<p id="22">--><s id="41"></s>
+<s id="42"></s>
+<s id="43"></s>
+<s id="44"></s><!--</p>-->
+<!--<p id="23">--><s id="45"></s>
+<s id="46"></s><!--</p>-->
+<!--<p id="24">--><s id="47"></s>
+<s id="48"></s><!--</p>-->
+<!--<p id="25">--><s id="49"></s><!--</p>-->
+<!--<p id="26">--><s id="50"></s>
+<s id="51"></s><!--</p>-->
+<!--<p id="27">--><s id="52"></s><!--</p>-->
+<!--<p id="28">--><s id="53"></s><!--</p>-->
+<!--<p id="29">--><s id="54"></s>
+<s id="55"></s><!--</p>-->
+<!--<p id="30">--><s id="56"></s><!--</p>-->
+<!--<p id="31">--><s id="57"></s>
+<s id="58"></s><!--</p>-->
+<!--<p id="32">--><s id="59"></s><!--</p>-->
+<!--<p id="33">--><s id="60"><!--<pb xml:id="p1"/> --> it would be.~</s>
+<s id="61">It isnt the first time Ive been out in the night, carrying water to such as you”~</s><!--</p>-->
+<!--<p id="34">--><s id="62">“Thank you Missis, said Tom when he had done drinking”~</s><!--</p>-->
+<!--<p id="35">--><s id="63">“Dont call me missis”——</s>
+<s id="64">I'm a miserable slave like yourself——a lower one than you can ever be,” said she bitterly,—</s>
+<s id="65">but now said she, going to the door, & dragging in a small pallaise over which she has spread linen cloths wet with cold water “try my poor fellow to roll yourself onto this.''—~</s><!--</p>-->
+<!--<p id="36">--><s id="66">Stiff with wounds & bruises, Tom was a long time in accomplishing this movement, but when done he felt a sensible relief from the cooling application to his wounds.
+<!--<p id="37">--><s id="67">The woman, whom long practise with the victims of brutality, had made familiar with many healing arts, went on to make many application to Tom's wounds by means of which he was soon somewhat relieved.~</s><!--</p>-->
+<!--<p id="38">--><s id="68">“Now,” said the woman, when she had raised his head on a roll of damaged cotton which served for a pillow——‘‘there's the best I can do for you.''~</s><!--</p>-->
+<!--<p id="39">--><s id="69">Tom thanked her, & the woman sitting down on the floor, drew up her knees & embracing them with her arms, looked fixedly  before her, with a bitter & painful expression of countenance~</s><!--</p>-->
+<!--<p id="40">--><s id="70">Her bonnet fell back, & long wavy streams~</s><!--</p>-->
+<!--<p id="41">--><s id="71"></s>
+<s id="72"></s>
+<s id="73"></s><!--</p>-->
+<!--<p id="42">--><s id="74"></s>
+<s id="75"></s>
+<!--<!--<p id="43"/>--><s id="76">--></s><!--</p>-->
+<!--<p id="44">--><s id="77"></s>
+<s id="78"></s>
+<s id="79"></s>
+<s id="80"></s><!--</p>-->
+<!--<p id="45">--><s id="81"></s><!--</p>-->
+<!--<p id="46">--><s id="82"></s>
+<s id="83"></s>
+<s id="84"></s>
+<s id="85"></s>
+<s id="86"></s>
+<s id="87"></s>
+<s id="88"></s><!--</p>-->
+<!--<p id="47">--><s id="89"></s><!--</p>-->
+<!--<p id="48">--><s id="90"></s>
+<s id="91"></s><!--</p>-->
+<!--<p id="49">--><s id="92"></s><!--</p>-->
+<!--<p id="50">--><s id="93"></s>
+<s id="94"></s>
+<s id="95"></s>
+<s id="96"></s><!--</p>-->
+<!--<p id="51">--><s id="97"></s>
+<s id="98"></s>
+<s id="99"></s><!--</p>-->
+<!--<p id="52">--><s id="100"></s>
+<s id="101"></s><!--</p>-->
+<!--<p id="53">--><s id="102"></s>
+<s id="103"></s><!--</p>-->
+<!--<p id="54">--><s id="104"></s><!--</p>-->
+<!--<p id="55">--><s id="105"></s>
+<s id="106"></s><!--</p>-->
+<!--<p id="56">--><s id="107"></s><!--</p>-->
+<!--<p id="57">--><s id="108"></s><!--</p>-->
+<!--<p id="58">--><s id="109"></s><!--</p>-->
+<!--<p id="59">--><s id="110"></s>
+<s id="111"></s><!--</p>-->
+<!--<p id="60">--><s id="112"></s><!--</p>-->
+<!--<p id="61">--><s id="113"></s>
+<s id="114"></s>
+<s id="115"></s>
+<s id="116"></s><!--</p>-->
+<!--<p id="62">--><s id="117"></s><!--</p>-->
+<!--<p id="63">--><s id="118"></s>
+<s id="119"></s><!--</p>-->
+<!--<p id="64">--><s id="120"></s><!--</p>-->
+<!--<p id="65">--><s id="121"></s>
+<s id="122"></s><!--</p>-->
+<!--<p id="66">--><s id="123"></s>
+<s id="124"></s>
+<s id="125"></s>
+<s id="126"></s>
+<s id="127"></s><!--</p>-->
+<!--<p id="67">--><s id="128"></s><!--</p>-->
+<!--<p id="68">--><s id="129"></s><!--</p>-->
+<!--<p id="69">--><s id="130"></s>
+<s id="131"></s>
+<s id="132"></s><!--</p>-->
+<!--<p id="70">--><s id="133"></s><!--</p>-->
+<!--<p id="71">--><s id="134"></s>
+<s id="135"></s>
+<s id="136"></s><!--</p>-->
+<!--<p id="72">--><s id="137"></s>
+<s id="138"></s>
+<s id="139"></s><!--</p>-->
+<!--<p id="73">--><s id="140"></s>
+<s id="141"></s>
+<!--<!--<p id="74"/>--><s id="142">--></s>
+<s id="143"></s>
+<s id="144"></s>
+<s id="145"></s><!--</p>-->
+<!--<p id="75">--><s id="146"></s>
+<s id="147"></s>
+<s id="148"></s>
+<s id="149"></s>
+<s id="150"></s>
+<s id="151"></s><!--</p>-->
+<!--<p id="76">--><s id="152"></s>
+<s id="153"></s>
+<s id="154"></s><!--</p>-->
+<!--<p id="77">--><s id="155"></s>
+<s id="156"></s>
+<s id="157"></s>
+<s id="158"></s>
+<s id="159"></s>
+<s id="160"></s>
+<s id="161"></s>
+<s id="162"></s>
+<s id="163"></s>
+<s id="164"></s>
+<s id="165"></s>
+<s id="166"></s>
+<s id="167"></s>
+<s id="168"></s><!--</p>-->
+<!--<p id="78">--><s id="169"></s>
+<s id="170"></s>
+<s id="171"></s>
+<s id="172"></s>
+<s id="173"></s>
+<s id="174"></s>
+<s id="175"></s>
+<s id="176"></s><!--</p>-->
+<!--<p id="79">--><s id="177"></s>
+<s id="178"></s>
+<s id="179"></s>
+<s id="180"></s>
+<s id="181"></s>
+<s id="182"></s>
+<s id="183"></s>
+<s id="184"></s>
+<s id="185"></s>
+<s id="186"></s>
+<s id="187"></s>
+<s id="188"></s><!--</p>-->
+<!--<p id="80">--><s id="189"></s>
+<s id="190"></s>
+<s id="191"></s>
+<s id="192"></s>
+<s id="193"></s>
+<s id="194"></s>
+<s id="195"></s><!--</p>-->
+<!--<p id="81">--><s id="196"></s>
+<s id="197"></s>
+<s id="198"></s>
+<s id="199"></s>
+<s id="200"></s>
+<s id="201"></s><!--</p>-->
+<!--<p id="82">--><s id="202"></s>
+<s id="203"></s>
+<s id="204"></s><!--</p>-->
+<!--<p id="83">--><s id="205"></s>
+<s id="206"></s><!--</p>-->
+<!--<p id="84">--><s id="207"></s>
+<s id="208"></s>
+<s id="209"></s>
+<s id="210"></s><!--</p>-->
+<!--<p id="85">--><s id="211"></s>
+<s id="212"></s><!--</p>-->
+<!--<p id="86">--><s id="213"></s>
+<s id="214"></s>
+<s id="215"></s>
+<s id="216"></s>
+<s id="217"></s>
+<s id="218"></s>
+<s id="219"></s><!--</p>-->
+<!--<p id="87">--><s id="220"></s>
+<s id="221"></s>
+<s id="222"></s>
+<s id="223"></s>
+<s id="224"></s>
+<s id="225"></s>
+<s id="226"></s>
+<s id="227"></s>
+<s id="228"></s>
+<s id="229"></s>
+<s id="230"></s>
+<s id="231"></s>
+<s id="232"></s>
+<s id="233"></s>
+<s id="234"></s>
+<s id="235"></s>
+<s id="236"></s>
+<s id="237"></s><!--</p>-->
+<!--<p id="88">--><s id="238"></s>
+<s id="239"></s>
+<s id="240"></s><!--</p>-->
+<!--<p id="89">--><s id="241"></s>
+<s id="242"></s><!--</p>-->
+<!--<p id="90">--><s id="243"></s>
+<s id="244"></s>
+<s id="245"></s>
+<s id="246"></s>
+<s id="247"></s>
+<s id="248"></s>
+<s id="249"></s>
+<s id="250"></s>
+<s id="251"></s>
+<s id="252"></s>
+<s id="253"></s><!--</p>-->
+<!--<p id="91">--><s id="254"></s>
+<s id="255"></s>
+<s id="256"></s>
+<s id="257"></s>
+<s id="258"></s>
+<s id="259"></s>
+<s id="260"></s>
+<s id="261"></s>
+<s id="262"></s>
+<s id="263"></s>
+<s id="264"></s><!--</p>-->
+<!--<p id="92">--><s id="265"></s>
+<s id="266"></s>
+<s id="267"></s><!--</p>-->
+<!--<p id="93">--><s id="268"></s>
+<s id="269"></s>
+<s id="270"></s><!--</p>-->
+<!--<p id="94">--><s id="271"></s>
+<s id="272"></s>
+<s id="273"></s>
+<s id="274"></s><!--</p>-->
+<!--<p id="95">--><s id="275"></s>
+<s id="276"></s><!--</p>-->
+<!--<p id="96">--><s id="277"></s>
+<s id="278"></s>
+<s id="279"></s>
+<s id="280"></s><!--</p>-->
+<!--<p id="97">--><s id="281"></s>
+<s id="282"></s><!--</p>-->
+<!--<p id="98">--><s id="283"></s>
+<s id="284"></s><!--</p>-->
+<!--<p id="99">--><s id="285"></s>
+<s id="286"></s><!--</p>-->
+<!--<p id="100">--><s id="287"></s><!--</p>-->
+<!--<p id="101">--><s id="288"></s><!--</p>-->
+<!--<p id="102">--><s id="289"></s><!--</p>-->
+<!--<p id="103">--><s id="290"></s>
+<s id="291"></s>
+<s id="292"></s><!--</p>-->
+<!--<p id="104">--><s id="293"></s><!--</p>-->
+<!--<p id="105">--><s id="294"></s>
+<s id="295"></s><!--</p>-->
+<!--<p id="106">--><s id="296"></s><!--</p>-->
+<!--<p id="107">--><s id="297"></s><!--</p>-->
+

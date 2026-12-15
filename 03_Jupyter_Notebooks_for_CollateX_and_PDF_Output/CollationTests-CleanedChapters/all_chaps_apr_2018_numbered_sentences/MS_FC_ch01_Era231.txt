@@ -1,0 +1,234 @@
+<p id="0"><s id="0"></s></p>
+<p id="1"><s id="1"></s>
+<s id="2"></s></p>
+<p id="2"><s id="3"></s>
+<s id="4"></s>
+<s id="5"></s>
+<s id="6"></s>
+<s id="7"></s>
+<s id="8"></s></p>
+<p id="3"><s id="9"></s>
+<s id="10"></s></p>
+<p id="4"><s id="11"></s></p>
+<p id="5"><s id="12"></s></p>
+<p id="6"><s id="13"></s></p>
+<p id="7"><s id="14"></s></p>
+<p id="8"><s id="15"></s>
+<s id="16"></s>
+<s id="17"></s></p>
+<p id="9"><s id="18"></s>
+<s id="19"></s>
+<s id="20"></s></p>
+<p id="10"><s id="21"></s>
+<s id="22"></s>
+<s id="23"></s>
+<s id="24"></s>
+<s id="25"></s>
+<s id="26"></s>
+<s id="27"></s>
+<s id="28"></s></p>
+<p id="11"><s id="29"></s>
+<s id="30"></s></p>
+<p id="12"><s id="31"></s></p>
+<p id="13"><s id="32"></s></p>
+<p id="14"><s id="33"></s>
+<s id="34"></s></p>
+<p id="15"><s id="35"></s>
+<s id="36"></s>
+<s id="37"></s>
+<s id="38"></s></p>
+<p id="16"><s id="39"></s></p>
+<p id="17"><s id="40"></s></p>
+<p id="18"><s id="41"></s>
+<s id="42"></s></p>
+<p id="19"><s id="43"></s>
+<s id="44"></s></p>
+<p id="20"><s id="45"></s></p>
+<p id="21"><s id="46"></s></p>
+<p id="22"><s id="47"></s></p>
+<p id="23"><s id="48"></s></p>
+<p id="24"><s id="49"></s>
+<s id="50"></s></p>
+<p id="25"><s id="51"></s>
+<s id="52"></s>
+<s id="53"></s></p>
+<p id="26"><s id="54">—At this moment the door was pushed gently open and a young mulatto woman apparently about twenty-five entered the room. </s>
+<!--<p id="27"/>--><s id="55">There needed only a glance from the child to her to identify her as its mother. </s>
+<s id="56">There was the same rich full dark eye with long lashes the same ripples of silky black hair & the brown of the complexion gave way on the cheek to a perceptible flush which deepened as she caught the eye of the stranger fixed upon her in bold & undisguised admiration. </s>
+<s id="57">Her dress was of the closest possible fit & set off to advantage her finely moulded form—a delicately formed hand & a trim foot & ancles were items of appearance that did not escape the quick eye of the trader, well used to run up at a glance the points of a fine female article—— </s></p>
+<p id="28"><s id="58">Well Eliza said her master as she stopped & looked hesitatingly at him—— </s></p>
+<p id="29"><s id="59">I was looking for Henry—please Sir—& the boy bounded toward her showing his various spoils which he had gathered in the skirt of his dress </s></p>
+<p id="30"><s id="60">Well take him away said Mr Shelby & hastily she withdrew carrying the child on her arm— </s></p>
+<p id="31"><s id="61"> By Jupiter ~~ said the trader turning to him in admiration—</s>
+<s id="62">you might make your fortune on that girl in New Orleans any day— </s>
+<s id="63">Ive seen a thousand—two thousand paid down for girls not half so handsome—— </s></p>
+<p id="32"><s id="64">I dont want to make my fortune on her said Shelby drily—& seeking to turn the conversation he uncorkd a bottle of fresh wine & asked his opinion of it— </s></p>
+<p id="33"><s id="65">Excellent—first rate—said the trader & then turning said clapping his hand familiarly on Selbys shoulder </s></p>
+<p id="34"><s id="66">Come how will you trade about the girl—what shall I say for her </s></p>
+<p id="35"><s id="67">Mr Haley ~~ she is <hi rend="underline">not to be sold</hi>——</s>
+<s id="68">my wife would not part with her for her weight in gold </s></p>
+<p id="36"><s id="69">Ay ay—women always say that— cause they've no kind o calculation, </s>
+<s id="70">but show em how many silk gowns & gold watches & breast pins & feathers they can get for the money—& that alters the case</s></p>
+<p id="37"><s id="71">—I tell you Mr  Haley this must not be spoken of—I <hi rend="underline">say</hi> no & I <hi rend="underline">mean</hi> no—said Mr Shelby </s></p>
+<p id="38"><s id="72">Well you'l let me have the boy tho' said the trader—you must own I've made a handsome offer for him——</s></p>
+<p id="39"><s id="73"></s></p>
+<p id="40"><s id="74">the fact is I have a friend in N Orleans that s going into this line of business & wants to buy up handsome little boys to raise for the market they are to be a fancy article entirely to sell for waiters to rich folks what can pay for a very handsome article——or waiters, and so on, to rich 'uns that can pay for handsome 'uns. </s>
+<s id="75">It sets off one of these stylish establishments you know—a handsome boy to open the door & wait & tend & all that—& they fetch a good round sum I can tell you </s></p>
+<p id="41"><s id="76">I would rather not sell him said Mr. Shelby thoughtfully—the fact is ~~ I'm a humane man & I hate to take the boy from his mother Sir— </s></p>
+<p id="42"><s id="77">—Oh you do—law sakes!—</s>
+<s id="78"></s>
+<s id="79">well it <hi rend="underline">is</hi> unpleasant the fuss these women make about their children— </s>
+<s id="80">I always hate these scraching screamin times they have </s>
+<s id="81">& as I does business I commonly avoids em sir—</s>
+<s id="82">Cant you get the woman off for a day or two, for an errand or visit or some such & then the thing can be done quietly—</s>
+<s id="83">your wife might buy her a new gown & some ear rings or some such trap to make it up with her— </s></p>
+<p id="43"><s id="84">Im afraid not— </s></p>
+<p id="44"><s id="85">Lor yes—bless you </s>
+<s id="86">these creetures ant like folks you know—they gets over things—that is to say if you know how to manage them— </s>
+<s id="87">Now they say my kind of trade is hardenin to the feelins—but I never found it so—</s>
+<s id="88">I never could do things up in the high handed sort of way that some fellows manage the business——</s>
+<s id="89">Ive seen em as would pull away a womans baby of her arms & set him up to sale—& she screeching like mad—so that it would take two or three to hold her—bad policy that—damages the article—makes em quite unfit for service sometimes— </s>
+<s id="90">I knew a real handsome girl once as was entirely ruined by this kind of proceeding—</s>
+<s id="91">the fellow that was a tradin for her of course didnt want her baby & she was one of your real high sor[t] when her blood was up—</s>
+<s id="92">& she squeesed her child in her arms & talked real awful——it kinder makes my blood run cold to think ont—& when they pulled away the baby & locked her up she just went ravin mad—& died in a week——</s>
+<s id="93">a clear waste sir of two thousand dollars— —jist for want of a little management — </s></p>
+<s id="94"></s>
+<s id="95"></s></p>
+<p id="45"><s id="96"></s></p>
+<p id="46"><s id="97"></s>
+<s id="98"></s>
+<s id="99"></s></p>
+<p id="47"><s id="100"></s></p>
+<p id="48"><s id="101"></s>
+<s id="102"></s></p>
+<p id="49"><s id="103"></s>
+<s id="104"></s></p>
+<p id="50"><s id="105"></s></p>
+<p id="51"><s id="106"></s>
+<s id="107"></s>
+<s id="108"></s>
+<s id="109"></s>
+<s id="110"></s>
+<s id="111"></s>
+<s id="112"></s>
+<s id="113"></s></p>
+<p id="52"><s id="114">And did you find that your way of managing did the business any better said Mr. Shelby— </s></p>
+<p id="53"><s id="115">—Certainly—to be sure——</s>
+<s id="116">get em out of the way—out of sight out of mind—& when the things clean done & cant be helped & they know it they naturally gets used to it—folks can get used to any thing when they must </s></p>
+<s id="117"></s></p>
+<p id="54"><s id="118"></s></p>
+<p id="55"><s id="119"></s>
+<s id="120"></s>
+<s id="121"></s>
+<s id="122"></s>
+<s id="123"></s></p>
+<p id="56"><s id="124"></s></p>
+<p id="57"><s id="125"></s></p>
+<p id="58"><s id="126"></s>
+<s id="127"></s>
+<s id="128"></s></p>
+<p id="59"><s id="129"></s>
+<s id="130"></s></p>
+<p id="60"><s id="131"></s></p>
+<p id="61"><s id="132"></s>
+<s id="133"></s>
+<s id="134"></s>
+<s id="135"></s>
+<s id="136"></s>
+<s id="137"></s></p>
+<p id="62"><s id="138"></s>
+<s id="139"></s></p>
+<p id="63"><s id="140">indulge poetic ideas about the patriarchal state—— Abraham & all that—but all over & above  all that broods a dreadful shadow over the scene—the shadow of <hi rend="underline">Law</hi>—— </s>
+<s id="141">So long as the law considers all these human beings with beating hearts & living affections only as so many <hi rend="underline">things</hi> belonging to a master—so long as the failure or misfortunes or imprudence of the kindest master may cause them any day to exchange a life of kind indulgence for one of hopeless misery & toil, so long it is impossible to make any thing beautiful or desirable in the best regulated  administration of slavery </s></p>
+<p id="64"><s id="142"></s>
+<s id="143">Mr Shelby had speculated largely—had gone in debt & his notes to a large amount had come into the hands of Stimpson & this small piece of information is the key to the preceding conversation— </s></p>
+<p id="65"><s id="144">Now it so happened that Eliza in approaching the door had caught enough of the conversation to know that a trader was making offers to  her master for somebody—</s></p>
+<p id="66"><s id="145">She would gladly have stopped at the door to listen as she came out but her mistress just then calling she was obliged reluctantly to hasten away— </s></p>
+<p id="67"><s id="146">Still she thought she heard the trader make an offer for her boy— could she be mistaken</s>
+<s id="147">—her heart swelled & throbbed— & she involuntarily strained him so tight that the little fellow looked up into her face in astonishment </s></p>
+<p id="68"><s id="148">—Eliza girl what ails you to day said her mistress when Eliza had upset the wash pitcher & knocked down the work stand, & finally was abstractedly handing her mistress a long night gown in place of the silk dress she had  ordered her to bring from the wardrobe </s></p>
+<p id="69"><s id="149">Eliza started—— </s>
+<s id="150">Oh missis!—she said raising her eyes—& then bursting into tears she sat down in a chair & began sobbing— </s></p>
+<p id="70"><s id="151">—Why Eliza child what ails you said</s></p>
+<p id="71"><s id="152"></s>
+<s id="153"></s></p>
+<p id="72"><s id="154"></s></p>
+<p id="73"><s id="155"></s>
+<s id="156"></s></p>
+<p id="74"><s id="157"></s>
+<s id="158"></s>
+<s id="159"></s>
+<s id="160"></s>
+<s id="161"></s>
+<s id="162"></s></p>
+<p id="75"><s id="163"></s></p>
+<p id="76"><s id="164"></s>
+<s id="165"></s>
+<s id="166"></s>
+<s id="167"></s>
+<s id="168"></s></p>
+<p id="77"><s id="169"></s></p>
+<p id="78"><s id="170"></s>
+<s id="171"></s>
+<s id="172"></s>
+<s id="173"></s>
+<s id="174"></s></p>
+<p id="79"><s id="175"></s></p>
+<p id="80"><s id="176"></s>
+<s id="177"></s></p>
+<rendition xml:id="center"><milestone unit="line" n="4em"/></rendition>
+<p id="81"><s id="178"></s></p>
+<p id="82"><s id="179"></s></p>
+<p id="83"><s id="180"></s>
+<s id="181"></s>
+<s id="182"></s>
+<s id="183"></s>
+<s id="184"></s></p>
+<p id="84"><s id="185"></s>
+<s id="186"></s></p>
+<p id="85"><s id="187"></s></p>
+<p id="86"><s id="188"></s>
+<s id="189"></s>
+<s id="190"></s>
+<s id="191"></s></p>
+<p id="87"><s id="192"></s>
+<s id="193"></s>
+<s id="194"></s>
+<s id="195"></s>
+<s id="196"></s></p>
+<p id="88"><s id="197"></s></p>
+<p id="89"><s id="198"></s></p>
+<p id="90"><s id="199"></s></p>
+<p id="91"><s id="200"></s>
+<s id="201"></s></p>
+<p id="92"><s id="202"></s></p>
+<p id="93"><s id="203"></s></p>
+<p id="94"><s id="204"></s></p>
+<p id="95"><s id="205"></s>
+<s id="206"></s>
+<s id="207"></s>
+<s id="208"></s></p>
+<p id="96"><s id="209"></s>
+<s id="210"></s>
+<s id="211"></s></p>
+<p id="97"><s id="212"></s>
+<s id="213"></s></p>
+<p id="98"><s id="214"></s></p>
+<p id="99"><s id="215"></s>
+<s id="216"></s></p>
+<p id="100"><s id="217"></s>
+<s id="218"></s>
+<s id="219"></s>
+<s id="220"></s></p>
+<p id="101"><s id="221"></s></p>
+<p id="102"><s id="222"></s></p>
+<p id="103"><s id="223"></s></p>
+<p id="104"><s id="224"></s>
+<s id="225"></s></p>
+<p id="105"><s id="226"></s>
+<s id="227"></s>
+<s id="228"></s></p>
+<p id="106"><s id="229"></s></p>
+<p id="107"><s id="230"></s>
+<s id="231"></s></p>
+

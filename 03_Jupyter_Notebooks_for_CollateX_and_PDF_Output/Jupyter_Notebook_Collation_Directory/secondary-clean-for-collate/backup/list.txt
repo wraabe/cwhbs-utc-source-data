@@ -1,0 +1,8 @@
+mv MS_FC_ch06_Era235.txt AMSch06.txt
+mv j2v_ch06.txt BJ2Vch06.txt
+mv Era_ch06.txt CErach06.txt
+mv pb_ch06.txt DJMch06.txt
+mv 53Illus_ch06.txt EJIch06.txt
+mv 79HO_ch06.txt FHOch06.txt
+
+

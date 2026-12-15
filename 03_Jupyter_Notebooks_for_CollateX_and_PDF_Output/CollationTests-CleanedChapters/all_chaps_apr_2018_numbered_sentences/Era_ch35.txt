@@ -1,0 +1,156 @@
+<milestone unit="installment" n="268"/>
+<pb xml:id="p29"/><cb n="a"/>
+<p id="0"><s id="0"><hi rend="smallcaps">Chapter</hi> XXXIV. </s></p>
+<lg id="1">
+<l id="1">“And slight, withal, may be the things that bring</l>
+<l id="2">Back on the heart a weight it fain would fling</l>
+<l id="3">Aside forever; it may be a sound,</l>
+<l id="4">A flower, the wind, the ocean, which shall wound,</l>
+<l id="5">Striking the electric chain wherewith we're darkly bound.</l>
+</lg>
+<p id="2"><s id="6">—<hi rend="italic">Childe</hi> <hi rend="italic">Harold's</hi> <hi rend="italic">Pil</hi>., <hi rend="italic">Canto</hi> iv. </s></p>
+<p id="3"><s id="7">The sitting room of Legree's establishment was a large, long room, with a wide, ample fire-place. </s>
+<s id="8">It had once been hung with a showy and expensive paper, which now hung mouldering, torn, and discolored, from the damp walls. </s>
+<s id="9">The place had that peculiar, sickening, unwholesome smell, compounded of mingled damp, dirt, and decay, which one often notices in close old houses. </s>
+<s id="10">The wall-paper was defaced in spots, by slops of beer or wine, garnished with chalk memorandums and long sums footed up, as if somebody had been practicing arithmetic there. </s>
+<s id="11">In the open fire-place stood a brazier, full of burning charcoal, for the weather was not cold, yet the evenings always seemed damp and chilly in that great room; and Legree, moreover, wanted a place to light his cigars, and heat his water for punch. </s>
+<s id="12">The ruddy glare of the charcoal displayed the confused and unpromising aspect of the room. </s>
+<s id="13">Saddles, bridles, several sorts of harness, riding whips, overcoats and various other articles of clothing, were scattered up and down the room in confused variety, and the dogs of whom we have before spoken had encamped themselves among them, to suit their own taste and convenience. </s></p>
+<p id="4"><s id="14">Legree was just mixing himself a tumbler of punch, pouring his hot water from a cracked and broken-nosed pitcher, grumbling as he did so— </s></p>
+<p id="5"><s id="15">“Plague on that Sambo, to kick up this yer row between me and the new hands! </s>
+<s id="16">The fellow won't be fit to work for a week, now, right in the press of the season!” </s></p>
+<p id="6"><s id="17">“Yes, just like you,” said a voice behind his chair. </s>
+<s id="18">It was the woman Cassy, who had stolen upon his soliloquy. </s></p>
+<p id="7"><s id="19">“Hah! you she devil, you've come back, have you?” </s></p>
+<p id="8"><s id="20">“Yes, I have,” she said, coolly; “come to have my own way, too.” </s></p>
+<p id="9"><s id="21">“You lie, you jade. </s>
+<s id="22">I'll be up to my word. </s>
+<s id="23">Either behave yourself, or stay down at the quarters, and fare and work with the rest!” </s></p>
+<p id="10"><s id="24">“I'd rather, ten thousand times,” said the woman, “live in the dirtiest hole at the quarters, than be under your hoof.” </s></p>
+<p id="11"><s id="25">“But you <hi rend="italic">are</hi> under my hoof, for all that,” said he, turning upon her with a savage grin; “that's one comfort. </s>
+<s id="26">So sit down here on my knee, my dear, and hear to reason,” said he, laying hold on her wrist. </s></p>
+<p id="12"><s id="27">“Simon Legree, take care!” said the woman, with a sharp flash of her eye—a glance so wild and insane in its light as to be almost appalling. </s>
+<s id="28">“You're afraid of me, Simon,” she said, deliberately, “and you've reason to be. </s>
+<s id="29">Be careful, for I've got the devil in me.” </s></p>
+<p id="13"><s id="30">The last words she whispered in a hissing tone, close to his ear. </s></p>
+<p id="14"><s id="31">“Get out! </s>
+<s id="32">I believe to my soul you have,” said Legree, pushing her from him, and looking uncomfortably at her. </s></p>
+<p id="15"><s id="33">“After all, Cassy,” he said, “why can't you be friends with me, as you used to?” </s></p>
+<p id="16"><s id="34">“Used to!” said she, bitterly. </s>
+<s id="35">She stopped short. </s>
+<s id="36">A world of choking feelings, rising in her heart, kept her silent. </s></p>
+<p id="17"><s id="37">Cassy had always kept over Legree the kind of influence that a strong, impassioned woman can keep over even the most brutal man. </s>
+<s id="38">But of late she had grown more and more irritable and restless under the hideous yoke of her servitude, and her irritability at times broke out into raving insanity; and this liability made her a sort of object of dread to Legree, who had that superstitious horror of insane persons which is common to coarse and uninstructed minds. </s>
+<s id="39">When Legree had brought Emmeline to the house, all the smouldering embers of womanly feeling flashed up in the worn heart of Cassy; she took part with the girl, and a fierce quarrel had ensued between her and Legree. </s>
+<s id="40">Legree, in a fury, swore she should be put to field service, if she would not be peaceable; Cassy with proud scorn declared she <hi rend="italic">would</hi> go to the field; and she worked there this day, as we have described, to show how perfectly she scorned the threat. </s>
+<s id="41">Legree was secretly uneasy all day; for Cassy had an influence over him from which he could not free himself. </s>
+<!--<p id="18"/>--><s id="42">When she presented her basket at the scales, he had hoped for some concession, addressed her in a sort of half-conciliatory, half-scornful tone, and she had answered with the bitterest contempt. </s></p>
+<p id="19"><s id="43">The outrageous treatment of poor Tom had roused her still more, and she had followed Legree to the house, with no particular intention but to upbraid him for his brutality. </s></p>
+<p id="20"><s id="44">“I wish, Cassy,” said Legree, “you'd behave yourself decently.” </s></p>
+<p id="21"><s id="45">“<hi rend="italic">You</hi> talk about behaving decently! </s>
+<s id="46">And what have <hi rend="italic">you</hi> been doing—you, who haven't even sense enough to keep from spoiling one of your best hands, right in the most pressing season, just for your devilish temper.” </s></p>
+<p id="22"><s id="47">“I was a fool, it's a fact, to let any such brangle come up. </s>
+<s id="48">But when the boy set his will up, he had to be broken in”—— </s></p>
+<p id="23"><s id="49">“I reckon you won't break <hi rend="italic">him</hi> in.” </s></p>
+<p id="24"><s id="50">“Won't I?” said Legree, rising passionately. </s>
+<s id="51">“I'd like to know if I won't? </s>
+<s id="52">He'll be the first nigger that ever came it round me. </s>
+<s id="53">I'll break every bone in his body, but I'll bring him under.” </s></p>
+<p id="25"><s id="54">Just then the door opened, and Sambo entered. </s>
+<s id="55">He came forward, bowing, and holding something in a paper. </s></p>
+<p id="26"><s id="56">“What's that? you dog,” said Legree. </s></p>
+<p id="27"><s id="57">“It's a witch thing, mass'r!” </s></p>
+<p id="28"><s id="58">“A what?” </s></p>
+<p id="29"><s id="59">“Something that niggers gets from witches—keeps em from feelin when they's flogged. </s>
+<s id="60">He had it tied round his neck with a black string.” </s></p>
+<p id="30"><s id="61">Legree, like most godless and cruel men, was superstitious. </s>
+<s id="62">He took the paper, and opened it uneasily. </s>
+<!--<p id="31"/>--><s id="63">There dropped out of it a silver dollar, and a long, shining curl of hair, which, like a living thing, twined itself round Legree's fingers. </s></p>
+<p id="32"><s id="64">“Damnation!” he screamed, in sudden passion, stamping on the floor, and pulling furiously at the hair, as if it burned him, “where did this come from? </s>
+<s id="65">Take it off! Burn it up! Burn it up!” he screamed, tearing it off, and throwing it into the charcoal. </s>
+<s id="66">“What did ye bring it to me for?” </s></p>
+<p id="33"><s id="67">Sambo stood with his heavy mouth wide open, and aghast with wonder; and Cassy, who was preparing to leave the apartment, stopped and looked at him in perfect amazement. </s></p>
+<p id="34"><s id="68">“Don't you bring me any more of your devilish things,” said he, shaking his fist at Sambo, who retreated hastily to the door; and, picking up the silver dollar, he sent it smashing through the window pane, out into the darkness. </s></p>
+<p id="35"><s id="69">Sambo was glad to make his escape. </s>
+<s id="70">When he was gone, Legree seemed a little ashamed of his fit of alarm. </s>
+<s id="71">He sat sullenly down in his chair, and began doggedly stirring his tumbler of punch. </s></p>
+<p id="36"><s id="72">Cassy prepared herself for going out, unobserved by him, and slipped away to minister to poor Tom, as we have already related. </s></p>
+<p id="37"><s id="73">And what was the matter with Legree? </s>
+<cb n="b"/>
+<s id="74">And what was there in a simple curl of fair hair to appal that brutal man, familiar with every form of cruelty? </s>
+<s id="75">To answer this, we must carry the reader backward in his history. </s></p>
+<p id="38"><s id="76">Hard and reprobate as the godless man seemed now, there had been a time when he had been rocked on the bosom of a mother, and cradled with prayers and pious hymns—his now seared brow bedewed with the waters of holy baptism. </s>
+<s id="77">In early childhood, a fair-haired mother had led him, at the sound of Sabbathbell, to worship and pray. </s>
+<s id="78">Far in New England that mother had trained him, her only son, with long, unwearied love and patient prayers. </s>
+<s id="79">Born of a hard-tempered sire, on whom that gentle woman had wasted a world of unvalued love, Legree followed in the steps of his father. </s>
+<s id="80">Boisterous, unruly, and tyrannical, he despised all her counsel, and would none of her reproof; and at an early age broke from her, to seek his fortune at sea. </s></p>
+<p id="39"><s id="81">He never came home but once after; and then his mother, with the yearning of a heart that must love something, and has nothing else to love, clung to him, and sought with passionate prayers and entreaties to win him from a life of sin to his soul's eternal good. </s></p>
+<p id="40"><s id="82">That was Legree's day of grace; then good angels called him; then he was almost persuaded, and mercy held him by the hand, and his heart inly relented; then was a conflict, but sin got the victory! </s>
+<s id="83">And he set all the force of his rough nature against the convictions of conscience; he drank and swore; was wilder and more brutal than ever; and one night, when his mother, in the last agony of her despair, knelt at her feet, he spurned her from him, threw her senseless on the floor, and with brutal curses fled to his ship. </s></p>
+<p id="41"><s id="84">The next Legree heard of his mother was one night, when he was carousing among his drunken companions, a letter was put into his hand. </s>
+<s id="85">He opened it, and a lock of long, curling hair fell from it, and twined around his fingers. </s>
+<s id="86">The letter told him his mother was dead; and, dying, she blessed and forgave him. </s></p>
+<p id="42"><s id="87">There is a dread, unhallowed necromancy of evil, that turns things sweetest and holiest to phantoms of horror and affright. </s>
+<s id="88">That pale, loving mother, her dying prayer, her forgiving love, wrought on that demoniac heart of sin only as a damning sentence, bringing with it a fearful looking-for of judgment and fiery indignation. </s>
+<s id="89">Legree burnt the hair, and burnt the letter; and, when he saw them hissing and crackling in the flames, inly shuddered as he thought of everlasting fires. </s>
+<s id="90">He tried to drink and revel, and swear away the memory. </s>
+<s id="91">But often in the deep night, whose solemn stillness arraigns the bad soul in forced communion with herself, he had seen that pale mother rising by his bedside, and felt the soft twining of that hair round his fingers, till the cold sweat would roll down his face, and he would spring from his bed in horror. </s></p>
+<p id="43"><s id="92">Ye who have wondered to hear in the same Evangele that God is love, and God is a consuming fire! see ye not how, to the soul resolved in evil, perfect love is the most fearful torture, the earnest and sentence of the direst despair? </s></p>
+<p id="44"><s id="93">“Blast it,” said Legree to himself, as he sipped his liquor with an unsteady hand, “where did he get that? </s>
+<s id="94">If it didn't look just like——whoo! </s>
+<s id="95">I thought I'd forgot that. </s>
+<s id="96">Curse me if I think there's any such thing as forgetting anything! </s>
+<s id="97">Hang it, I'm lonesome. </s>
+<s id="98">I mean to call Em! </s>
+<s id="99">She hates me, the monkey. </s>
+<s id="100">I don't care, I'll make her come.” </s></p>
+<p id="45"><s id="101">Legree stepped out into a large entry, which went up stairs, by what had formerly been a superb winding staircase; but the passage was dirty and dreary, encumbered with boxes and unsightly litter; the stairs, uncarpeted, seemed rising up in the gloom to—nobody knew whither. </s>
+<s id="102">The pale moonlight streamed through a broken fan-light over the door; the air was unwholesome and chilly, like that of a vault. </s></p>
+<p id="46"><s id="103">Legree stopped at the foot of the stairs, and heard a voice singing. </s>
+<s id="104">It seemed strange and ghost-like in that dreary old house—perhaps because of the already tremulous state of his nerves. </s>
+<s id="105">Hark! what is it? </s></p>
+<p id="47"><s id="106">A wild, pathetic voice was chanting a hymn common among the slaves: </s></p>
+<lg id="48">
+<l id="107">“Oh, there'll be mourning! mourning! mourning! mourning!</l>
+<l id="108">Oh, there'll be mourning! at the judgment seat of Christ."</l>
+</lg>
+<p id="49"><s id="109">“Blast the girl,” said Legree, “I'll choke her! </s>
+<s id="110">Em! Em! Em!” he called, harshly, but only a mocking echo from the mouldy walls answered him. </s>
+<s id="111">The sweet voice still went on: </s></p>
+<lg id="50">
+<l id="112">“Parents and children there must part;</l>
+<l id="113">Parents and children there must part;</l>
+<l id="114">Parents and children there must part;</l>
+<l id="115">Parents and children there shall part,</l>
+<l id="116">Shall part to meet no more."</l>
+</lg>
+<p id="51"><s id="117">And clear and loud swelled the refrain: </s></p>
+<lg id="52">
+<l id="118">“Oh, there'll be mourning! mourning! mourning! mourning!</l>
+<l id="119">Oh, there'll be mourning! at the judgment seat of Christ."</l>
+</lg>
+<p id="53"><s id="120">Legree stopped. </s>
+<s id="121">He would have been ashamed to tell of it; but large drops of sweat stood on his forehead, and his heart beat thick and heavy with fear. </s>
+<s id="122">He even thought he saw something white rising and glimmering in the gloom, and shuddered to think, what if the form of his dead mother should suddenly appear to him. </s></p>
+<p id="54"><s id="123">“I know one thing,” he said to himself, as he stumbled back into the sitting room, and sat down, “I'll let that fellow alone after this. </s>
+<s id="124">What did I want of his cussed paper? </s>
+<s id="125">I b'lieve I am bewitched, sure enough. </s>
+<s id="126">I've been shivering and sweating ever since! </s>
+<s id="127">Where did he get that hair? </s>
+<s id="128">It couldn't have been <hi rend="italic">that!</hi> </s>
+<s id="129">I burnt <hi rend="italic">that</hi> up, I know I did! </s>
+<s id="130">It would be a joke if hair could rise from the dead!” </s></p>
+<p id="55"><s id="131">Ah, Legree, that golden hair <hi rend="italic">was</hi> charmed; each hair had in it a spell of terror and remorse for thee, and was used by a mightier power to bind thy cruel hands from inflicting uttermost evils on the helpless. </s></p>
+<p id="56"><s id="132">“I say,” said Legree, stamping, and whistling to the dogs, “wake up, some of you, and keep me company.” </s>
+<s id="133">But the dogs only opened one eye at him, sleepily, and closed it again. </s></p>
+<p id="57"><s id="134">“I'll have Sambo and Quimbo up here to sing and dance one of their hell dances, and keep off these horrid thoughts,” said Legree; and putting on his hat, he went on to the verandah and blew a horn, with which he commonly summoned his two sable drivers. </s></p>
+<p id="58"><s id="135">Legree was often wont, when in a gracious humor, to get these two worthies into his sitting room, and, after warming them up with whiskey, amuse himself by setting them to singing, dancing, or fighting, as the humor took him. </s></p>
+<p id="59"><s id="136">It was between one and two o'clock at night, as Cassy was returning from her ministrations to poor Tom, that she heard the sound of wild shrieking, whooping, halloing, and singing, from the sitting room, mingled with the barking of dogs, and other symptoms of general uproar. </s>
+<!--<p id="60"/>--><s id="137">She came up on the verandah steps, and looked in. </s>
+<s id="138">Legree and both the drivers, in a state of furious intoxication, were singing, whooping, upsetting chairs, and making all manner of ludicrous and horrid grimaces at each other. </s></p>
+<p id="61"><s id="139">She rested her small, slender hand on the window-frame, and looked fixedly at them. </s>
+<s id="140">There was a world of anguish, and scorn, and fierce bitterness, in her black eyes, as she did so. </s></p>
+<p id="62"><s id="141">“Would it be a sin to rid the world of such a wretch?” she said to herself. </s>
+<!--<p id="63"/>--><s id="142">She turned hurriedly away, and passing round to a back door, she entered, and gliding noiselessly up stairs, tapped at the door of Emmeline's chamber. </s></p>
+<rendition xml:id="center">[<hi rend="smallcaps">to be continued.</hi>]</rendition>
+{p

@@ -1,0 +1,747 @@
+MS     11852-53 Ideal Copy 
+MS     2Source Authority: 
+CS     11852-53 193K State 
+CS     2Source Authority: 
+MS     2Source Authority: ( 153K, 203K, and emend ) UNCLE TOM'S
+CS     2Source Authority: ( 203K on cover 193K on title ) UNCLE TOM'S
+MS  5054like a ( clock."{l ) [column b]
+CS  5054like a ( clock\,"[td: clock<."> /td]{l ) [column b]
+MS  5072a good ( sum, ) too, for
+CS  5072a good ( sum\,[td: sum<,> /td] ) too, for
+MS  7076and he ( spiled ) so many
+CS  7076and he ( spiled[td: s<p>iled /td] ) so many
+MS  8004by her ( mistress, ) from girlhood,
+CS  8004by her ( mistress\,[td: mistress<,> /td] ) from girlhood,
+MS  9021a young ( colored ) man in
+CS  9021a young ( colored[td: col<o>red /td] ) man in
+MS  9090not be ( repressed,_% ) indubitable signs,
+CS  9090not be ( repressed,_[td: repressed<,_> /td]% ) indubitable signs,
+MS 10007shoulder. She ( turned, ) and a
+CS 10007shoulder. She ( turned\,[td: turned<,> /td] ) and a
+MS 10067him my ( master? ) That\,'s what
+CS 10067him my ( master\,[td: master<?> /td] ) That\,'s what
+MS 12069busy in ( superin-/tending ) the %fi;rst
+CS 12069busy in ( superin-/tending[td: <t>ending /td] ) the %fi;rst
+MS 12070the baby, ( which, ) as is
+CS 12070the baby, ( which,[td: <w>hich, /td] ) as is
+MS 12071consisted in ( get-/ting ) upon its
+CS 12071consisted in ( get-/ting[td: <ti>ng /td] ) upon its
+MS 12072and then ( tumbling ) down,_each successive
+CS 12072and then ( tumbling[td: <tum>bling /td] ) down,_each successive
+MS 12073failure being ( violently ) cheered, as
+CS 12073failure being ( violently[td: <vio>lently /td] ) cheered, as
+MS 13076these days; ( and, ) between each
+CS 13076these days; ( and\,[td: and<,> /td] ) between each
+MS 14076her head ( o%ff;" ) with their
+CS 14076her head ( o%ff;"[td: o%ff;<"> /td] ) with their
+MS 14145Aunt Chloe; ( ``\,'pears ) like 't\,will
+CS 14145Aunt Chloe; ( ``\,'pears[td: <``>\,'pears /td] ) like 't\,will
+MS 15076Canaan, bright ( Canaan,}q ) {q~I\,'m bound
+CS 15076Canaan, bright ( Canaan,[td: Canaan<,> /td]}q ) {q~I\,'m bound
+MS 15077land of ( Canaan."}q\regfont ) {#} [column
+CS 15077land of ( Canaan.[td: <of> Canaan.<"> /td]}q\regfont ) {#} [column
+MS 15081interrupted by ( such ) exclamations as
+CS 15081interrupted by ( such[td: <s>uch /td] ) exclamations as
+MS 15137the thing{~}'s ( \it{done!}" ) said the
+CS 15137the thing{~}'s ( \it{done!}"[td: \it{don<e!>}" /td] ) said the
+MS 15143'pears to ( me," ) said the
+CS 15143'pears to ( me,"[td: me<,>" /td] ) said the
+MS 15144hope you\,'ll ( re-/member ) that you
+CS 15144hope you\,'ll ( re-[td: re<-> /td] member ) that you
+MS 16059Impossible! Mr. ( Shelby, ) you cannot
+CS 16059Impossible! Mr. ( Shelby\,[td: Shelby<,> /td] ) you cannot
+MS 16068could sell ( lit-/tle ) Harry, poor
+CS 16068could sell ( lit-[td: lit<-> /td] tle ) Harry, poor
+MS 17018curse on ( slavery!_a ) bitter, bitter,
+CS 17018curse on ( slavery![td: slavery<!> /td]_a ) bitter, bitter,
+MS 17116along the ( entry, ) paused one
+CS 17116along the ( entry,[td: entry<,> /td] ) paused one
+MS 17117door, and ( raised ) her hands
+CS 17117door, and ( raised[td: <r>aised /td] ) her hands
+MS 17134said Eliza; ( ``they ) have sold
+CS 17134said Eliza; ( ``they[td: <``>they /td] ) have sold
+MS 17140and a ( pencil, ) and wrote,
+CS 17140and a ( pencil\,[td: pencil<,> /td] ) and wrote,
+MS 17145will not ( blame ) me! God
+CS 17145will not ( blame[td: blam<e> /td] ) me! God
+MS 17146all your ( kind-/ness!"{l ) ~Hastily folding
+CS 17146all your ( kind-[td: kind<-> /td] ness!"{l ) ~Hastily folding
+MS 17148she went ( to ) a drawer
+CS 17148she went ( to[td: t<o> /td] ) a drawer
+MS 17149package of ( cloth-% ) [column a]
+CS 17149package of ( cloth-[td: cloth<-> /td]% ) [column a]
+MS 18072child_Master sold ( him!"{l ) [column b]
+CS 18072child_Master sold ( him!"[td: him<!>" /td]{l ) [column b]
+MS 19007the ensuing ( morning\,[nfr: morning<.> /nfr]{l ) ~{``}I wonder
+CS 19007the ensuing ( morning\,[td: morning<.> /td]{l ) ~{``}I wonder
+MS 19008Mrs. Shel-/by, ( after ) giving her
+CS 19008Mrs. Shel-/by, ( after[td: <a>fter /td] ) giving her
+MS 19082fairly beyond ( hearing.{l ) ~{``}I say
+CS 19082fairly beyond ( hearing\,[td: hearing<.> /td]{l ) ~{``}I say
+MS 19112for disappointment, ( I ) should not
+CS 19112for disappointment, ( I[td: <I> /td] ) should not
+MS 20061that Lizy\,'s ( cut ) stick, and
+CS 20061that Lizy\,'s ( cut[td: <cu>t /td] ) stick, and
+MS 20142of the ( ani-/mal, ) without leaving
+CS 20142of the ( ani-[td: ani<-> /td] mal, ) without leaving
+MS 20143perceptible graze ( or ) wound.{l ~{``}Dar!"
+CS 20143perceptible graze ( or[td: o<r> /td] ) wound.{l ~{``}Dar!"
+MS 20147appeared on ( the ) balcony, beckoning
+CS 20147appeared on ( the[td: t<he> /td] ) balcony, beckoning
+MS 20148him. Sam ( approached ) [column a]
+CS 20148him. Sam ( approached[td: approac<h>ed /td] ) [column a]
+MS 21041suggestive manner.{l ( ~{``}High!" ) said Andy,
+CS 21041suggestive manner.{l ( ~{``}High\,"[td: High<!>" /td] ) said Andy,
+MS 21044to make ( time,_dat ) ar{~}'s clar
+CS 21044to make ( time.[td: time<,> /td]_dat ) ar{~}'s clar
+MS 22072gets tripped ( up ) sometimes. And
+CS 22072gets tripped ( up[td: u<p> /td] ) sometimes. And
+MS 22075us an ( uncommon ) good bite,
+CS 22075us an ( uncommon[td: <u>ncommon /td] ) good bite,
+MS 22075dis yer ( time."[nfr: time<.>" /nfr]{l ) {p [column
+CS 22075dis yer ( time\,"[td: time<.>" /td]{l ) {p [column
+MS 22050few brief ( hours, ) with the
+CS 22050few brief ( hours,[td: <h>ours, /td] ) with the
+MS 23028sort of ( inspiration, ) she became
+CS 23028sort of ( inspiration,[td: in<s>piration, /td] ) she became
+MS 23148urged her ( on; ) and she
+CS 23148urged her ( on;[td: on<;> /td] ) and she
+MS 24005of her ( pursuers\,[nfr: pursuers<.> /nfr]{l ) {#} ~Though
+CS 24005of her ( pursuers\,[td: pursuers<.> /td]{l ) {#} ~Though
+MS 25029of the ( operation, ) now that
+CS 25029of the ( operation,[td: o<p>eration, /td] ) now that
+MS 25126an't it, ( Andy?"{l ) ~Andy was\,n't
+CS 25126an't it, ( Andy?"[td: Andy<?>" /td]{l ) ~Andy was\,n't
+MS 25144an hour's ( ride\,[nfr: ride<,> /nfr] ) and after
+CS 25144an hour's ( ride\,[td: ride<,> /td] ) and after
+MS 26073was a ( desperate ) leap_impossible to
+CS 26073was a ( desperate[td: desperat<e> /td] ) leap_impossible to
+MS 26074anything but ( madness ) and despair;
+CS 26074anything but ( madness[td: m<a>dness /td] ) and despair;
+MS 26076instinctively cried ( out, ) and lifted
+CS 26076instinctively cried ( out\,[td: out, /td] ) and lifted
+MS 26087a man ( helping ) her up
+CS 26087a man ( helping[td: h<e>lping /td] ) her up
+MS 26117``What I\,'ve ( done{~}'s ) of no
+CS 26117``What I\,'ve ( done{~}'s[td: done{~}<'>s /td] ) of no
+MS 27002believe!" said ( Haley. ) ``How like
+CS 27002believe!" said ( Haley\,[td: Haley<.> /td] ) ``How like
+MS 27083looked shrewdly ( on ) the new
+CS 27083looked shrewdly ( on[td: o<n> /td] ) the new
+MS 27084cat sometimes ( looks ) at a
+CS 27084cat sometimes ( looks[td: lo<ok>s /td] ) at a
+MS 27085other possible ( object ) of pursuit.{l
+CS 27085other possible ( object[td: obj<ec>t /td] ) of pursuit.{l
+MS 27111round a ( table, ) well spread
+CS 27111round a ( table.[td: table<,> /td] ) well spread
+MS 28076and not ( yourn, ) and you\,'ve
+CS 28076and not ( yourn,[td: yo<u>rn, /td] ) and you\,'ve
+MS 28088``An't Tom ( peculiar? ) he! he!
+CS 28088``An't Tom ( peculiar?[td: peculiar<?> /td] ) he! he!
+MS 29076for ye?" ( said ) Loker. ``What
+CS 29076for ye?" ( said[td: <sa>id /td] ) Loker. ``What
+MS 30145``Where is ( Eliza, ) if you
+CS 30145``Where is ( Eliza\,[td: Eliza<,> /td] ) if you
+MS 32035come to, ( bredren._I\,'ll[nfr: bredren<,>_I\,'ll /nfr] ) stand up
+CS 32035come to, ( bredren._I\,'ll ) stand up
+MS 32034good home ( living, ) is what
+CS 32034good home ( living,[td: livin<g,> /td] ) is what
+MS 33098me. Your ( feelings ) are all
+CS 33098me. Your ( feelings[td: fee<l>ings /td] ) are all
+MS 33100dear, we ( must\,n't ) su%ff;er our
+CS 33100dear, we ( must\,n't[td: mus<t>\,n't /td] ) su%ff;er our
+MS 33103are great ( public ) interests involved,_there
+CS 33103are great ( public[td: <p>ublic /td] ) interests involved,_there
+MS 33109clothe the ( naked,[nfr: naked, /nfr] ) and comfort
+CS 33109clothe the ( naked\,[td: naked<,> /td] ) and comfort
+MS 33120would\,n't do ( it. ) I put
+CS 33120would\,n't do ( it.[td: <i>t. /td] ) I put
+MS 33123runaway? \it{Would} ( you, ) now?"{l ~Now,
+CS 33123runaway? \it{Would} ( you,[td: you<,> /td] ) now?"{l ~Now,
+MS 33142jail, would\,n't ( you? ) You would
+CS 33142jail, would\,n't ( you?[td: you<?> /td] ) You would
+MS 33143hand at ( that!"{l ) ~{``}Of course,
+CS 33143hand at ( that!"[td: that<!"> /td]{l ) ~{``}Of course,
+MS 33144very painful ( duty," ) began Mr.
+CS 33144very painful ( duty,\,[td: duty,<"> /td] ) began Mr.
+MS 33149well,_that\,'s my ( doc-% ) [column a]
+CS 33149well,_that\,'s my ( doc\,[td: do<c-> /td]% ) [column a]
+MS 34091is!" said ( Mr.[nfr: Mr<.> /nfr] ) Bird, at
+CS 34091is!" said ( Mr\,[td: Mr<.> /td] ) Bird, at
+MS 34093a little ( rested,[nfr: rested<,> /nfr] ) we will
+CS 34093a little ( rested\,[td: rested<,> /td] ) we will
+MS 34101glimmered on ( Mrs.[nfr: Mrs<.> /nfr] ) Bird's face,
+CS 34101glimmered on ( Mrs\,[td: Mrs<.> /td] ) Bird's face,
+MS 34103Mr. Bird ( again ) broke out,{l
+CS 34103Mr. Bird ( again[td: ag<ai>n /td] ) broke out,{l
+MS 35021a new ( wound; ) for it
+CS 35021a new ( wound\,,[td: wound<\,;> /td] ) for it
+MS 36052walk o%ff; ( soberly, ) to see
+CS 36052walk o%ff; ( soberly,[td: sob<e>rly, /td] ) to see
+MS 36072drawer. There ( were ) little coats
+CS 36072drawer. There ( were[td: <w>ere /td] ) little coats
+MS 36073and pattern, ( piles ) of aprons,
+CS 36073and pattern, ( piles[td: <p>iles /td] ) of aprons,
+MS 37139of the ( bear ) about him
+CS 37139of the ( bear[td: bea<r> /td] ) about him
+MS 37142been for ( some ) years witnessing
+CS 37142been for ( some[td: som<e> /td] ) years witnessing
+MS 37145day, John's ( great ) heart had
+CS 37145day, John's ( great[td: grea<t> /td] ) heart had
+MS 38008and his ( re%fl;cctions.[err: re%fl;<c>ctions. /err]{l ) ~{``}Are
+MS 38009you
+CS 38008and his ( re%fl;cctions.{l ) ~{``}Are you
+MS 38074said he, ( heartily, ) ``and I\,'ll
+CS 38074said he, ( heartily\,[td: heartily<,> /td] ) ``and I\,'ll
+MS 40005gru%ff; and ( crusty.[nfr: crusty<.> /nfr] ) She did
+CS 40005gru%ff; and ( crusty\,[td: crusty<.> /td] ) She did
+MS 40078more risks."{l ( ~{``}What ) else could
+CS 40078more risks."{l ( ~{``}What[td: <W>hat /td] ) else could
+MS 41076good boy; ( 'member how ) many hearts
+CS 41076good boy; ( 'member[td: <'>member /td] how[td: <h>ow /td] ) many
+CS 41076hearts
+MS 42042men of ( humor, ) jolly, free-and=
+CS 42042men of ( humor,[td: hum<or>, /td] ) jolly, free-and=
+MS 42112with a ( decid-/edly ) brotherly air.{l
+CS 42112with a ( decid-[td: decid<-> /td] edly ) brotherly air.{l
+MS 43096kind of ( 'vantage ) to their
+CS 43096kind of ( \,vantage[td: <'>vantage /td] ) to their
+MS 43104I knew ( I~d[nfr: I\,<'>d /nfr] ) got to
+CS 43104I knew ( I~d[td: I\,<'>d /td] ) got to
+MS 43135the hand."{l ( ~{``}Well, ) I did\,n't
+CS 43135the hand."{l ( ~{``}Well\,[td: <{``}>Well<,> /td] ) I did\,n't
+MS 43148entered into ( con-/versation ) with the
+CS 43148entered into ( con-/versation[td: versati<o>n /td] ) with the
+MS 45074market in ( Orleans,_sent ) there for
+CS 45074market in ( Orleans\,_sent[td: Orleans<,>_sent /td] ) there for
+MS 45110wife and ( myself, ) but your
+CS 45110wife and ( myself\,[td: myself<,> /td] ) but your
+MS 46083you knew ( me; ) I thought
+CS 46083you knew ( me\,,[td: me\,<;> /td] ) I thought
+MS 46143but is ( there ) any for
+CS 46143but is ( there[td: the<re> /td] ) any for
+MS 47042called our ( God; ) for he
+CS 47042called our ( God\,,[td: God\,<;> /td] ) for he
+MS 47062of Washington, ( Ken-/tucky, ) the following
+CS 47062of Washington, ( Ken-/tucky,[td: tuck<y,> /td] ) the following
+MS 47063aged 60; ( John, ) [column b]
+CS 47063aged 60; ( John[td: John<,> /td] ) [column b]
+MS 48076the hammer ( fell.[nfr: fell<.> /nfr> ) Haley had
+CS 48076the hammer ( fell\,[td: fell<.> /td] ) Haley had
+MS 48143sti%ff; upper ( lip, ) boys; do
+CS 48143sti%ff; upper ( lip,[td: li<p>, /td] ) boys; do
+MS 49001a] particularly ( cheerful; ) they had
+CS 49001a] particularly ( cheerful;[td: c<h>eerfu<l>; /td] ) they had
+MS 49074the scripture ( says."{l ) %{\qquad}~4 [column
+CS 49074the scripture ( says."[td: says<.>" /td]{l ) %{\qquad}~4 [column
+MS 49136told too ( oft,_% ) every day
+CS 49136told too ( oft,_[td: <o>ft,_ /td]% ) every day
+MS 49148trade like ( this?[nfr: this<?> /nfr] ) Look at
+CS 49148trade like ( this\,[td: this<?> /td] ) Look at
+MS 49149I am, ( rejoic-% ) [column a]
+CS 49149I am, ( rejoic-[td: rejoic<-> /td]% ) [column a]
+MS 50076her child. ( it\,'s[err: <I>t\,'s /err] ) all straight
+CS 50076her child. ( it\,'s ) all straight
+MS 52076on to ( state ) his obser-/vations
+CS 52076on to ( state[td: st<a>te /td] ) his obser-/vations
+MS 52136you better ( than ) he?{l ~Are
+CS 52136you better ( than[td: <t>han /td] ) he?{l ~Are
+MS 53062quacking and ( squeaking\,_that[nfr: squeaking<,>_that /nfr] ) 
+MS 53062chair
+MS 53063had,_either
+CS 53062quacking and ( squeaking\,_that[td: squeaking<,>_that /td] ) chair
+CS 53063had,_either
+MS 53113Ruth?" she ( said, ) heartily taking
+CS 53113Ruth?" she ( said\,[td: said<,> /td] ) heartily taking
+MS 56037of the ( river; ) the shivery
+CS 56037of the ( river\,[td: river<\,;> /td] ) the shivery
+MS 56038tall, dark ( cypress, ) hung with
+CS 56038tall, dark ( cypress,[td: cypress<,> /td] ) hung with
+MS 56079%fl;oating castle ( top, ) overlooks the
+CS 56079%fl;oating castle ( top\,[td: top<,> /td] ) overlooks the
+MS 57022were only ( men;_but ) Cicero could
+CS 57022were only ( men;_but[td: men<;>_but /td] ) Cicero could
+MS 57075[column b] ( looked ) at her,
+CS 57075[column b] ( looked[td: looke<d> /td] ) at her,
+MS 57097a summer ( cloud\,,[nfr: cloud\,<;> /nfr] ) and as
+CS 57097a summer ( cloud\,,[td: could\,<;> /td] ) and as
+MS 57111Anon the ( steers-/man ) at the
+CS 57111Anon the ( steers-[td: steers<-> /td] man ) at the
+MS 57118dangerous places, ( rough, ) sooty hands
+CS 57118dangerous places, ( rough\,[td: rough<,> /td] ) sooty hands
+MS 57129of the ( angels ) stepped out
+CS 57129of the ( angels[td: ang<e>ls /td] ) stepped out
+MS 58081a grand ( entree.{l ) ~On the
+CS 58081a grand ( entree.[td: entree<.> /td]{l ) ~On the
+MS 59076that every ( man\,'ll ) have to
+CS 59076that every ( man\,'ll[td: man\,<'>ll /td] ) have to
+MS 59008of higher ( ones, ) it is
+CS 59008of higher ( ones\,[td: ones<,> /td] ) it is
+MS 60076thankfulness, and ( pro-/fessions ) of undying
+CS 60076thankfulness, and ( pro-[td: pro<-> /td] fessions ) of undying
+MS 60134had been ( surrounded ) with servants,
+CS 60134had been ( surrounded[td: surroun<d>ed /td] ) with servants,
+MS 60135study her ( ca-/prices; ) the idea
+CS 60135study her ( ca-[td: he<r> ca<-> /td] prices; ) the idea
+MS 60136had either ( feelings ) or rights
+CS 60136had either ( feelings[td: feeling<s> /td] ) or rights
+MS 61010of tears, ( poutings, ) and small
+CS 61010of tears, ( poutings,[td: pout<in>gs, /td] ) and small
+MS 61076Lost, Bunyan's ( Pilgrim's ) Pro-/gress, and
+CS 61076Lost, Bunyan's ( Pilgrim's[td: Pilgrim<'>s /td] ) Pro-/gress, and
+MS 61079solemn and ( respectable\,[nfr: respectable<.> /nfr] ) There are
+CS 61079solemn and ( respectable\,[td: respectable<.> /td] ) There are
+MS 61145of this ( extraordi-/nary ) outlay, the
+CS 61145of this ( extraordi-[td: ex<t>raordi- /td] nary ) outlay, the
+MS 63019ready. Where.'s ( your ) papa? I
+CS 63019ready. Where.'s ( your[td: yo<u>r /td] ) papa? I
+MS 65001a] Adolph, ( laughing\, ``I~m[nfr: laughing<,> ``I\,<'>m /nfr]
+MS 65002) delighted to
+CS 65001a] Adolph, ( laughing.[td: laughing<,> /td] ``I\,'m[td: <``>I\,<'>m
+CS 65002/td] ) delighted to
+MS 65073said the ( lady.{l ) %{\qquad}~5 [column
+CS 65073said the ( lady\,[td: lady<.> /td]{l ) %{\qquad}~5 [column
+MS 65077good for ( sick-headache."[err: sick-headache<.>" /err] ) said Miss
+CS 65077good for ( sick-headache." ) said Miss
+MS 65046so sound ( nights; ) she knows
+CS 65046so sound ( nights;[td: <n>ights; /td] ) she knows
+MS 66001[column a] ( ~{``}Has\,n't ) she sat
+CS 66001[column a] ( ~{``}Has\,n't[td: <{``}>Has\,n't /td] ) she sat
+MS 66077to be ( sure\,,[nfr: sure<;> /nfr] ) but St.
+CS 66077to be ( sure\,,[td: sure\,<;> /td] ) but St.
+MS 69002said, gayly, ( ``Well, ) now, cousin
+CS 69002said, gayly, ( ``Well,[td: <``>Well, /td] ) now, cousin
+MS 69087is your ( only ) true democrat.
+CS 69087is your ( only[td: <o>nly /td] ) true democrat.
+MS 70074were you ( stopping ) for?"{l [column
+CS 70074were you ( stopping[td: st<o>pping /td] ) for?"{l [column
+MS 70141said Eva, ( ``because, ) then it
+CS 70141said Eva, ( ``because,[td: bec<a>use, /td] ) then it
+MS 71016said St. ( Clare. ) ``The subject
+CS 71016said St. ( Clare\,[td: Clare<.> /td] ) ``The subject
+MS 71073Marie; ``you ( can't ) get any
+CS 71073Marie; ``you ( can't[td: <c>an't /td] ) get any
+MS 71074I believe ( it\,'s ) just because
+CS 71074I believe ( it\,'s[td: it\,'<s> /td] ) just because
+MS 71099comfort of ( respecting ) her; and
+CS 71099comfort of ( respecting[td: r<e>specting /td] ) her; and
+MS 71135without it."{l ( ~{``}I ) say, what
+CS 71135without it."{l ( ~{``}I[td: <{``}>I /td] ) say, what
+MS 71144is the ( pleasantest," ) said Eva.{l
+CS 71144is the ( pleasantest,"[td: pleasantest,<"> /td] ) said Eva.{l
+MS 72031get to ( Canada," said Eliza ) ``I can
+CS 72031get to ( Canada,"[td: Canada,<"> /td] said Eliza\,[td: Eliza<,>
+CS 72031/td] ) ``I can
+MS 73019done?"{l ~The ( group ) that stood
+CS 73019done?"{l ~The ( group[td: grou<p> /td] ) that stood
+MS 73027him. George ( stood ) with clenched
+CS 73027him. George ( stood[td: sto<o>d /td] ) with clenched
+MS 73076blood could ( not ) do otherwise,"
+CS 73076blood could ( not[td: n<ot> /td] ) do otherwise,"
+MS 73078unto them ( through ) whom the
+CS 73078unto them ( through[td: <t>hrough /td] ) whom the
+MS 73104tell the ( truth, ) Phineas had
+CS 73104tell the ( truth\,[td: truth<,> /td] ) Phineas had
+MS 73142said Simeon. ( ``He ) will do
+CS 73142said Simeon. ( ``He[td: <``>He /td] ) will do
+MS 73143for thee, ( George."{l ) ~{``}All I
+CS 73143for thee, ( George\,"[td: George<.>" /td]{l ) ~{``}All I
+MS 73148no other ( way. ) [column a]
+CS 73148no other ( way\,[td: way<.> /td] ) [column a]
+MS 75144another sprang ( across. ) Several fragments
+CS 75144another sprang ( across.[td: a<c>ross. /td] ) Several fragments
+MS 76065last."{l ~{``}O, ( come! ) come!" said
+CS 76065last."{l ~{``}O, ( come.[td: O, come<!> /td] ) come!" said
+MS 77073watching the ( pro-/ceeding.{l ) [column b]
+CS 77073watching the ( pro-/ceeding.[td: ceeding<.> /td]{l ) [column b]
+MS 77147to thee; ( we ) bear no
+CS 77147to thee; ( we[td: <we> /td] ) bear no
+MS 78012the parallel ( in-/creased.{l ) ~St. Clare
+CS 78012the parallel ( in-[td: <i>n<-> /td] creased.{l ) ~St. Clare
+MS 81073keep better ( order;" ) for Dinah
+CS 81073keep better ( order~"[td: order\,<;>" /td] ) for Dinah
+MS 81122thrashed and ( cut ) to pieces,
+CS 81122thrashed and ( cut[td: c<ut> /td] ) to pieces,
+MS 81148I found ( things."{l ) [column a]
+CS 81148I found ( things."[td: things<.>" /td]{l ) [column a]
+MS 82076our sectional ( prejudices, ) and come
+CS 82076our sectional ( prejudices,[td: prejudi<ce>s, /td] ) and come
+MS 82087sullen, grumbling ( voice. ) She set
+CS 82087sullen, grumbling ( voice\,[td: voice<.> /td] ) She set
+MS 83009\it{Mr.} \it{St.} ( \it{Clare}.{l ) ~{``}I\,'m certainly
+CS 83009\it{Mr.} \it{St.} ( \it{Clare}.[td: \it{Clare}<.> /td]{l ) 
+CS 83009~{``}I\,'m
+CS 83011certainly
+MS 83049round, makin' ( b'lieve ) you\,'s white
+CS 83049round, makin' ( b'lieve[td: b<'>lieve /td] ) you\,'s white
+MS 83089that ar. ( I\,'s,[err: I\,'s<,> /err] ) ugly,_I\,'s wicked,_I\,'s
+CS 83089that ar. ( I\,'s, ) ugly,_I\,'s wicked,_I\,'s
+MS 83101us?"{l ~{``}Don't ( know ) nothin' 'bout
+CS 83101us?"{l ~{``}Don't ( know[td: kn<o>w /td] ) nothin' 'bout
+MS 83142said the ( wo-/man; ) ``an't thar
+CS 83142said the ( wo-[td: wo<-> /td] man; ) ``an't thar
+MS 83143folks is ( gwine? ) S'pose they\,'d
+CS 83143folks is ( gwine\,[td: gwine<?> /td] ) S'pose they\,'d
+MS 84055abominable business,_perfectly ( horri-/ble!" ) she exclaimed,
+CS 84055abominable business,_perfectly ( horri-[td: horri<-> /td] ble!" ) 
+CS 84055she
+CS 84056exclaimed,
+MS 84062into the ( story, ) and enlarging
+CS 84062into the ( story,[td: st<or>y, /td] ) and enlarging
+MS 85001a] ~{``}What ( now?" ) said St.
+CS 85001a] ~{``}What ( now?"[td: now<?"> /td] ) said St.
+MS 85002looking up. ( ``At ) it again,
+CS 85002looking up. ( ``At[td: <``>At /td] ) it again,
+MS 87002the same ( love ) that I
+CS 87002the same ( love[td: <lo>ve /td] ) that I
+MS 87063\it{are} by ( nature, ) and only
+CS 87063\it{are} by ( nature,[td: nat<u>re, /td] ) and only
+MS 87147personally, or ( feel ) any individual
+CS 87147personally, or ( feel[td: fee<l> /td] ) any individual
+MS 89074all this ( sighing, ) and groaning,
+CS 89074all this ( sighing\,[td: sighing<,> /td] ) and groaning,
+MS 90096in his ( earnestness, ) Eva alighted,
+CS 90096in his ( earnestness,[td: earnestnes<s,> /td] ) Eva alighted,
+MS 91004busy in ( some ) of her
+CS 91004busy in ( some[td: s<o>me /td] ) of her
+MS 91012the word, ( he ) pulled along
+CS 91012the word, ( he[td: h<e> /td] ) pulled along
+MS 91013eight or ( nine ) years of
+CS 91013eight or ( nine[td: n<in>e /td] ) years of
+MS 91063astonishment; and, ( ad-/dressing ) the child
+CS 91063astonishment; and, ( ad-[td: ad<-> /td] dressing ) the child
+MS 91095of you ( that ) would take
+CS 91095of you ( that[td: t<h>at /td] ) would take
+MS 91096with you, ( and ) take the
+CS 91096with you, ( and[td: an<d> /td] ) take the
+MS 91097conversion on ( yourselves! ) No; when
+CS 91097conversion on ( yourselves.[td: yourselves<!> /td] ) No; when
+MS 92057that show ( she\,'s ) a limb?
+CS 92057that show ( she~s[td: she\,<'>s /td] ) a limb?
+MS 92058her, I ( reckon. ) I hate
+CS 92058her, I ( reckon.[td: re<c>kon. /td] ) I hate
+MS 93018her own ( chamber. ) With a
+CS 93018her own ( chamber.[td: cha<m>ber. /td] ) With a
+MS 93148said Miss ( Ophelia\,[nfr: Ophelia<.> /nfr]{l ) [column a]
+CS 93148said Miss ( Ophelia\,[td: Ophelia<.> /td]{l ) [column a]
+MS 94001[column a] ( ~{``}Get ) it? Why,
+CS 94001[column a] ( ~{``}Get[td: {`<`>}Get /td] ) it? Why,
+MS 94056struggled through ( Eva's ) mind. But
+CS 94056struggled through ( Eva's[td: Eva<'>s /td] ) mind. But
+MS 94076of anything ( so ) heavenly as
+CS 94076of anything ( so[td: s<o> /td] ) heavenly as
+MS 94093what you ( like."{l ) ~{``}Children always
+CS 94093what you ( like\,"[td: like<.> /td]{l ) ~{``}Children always
+MS 95131a mind ( to; ) what is
+CS 95131a mind ( to;[td: t<o;> /td] ) what is
+MS 96076goodness, took ( a ) wicked pleasure
+CS 96076goodness, took ( a[td: <a> /td] ) wicked pleasure
+MS 96078to amuse ( himself, ) and getting
+CS 96078to amuse ( himself,[td: himself<,> /td] ) and getting
+MS 96094`I\,'s so ( wicked!&rsquo;\,"{l ) ~In very
+CS 96094`I\,'s so ( wicked!\,&rsquo;\,"{l ) ~In very
+MS 97001[column a] ( ~{``}On ) the contrary,
+CS 97001[column a] ( ~{``}On[td: {<`>`}On /td] ) the contrary,
+MS 97019%fi;nest woman ( in ) Kentucky; but
+CS 97019%fi;nest woman ( in[td: <i>n /td] ) Kentucky; but
+MS 97021business;_% women ( never ) do, and
+CS 97021business;_% women ( never[td: <n>ever /td] ) do, and
+MS 97042of character ( every ) way superior
+CS 97042of character ( every[td: ever<y> /td] ) way superior
+MS 97043so that ( it ) would not
+CS 97043so that ( it[td: <i>t /td] ) would not
+MS 97143side no ( \it{perfectioner's}.{l ) ~{``}Confectioner's, Chloe."{l
+CS 97143side no ( \it{perfectioner's}.[err: \it{perfectioner's}.<"> /err]{l
+CS 97144) ~{``}Confectioner's, Chloe."{l
+MS 97149enough to ( do ) [column a]
+CS 97149enough to ( do[td: d<o> /td] ) [column a]
+MS 98004\sc{withereth_the} \sc{flower} ( \sc{fadeth."}}c ) {#} ~\sc{Life}
+CS 98004\sc{withereth_the} \sc{flower} ( \sc{fadeth."}[td: \sc{fadeth.<">}
+CS 98004/td]}c ) {#} ~\sc{Life}
+MS101003Mammy reading ( lessons.{l ) \hrule14mm}c {p
+CS101003Mammy reading ( lessons\,[td: lessons<.> /td]{l ) \hrule14mm}c {p
+MS101081do you ( mean,dear[err: mean,dear /err] ) Eva?"{l ~{``}I
+CS101081do you ( mean,dear ) Eva?"{l ~{``}I
+MS101087his mouth; ( that"s[nfr: that<\,'>s /nfr] ) the way
+CS101087his mouth; ( that"s[td: that<">s /td] ) the way
+MS101089was an ( accident, ) and he
+CS101089was an ( accident\,[td: accident<,> /td] ) and he
+MS101091old nigger, ( then!" ) said Henrique.
+CS101091old nigger, ( then\,"[td: then<!"> /td] ) said Henrique.
+MS101143from another ( part ) of the
+CS101143from another ( part[td: par<t> /td] ) of the
+MS101144of the ( garden.{l ) [column a]
+CS101144of the ( garden\,[td: garde<n.> /td]{l ) [column a]
+MS103011the doing ( sort_but ) what?"{l ~{``}Why,
+CS103011the doing ( sort\,_but[td: sort<,>_but /td] ) what?"{l ~{``}Why,
+MS103070pretty well ( o%ff;."{l ) ~{``}Would you
+CS103070pretty well ( o%ff;\,"[td: o%ff;<.>" /td]{l ) ~{``}Would you
+MS103073to love ( you?"{l ) [column b]
+CS103073to love ( you\,"[td: you<?>" /td]{l ) [column b]
+MS104077soul's impulsive ( throb,[nfr: throb<,> /nfr] ) as immortality
+CS104077soul's impulsive ( throb\,[td: throb<,> /td] ) as immortality
+MS105001[column a] ( like ) a child
+CS105001[column a] ( like[td: <l>ike /td] ) a child
+MS105020now-a-days,_are you ( not?"{l ~{``}Papa," ) said Eva,
+CS105020now-a-days,_are you ( not?"[td: not?<"> /td]{l ~{``}Papa,"[td:
+CS105022Papa<,"> /td] ) said Eva,
+MS105022%fi;rmness, ``I\,'ve ( had ) things I
+CS105022%fi;rmness, ``I\,'ve ( had[td: ha<d> /td] ) things I
+MS105074and sorrow, ( all their lives;_it ) seems sel%fi;sh.
+CS105074and sorrow, ( all[td: sorrow, all/td] their lives;_it[td:
+CS105074<l>ives;_it /td] ) seems sel%fi;sh.
+MS105075to know ( such ) things, I
+CS105075to know ( such[td: suc<h> /td] ) things, I
+MS105076feel about ( them! ) Such things
+CS105076feel about ( them![td: t<h>em! /td] ) Such things
+MS105086and so ( noble, ) and kind,
+CS105086and so ( noble,[td: noble<,> /td] ) and kind,
+MS105101cry when ( she ) talked about
+CS105101cry when ( she[td: s<h>e /td] ) talked about
+MS106074with this ( child, any longer. ) It\,'s past
+CS106074with this ( child\,[td: child<,> /td] any longer\,[td: longer<.>
+CS106075/td] ) It\,'s past
+MS106077Here, I ( locked her ) up, and
+CS106077Here, I ( locked[td: <l>ocked /td] her[td: <h>er /td] ) up, and
+MS106148of the ( scene ) thus far,
+CS106148of the ( scene[td: sc<e>ne /td] ) thus far,
+MS107076I never ( did ) care nothin'
+CS107076I never ( did[td: <d>id /td] ) care nothin'
+MS107033The graceful ( bamboo ) lounges were
+CS107033The graceful ( bamboo[td: <b>amboo /td] ) lounges were
+MS108076do mischief. ( She ) knows she
+CS108076do mischief. ( She[td: Sh<e> /td] ) knows she
+MS109001a] ~{``}O, ( papa," ) said Eva,
+CS109001a] ~{``}O, ( papa\,~[td: papa<,"> /td] ) said Eva,
+MS109076love you ( all; ) and I
+CS109076love you ( all\,,[td: all\,<;> /td] ) and I
+MS109078always to ( remember.\,~.\,~.\,~.\,~.\,~. ) I am
+CS109078always to ( remember.~\,.~\,.~\,.~\,.~\,. ) I am
+MS110094chord within ( vibrated ) to it.{l
+CS110094chord within ( vibrated[td: vibra<t>ed /td] ) to it.{l
+MS111116with her ( little ) charge, and
+CS111116with her ( little[td: littl<e> /td] ) charge, and
+MS111120was watching ( outside, ) was on
+CS111120was watching ( outside\,[td: outside<,> /td] ) was on
+MS111122not a ( moment," ) said Miss
+CS111122not a ( moment,"[td: moment,<"> /td] ) said Miss
+MS111148was the ( reply.{l ) [column a]
+CS111148was the ( reply\,[td: reply<.> /td]{l ) [column a]
+MS113002cry; the ( blood ) %fl;ushed into
+CS113002cry; the ( blood[td: <bl>ood /td] ) %fl;ushed into
+MS113125will show ( it,%_they ) can't help
+CS113125will show ( it,[td: it<,> /td]%_they ) can't help
+MS113148had in ( pos-/[column ) a] session.
+CS113148had in ( pos\,[td: pos<-> /td] [column ) a] session.
+MS114071and chok-/ing ( voice. St. ) Clare leaned
+CS114071and chok-/ing ( voice\,[td: voice. /td] St.[td: St<.> /td] ) Clare
+CS114072leaned
+MS116070Eva. O, ( don't ) take 'em
+CS116070Eva. O, ( don't[td: <d>on't /td] ) take 'em
+MS116071said; and, ( sitting ) %fl;at down
+CS116071said; and, ( sitting[td: <si>tting /td] ) %fl;at down
+MS116072putting her ( apron ) over her
+CS116072putting her ( apron[td: <ap>ron /td] ) over her
+MS117146reason}q {qThou ( endured'st ) earth's spite
+CS117146reason}q {qThou ( endured'st[td: endur<e>d'st /td] ) earth's spite
+MS117151toils be ( wasted.}q\regfont}f ) [column a]
+CS117151toils be ( wasted\,[td: wasted<.> /td]}q\regfont}f ) [column a]
+MS118076see, you ( know, ) very easily,
+CS118076see, you ( know\,[td: know<,> /td] ) very easily,
+MS119014expression.{l ~{``}I ( don't ) know what
+CS119014expression.{l ~{``}I ( don't[td: don<'>t /td] ) know what
+MS119053paler hue,%_her ( eyes ) had a
+CS119053paler hue,%_her ( eyes[td: e<y>es /td] ) had a
+MS119054a golden ( halo ) seemed around
+CS119054a golden ( halo[td: ha<l>o /td] ) seemed around
+MS119073them.{l ~The ( house ) was full
+CS119073them.{l ~The ( house[td: hous<e> /td] ) was full
+MS121004said to ( Rosa,{l ) ~{``}Sit down,
+CS121004said to ( Rosa\,[td: Rosa<,> /td]{l ) ~{``}Sit down,
+MS121134for you; ( neverthe-/less, ) I will
+CS121134for you; ( neverthe-[td: neverthe<-> /td] less, ) I will
+MS122002upon a ( lounge, ) supporting herself
+CS122002upon a ( lounge,[td: <l>ounge, /td] ) supporting herself
+MS122003elbow by ( pil-/lows, ) while Jane,
+CS122003elbow by ( pil-/lows,[td: <l>ows, /td] ) while Jane,
+MS122084only one ( daughter, ) she should
+CS122084only one ( daughter\,[td: daughter<,> /td] ) she should
+MS123076say, keep ( o%ff;, can't ) you?" said
+CS123076say, keep ( o%ff;,[td: <o>%ff;, /td] can't[td: can<'>t /td] ) you?"
+CS123076said
+MS123078touchy we ( is,_we ) white niggers!
+CS123078touchy we ( is\,_we[td: is<,>_we /td] ) white niggers!
+MS123104us,_we\,'s reg'lar ( stiddy,%_it\,'s ) these yer
+CS123104us,_we\,'s reg'lar ( stiddy\,[td: stiddy<,> /td]%_it\,'s ) these
+CS123105yer
+MS123145and her ( white, ) deli-/cate hands
+CS123145and her ( white\,[td: white<,> /td] ) deli-/cate hands
+MS124056were both ( likely,\/and ) would sell
+CS124056were both ( likely,\,[td: lik<e>ly,\, /td]and ) would sell
+MS124130despair after ( heav-/enly ) hope, %fl;oated
+CS124130despair after ( heav-[td: h<ea>v- /td] enly ) hope, %fl;oated
+MS127012to him,_``Fear ( not! ) for I
+CS127012to him,_``Fear ( not\,.[td: no<t!> /td] ) for I
+MS129073by brick ( pillars.{l ) %{\qquad}~9 [column
+CS129073by brick ( pillars\,[td: pillars<.> /td]{l ) %{\qquad}~9 [column
+MS129148bring you ( one, ) you know."{l
+CS129148bring you ( one,[td: one<,> /td] ) you know."{l
+MS130039each on ( 'em, ) now; sure,
+CS130039each on ( \,em,[td: <'>em, /td] ) now; sure,
+MS130075b] human ( beings, ) of whom
+CS130075b] human ( beings,[td: beings<,> /td] ) of whom
+MS130076good was ( ex-/pected ) and desired;
+CS130076good was ( ex-[td: ex<-> /td] pected ) and desired;
+MS130097ye choose,_the ( sooner ) the better!
+CS130097ye choose,_the ( sooner[td: soon<er> /td] ) the better!
+MS132076an unnatural ( strength, ) and worked
+CS132076an unnatural ( strength\,[td: strength<,> /td] ) and worked
+MS132148The black ( cuss!" ) said Legree.
+CS132148The black ( cuss!"[td: cuss!<"> /td] ) said Legree.
+MS133003boys?"{l ~Both ( negroes ) grinned a
+CS133003boys?"{l ~Both ( negroes[td: negro<e>s /td] ) grinned a
+MS134050with the ( vic-/tims ) of brutality
+CS134050with the ( vic-[td: vic- /td] tims ) of brutality
+MS135022~{``}Yes," said ( Tom; ) ``but that
+CS135022~{``}Yes," said ( Tom;[td: Tom<;> /td] ) ``but that
+MS136075as he ( wished;[nfr: wished<;> /nfr]%_and ) \it{he} \it{sold}
+CS136075as he ( wished\,[td: wished<;> /td]%_and ) \it{he} \it{sold}
+MS137147if you ( can." ) And, placing
+CS137147if you ( can."[td: can.<"> /td] ) And, placing
+MS138073Legree, pushing ( her ) from him,
+CS138073Legree, pushing ( her[td: <her> /td] ) from him,
+MS138099scorned the ( threat.[nfr: threat<.> /nfr]{l ) ~Legree was
+CS138099scorned the ( threat\,[td: threat<.> /td]{l ) ~Legree was
+MS139123still sang ( on:{l ) {#} \smfont{q``Parents
+CS139123still sang ( on\,[td: on<:> /td]{l ) {#} \smfont{q``Parents
+MS140022it," said ( Cassy.{l ) ~{``}I\,'d be
+CS140022it," said ( Cassy\,[td: Cassy<.> /td]{l ) ~{``}I\,'d be
+MS141090\it{why}, Mistress," ( said ) Legree, in
+CS141090\it{why}, Mistress," ( said[td: s<ai>d /td] ) Legree, in
+MS142076let the ( point ) go for
+CS142076let the ( point[td: <t>he <p>oint /td] ) go for
+MS143023and other ( inhabitants ) of the
+CS143023and other ( inhabitants[td: i<n>habitants /td] ) of the
+MS143147act that ( char-/acter."{l ) [column a]
+CS143147act that ( char-[td: char<-> /td] acter."{l ) [column a]
+MS144099robes of ( heaven\,,[nfr: heaven<;> /nfr]}q ) {q~From sin's
+CS144099robes of ( heaven\,,[td: heaven\,; /td]}q ) {q~From sin's
+MS145132changed: the ( sharp ) thorns became
+CS145132changed: the ( sharp[td: <s>harp /td] ) thorns became
+MS145135a voice ( said, ) ``He that
+CS145135a voice ( said,[td: <s>aid, /td] ) ``He that
+MS145137also overcame, ( and ) am set
+CS145137also overcame, ( and[td: an<d> /td] ) am set
+MS145148to the ( silent, ) ever-living stars,_types
+CS145148to the ( silent,[td: silen<t,> /td] ) ever-living stars,_types
+MS145149angelic hosts ( who ) [column a]
+CS145149angelic hosts ( who[td: wh<o> /td] ) [column a]
+MS147065she had ( been ) witness, or
+CS147065she had ( been[td: <b>een /td] ) witness, or
+MS147095put it ( there,%_his ) room door
+CS147095put it ( there\,[td: there<,> /td]%_his ) room door
+MS147131a %fi;erce ( glare; ) ``love \it{such}
+CS147131a %fi;erce ( glare;[td: glare<;> /td] ) ``love \it{such}
+MS147132%fl;esh and ( blood."{l ) ~{``}No, Misse,
+CS147132%fl;esh and ( blood."[td: blood.<"> /td]{l ) ~{``}No, Misse,
+MS147133Tom, looking ( up; ) ``but \it{He}
+CS147133Tom, looking ( up;[td: up<;> /td] ) ``but \it{He}
+MS147141the scourge, ( the ) bloody sweat,
+CS147141the scourge, ( the[td: th<e> /td] ) bloody sweat,
+MS147142is to ( be ) \it{thy} victory;
+CS147142is to ( be[td: b<e> /td] ) \it{thy} victory;
+MS148019two immense ( packing-boxes, ) in which
+CS148019two immense ( packing-boxes\,[td: boxes<,> /td] ) in which
+MS148091that room, ( you\,'ll ) know all
+CS148091that room, ( you\,'ll[td: you\,'<ll> /td] ) know all
+MS150076matured for ( action, ) our readers
+CS150076matured for ( action,[td: action<,> /td] ) our readers
+MS151073inquire after ( us. ) If they
+CS151073inquire after ( us\,[td: us<.> /td] ) If they
+MS151101did you ( mean, ) Cassy, by
+CS151101did you ( mean.[td: mean<,> /td] ) Cassy, by
+MS151102me?" she ( said, ) simply.{l ~{``}I
+CS151102me?" she ( said.[td: said<,> /td] ) simply.{l ~{``}I
+MS151004\sc{martyr.}}c {#} ( \smfont{q~Deem[err: <``>Deem /err] ) not the
+CS151004\sc{martyr.}}c {#} ( \smfont{q~Deem ) not the
+MS153005reason why!"{l ( ~Sambo ) and Quimbo,
+CS153005reason why!"{l ( ~Sambo[td: Samb<o> /td] ) and Quimbo,
+MS153062with a ( slow, ) %fi;rm, deliberate
+CS153062with a ( slow,[td: <sl>ow, /td] ) %fi;rm, deliberate
+MS154029the most ( that, ) in the
+CS154029the most ( that,[td: tha<t,> /td] ) in the
+MS154030was to ( address ) a letter
+CS154030was to ( address[td: addr<es>s /td] ) a letter
+MS154032brought, of ( course, ) an absorbing
+CS154032brought, of ( course,[td: c<o>urse, /td] ) an absorbing
+MS155027soft as ( downy ) pillows are."}q\regfont
+CS155027soft as ( downy[td: <d>owny /td] ) pillows are."}q\regfont
+MS155075Give my ( love ) to [column
+CS155075Give my ( love[td: <l>ove /td] ) to [column
+MS155147with forced ( com-/posure\,[nfr: posure<,> /nfr]{l ) ~{``}I have
+CS155147with forced ( com-/posure\,[td: posure<,> /err]{l ) ~{``}I have
+MS156052times here, ( Mas'r!'[nfr: Mas'r!<"> /nfr] ) said the
+CS156052times here, ( Mas'r!'[err: Mas'r!<"> /err] ) said the
+MS156018divided as ( to ) the out-/ward
+CS156018divided as ( to[td: t<o> /td] ) the out-/ward
+MS156049the silent ( stair-way,[err: stairway, /td] ) into that
+CS156049the silent ( stair-way, ) into that
+MS158076read and ( write\,[nfr: write<,> /nfr] ) embroider and
+CS158076read and ( write\,[td: write<,> /td] ) embroider and
+MS158091of her ( countenance\,[nfr: countenance<,> /nfr] ) as he
+CS158091of her ( countenance\,[td: countenance<,> /td] ) as he
+MS158093touched his ( arm\,[nfr: arm<,> /nfr] ) and, with
+CS158093touched his ( arm\,[td: arm<,> /td] ) and, with
+MS158094white with ( interest\,[nfr: interest<,> /nfr] ) said, ``Do
+CS158094white with ( interest\,[td: interest<,> /td] ) said, ``Do
+MS158105which is ( prop-/er ) in such
+CS158105which is ( prop-[td: prop<-> /td] er ) in such
+MS159044need be.{l ( ~{``}Harry, ) my boy,
+CS159044need be.{l ( ~{``}Harry,[td: H<a>rry, /td] ) my boy,
+MS159045that sum, ( to-day?" ) says George,
+CS159045that sum, ( to-day?"[td: <t>o-day?" /td] ) says George,
+MS159076saying, ``O, ( George! don't ) you know
+CS159076saying, ``O, ( George\,. don't[td: George<\,!> <d>on't /td] ) you
+CS159076know
+MS159111a%ff;ecting beyond ( expres-/sion ) is the
+CS159111a%ff;ecting beyond ( expres-[td: expres<-> /td] sion ) is the
+MS159122man, of ( whom ) a missionary
+CS159122man, of ( whom[td: wh<o>m /td] ) a missionary
+MS160147race has ( peculi-/arities, ) yet to
+CS160147race has ( peculi-[td: peculi<-> /td] arities, ) yet to
+MS160148light of ( civil-% ) [column a]
+CS160148light of ( civil-[td: civil<-> /td]% ) [column a]
+MS161014that the ( development ) of Africa
+CS161014that the ( development[td: <d>evelopment /td] ) of Africa
+MS161015essentially a ( Christian ) one. If
+CS161015essentially a ( Christian[td: Chri<s>tian /td] ) one. If
+MS163050to death, ( without\,a ) possibility of
+CS163050to death, ( without a ) possibility of
+MS163097are not ( without a ) parallel, as
+CS163097are not ( without\,a ) parallel, as
+MS163144light and ( civilization ) would certainly
+CS163144light and ( civilization[td: c<i>vilization /td] ) would certainly
+MS163145live down. ( But, ) since the
+CS163145live down. ( but,[td: <B>ut, /td] ) since the
+MS164076kind,_by the ( sacred ) love you
+CS164076kind,_by the ( sacred[td: sacre<d> /td] ) love you
+MS164076love you ( bear your child\,[nfr: child<;> /nfr] ) by your
+CS164076love you ( bear[td: <b>ear /td] your child~[td: child<\,;> /td] ) 
+CS164076by
+CS164077your
+MS164091mothers of ( America, ) is this
+CS164091mothers of ( America,[td: America<,> /td] ) is this
+MS164095can do ( nothing?[nfr: nothing<?> /nfr] ) Would to
+CS164095can do ( nothing\,[td: nothing<?> /td] ) Would to
+MS164145and women, ( escaped, ) by miraculous
+CS164145and women, ( escaped.[td: escaped<,> /td] ) by miraculous
+MS166027of his ( appearing? ) ``for that
+CS166027of his ( appearing?[td: appearing<?> /td] ) ``for that
+MS166050Almighty God!{l ( ) [column none]
+CS166050Almighty God!{l ( {#} ) [column none]
+MS166051[column none] 
+MS166052\hrule26mm}c 
+MS166053{p 
+CS166052[column none] 
+CS166053\hrule26mm}c 
+CS166054{p 

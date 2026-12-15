@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<part>
+    <filename>AMSch05.xml</filename><!--ERA, J2V, JM, JI, HO and chapter Number-->
+    <div0 id="AMSch05">
+
+        <!--PASTE HERE and fix filename and div0 id-->
+        
+        <!--<p id="0">--><s id="0"></s><!--</p>-->
+        <!--<p id="1">--><s id="1"></s>
+        <s n="2"></s>
+        <s n="3"></s><!--</p>-->
+        <!--<p id="2">--><s n="4"></s><!--</p>-->
+        <!--<p id="3">--><s n="5"></s><!--</p>-->
+        <!--<p id="4">--><s n="6"></s><!--</p>-->
+        <!--<p id="5">--><s n="7"></s><!--</p>-->
+        <!--<p id="6">--><s n="8"></s><!--</p>-->
+        <!--<p id="7">--><s n="9"></s><!--</p>-->
+        <!--<p id="8">--><s n="10"></s><!--</p>-->
+        <!--<p id="9">--><s n="11"></s><!--</p>-->
+        <!--<p id="10">--><s n="12"></s><!--</p>-->
+        <!--<p id="11">--><s n="13"></s><!--</p>-->
+        <!--<p id="12">--><s n="14"></s><!--</p>-->
+        <!--<p id="13">--><s n="15"></s>
+        <s n="16"></s><!--</p>-->
+        <!--<p id="14">--><s n="17"></s>
+        <s n="18"></s><!--</p>-->
+        <!--<p id="15">--><s n="19"></s>
+        <s n="20"></s><!--</p>-->
+        <!--<p id="16">--><s n="21"></s>
+        <s n="22"></s><!--</p>-->
+        <!--<p id="17">--><s n="23"></s>
+        <s n="24"></s>
+        <s n="25"></s><!--</p>-->
+        <!--<p id="18">--><s n="26"></s>
+        <s n="27"></s><!--</p>-->
+        <!--<p id="19">--><s n="28"></s>
+        <s n="29"></s><!--</p>-->
+        <!--<p id="20">--><s n="30"></s>
+        <s n="31"></s>
+        <s n="32"></s><!--</p>-->
+        <!--<p id="21">--><s n="33"></s><!--</p>-->
+        <!--<p id="22">--><s n="34"></s><!--</p>-->
+        <!--<p id="23">--><s n="35"></s>
+        <s n="36"></s>
+        <s n="37"></s>
+        <s n="38"></s>
+        <s n="39"></s><!--</p>-->
+        <!--<p id="24">--><s n="40"></s><!--</p>-->
+        <!--<p id="25">--><s n="41"></s>
+        <s n="42"></s>
+        <s n="43"></s>
+        <s n="44"></s>
+        <s n="45"></s>
+        <s n="46"></s><!--</p>-->
+        <!--<p id="26">--><s n="47"></s>
+        <s n="48"></s>
+        <s n="49"></s>
+        <s n="50"></s>
+        <s n="51"></s>
+        <s n="52"></s>
+        <s n="53"></s>
+        <s n="54"></s><!--</p>-->
+        <!--<p id="27">--><s n="55"></s>
+        <s n="56"></s><!--</p>-->
+        <!--<p id="28">--><s n="57"></s>
+        <s n="58"></s>
+        <s n="59"></s><!--</p>-->
+        <!--<p id="29">--><s n="60"></s><!--</p>-->
+        <!--<p id="30">--><s n="61"></s>
+        <s n="62"></s><!--</p>-->
+        <!--<p id="31">--><s n="63"></s>
+        <s n="64"></s><!--</p>-->
+        <!--<p id="32">--><s n="65"></s>
+        <s n="66"></s><!--</p>-->
+        <!--<p id="33">--><s n="67"></s>
+        <s n="68"></s>
+        <s n="69"></s><!--</p>-->
+        <!--<p id="34">--><s n="70"></s>
+        <s n="71"></s><!--</p>-->
+        <!--<p id="35">--><s n="72"></s>
+        <s n="73"></s>
+        <s n="74"></s>
+        <s n="75"></s><!--</p>-->
+        <!--<p id="36">--><s n="76"></s><!--</p>-->
+        <!--<p id="37">--><s n="77"></s>
+        <s n="78"></s><!--</p>-->
+        <!--<p id="38">--><s n="79"></s><!--</p>-->
+        <!--<p id="39">--><s n="80"></s>
+        <s n="81"></s>
+        <s n="82"></s>
+        <s n="83"></s>
+        <s n="84"></s><!--</p>-->
+        <!--<p id="40">--><s n="85"></s>
+        <s n="86"></s>
+        <s n="87"></s>
+        <s n="88"></s>
+        <s n="89"></s>
+        <s n="90"></s><!--</p>-->
+        <!--<p id="41">--><s n="91"></s><!--</p>-->
+        <!--<p id="42">--><s n="92"></s>
+        <s n="93"></s><!--</p>-->
+        <!--<p id="43">--><s n="94"></s>
+        <s n="95"></s>
+        <s n="96"></s>
+        <s n="97"></s>
+        <s n="98"></s>
+        <s n="99"></s><!--</p>-->
+        <!--<p id="44">--><s n="100"></s><!--</p>-->
+        <!--<p id="45">--><s n="101"></s>
+        <s n="102"></s><!--</p>-->
+        <!--<p id="46">--><s n="103"></s>
+        <s n="104"></s>
+        <s n="105"></s><!--</p>-->
+        <!--<p id="47">--><s n="106"></s>
+        <s n="107"></s><!--</p>-->
+        <!--<p id="48">--><s n="108"></s><!--</p>-->
+        <!--<p id="49">--><s n="109"></s><!--</p>-->
+        <!--<p id="50">--><s n="110"></s>
+        <s n="111"></s><!--</p>-->
+        <!--<p id="51">--><s n="112"></s><!--</p>-->
+        <!--<p id="52">--><s n="113"></s><!--</p>-->
+        <!--<p id="53">--><s n="114"></s>
+        <s n="115"></s>
+        <s n="116"></s>
+        <s n="117"></s><!--</p>-->
+        <!--<p id="54">--><s n="118"></s><!--</p>-->
+        <!--<p id="55">--><s n="119"></s>
+        <s n="120"></s>
+        <s n="121"></s>
+        <s n="122"></s>
+        <!--<p id="56"/>--><s n="123">--></s><!--</p>-->
+        <!--<p id="57">--><s n="124"></s>
+        <s n="125"></s><!--</p>-->
+        <!--<p id="58">--><s n="126"></s><!--</p>-->
+        <!--<p id="59">--><s n="127"></s><!--</p>-->
+        <!--<p id="60">--><s n="128"></s><!--</p>-->
+        <!--<p id="61">--><s n="129"></s>
+        <s n="130"></s><!--</p>-->
+        <!--<p id="62">--><s n="131"></s>
+        <s n="132"></s>
+        <s n="133"></s><!--</p>-->
+        <!--<p id="63">--><s n="134"></s>
+        <s n="135"></s>
+        <s n="136"></s>
+        <s n="137"></s>
+        <s n="138"></s>
+        <s n="139"></s>
+        <s n="140"></s>
+        <s n="141"></s><!--</p>-->
+        <!--<p id="64">--><s n="142"></s>
+        <s n="143"></s>
+        <!--<pb xml:id="p1"/> -->
+        <s id="144">with hard work &amp; starving!—Id a heap rather die than go there any day!—</s>
+        <s id="145">theres time for ye—be off with Lizy—youve got a pass to come &amp; go any time—</s>
+        <s id="146">come bustle up &amp; I'l get your things together.”~</s><!--</p>-->
+        <!--<p id="65">--><s id="147">Old Tom slowly raised his head &amp; looked sorrowfully but quietly around &amp; said~</s><!--</p>-->
+        <!--<p id="66">--><s id="148">No no—Im not going— Let Lizy go—its her right.~</s>
+        <s id="149">I wouldnt be the one to say no—hant in natur for <hi rend="underline">her</hi> to stay—but you heard what she said.~</s>
+        <s id="150">If I must be sold or all go to rack why let me be sold—~</s>
+        <s id="151">I spose I can bar it as well as any body—said he while something between a sob &amp; a sigh shook his broad rough chest convulsively.~</s>
+        <s id="152">— Mass'r always has found me on the spot—he always will.~</s>
+        <s id="153">I never have broke trust nor used my pass any ways contrary to my promise— &amp; I wont———</s>
+        <s id="154">Its better for me alone to go than to break up all the place &amp; sell em all!———~</s>
+        <s id="155">“Master ant to blame—he'l take care of you &amp; the poor”——</s>
+        <!--<p id="67"/>--><s id="156">-->Here he turned to a rough trundle bed full of little wolly heads——&amp; broke fairly down——</s>
+        <s id="157">he leaned over<!--<pb xml:id="p2"/> --> the back of the chair &amp; covered his face with his large hands—</s>
+        <s id="158">Sobs heavy hoarse &amp; loud shook the chair. &amp; great tears fell thru his fingers onto the floor——just such tears sir as you dropped into the coffin where lay your first born son—such tears woman as you shed when you saw the struggles &amp; heard the cries of your dying babe——for Sir he was a man &amp; you are but another man—&amp; woman tho dressed in silk &amp; jewels,</s>
+        <s id="159">are but a woman &amp; in lifes great straits &amp; mighty griefs ye feel all but one anguish—for the heart can feel no more than “<hi rend="underline">all</hi>”~</s><!--</p>-->
+        <!--{#}-->
+        <!--<p id="68">--><s id="160">—And now said Eliza as she stood in the door</s>
+        <s id="161">[note: Omit sentence. /note]</s>
+        <s id="162">I want you to get word over to George somehow—</s>
+        <s id="163">Tell him how I went &amp; why say I'm going to try &amp; find Canada~</s>
+        <s id="164">&amp; he can come after me—Give my love to him &amp; if I never see him again———</s>
+        <s n="165"></s><!--</p>-->
+        <!--<p id="69">--><s n="166"></s>
+        <s n="167"></s>
+        <s n="168"></s><!--</p>-->
+        <!--<p id="70">--><s n="169"></s><!--</p>-->
+        
+
+    </div0>
+</part>
+            

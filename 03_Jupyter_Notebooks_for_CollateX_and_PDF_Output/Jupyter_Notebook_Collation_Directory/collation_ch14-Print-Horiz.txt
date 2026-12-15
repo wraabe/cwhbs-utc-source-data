@@ -1,0 +1,1691 @@
+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------+---------------------------------------------------+
+| B | CHAPTER                                                                          | XIV.<lb/><hi n="start"/>evangeline.<hi n="end"/>  |
+| C | <hi n="start"/>Chapter<hi n="end"/>XIV.—<hi n="start"/>Evangeline<hi n="end"/>.~ | -                                                 |
+| D | CHAPTER                                                                          | XIV.<lb/><hi n="start"/>evangeline.<hi n="end"/>~ |
+| E | CHAPTER                                                                          | XIV.<lb/><hi n="start"/>evangeline.<hi n="end"/>~ |
+| F | CHAPTER                                                                          | XIV.<lb/><hi n="start"/>evangeline.<hi n="end"/>~ |
++---+----------------------------------------------------------------------------------+---------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------+
+| B | “Ayoungstar!whichshone |
+| C | “Ayoungstar!whichshone |
+| D | “Ayoungstar!whichshone |
+| E | “Ayoungstar!whichshone |
+| F | “Ayoungstar!whichshone |
++---+------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+-----------+---------------------------+
+| B | O'er | life—too  | sweetanimageforsuchglass! |
+| C | O'er | life—too  | sweetanimageforsuchglass! |
+| D | O'er | life—too  | sweetanimageforsuchglass! |
+| E | O'er | life—too  | sweetanimageforsuchglass! |
+| F | O'er | life,—too | sweetanimageforsuchglass! |
++---+------+-----------+---------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------+--------+------------------+----------+
+| B | Alovely | being, | scarcelyformedor | moulded; |
+| C | Alovely | being  | scarcelyformedor | moulded, |
+| D | Alovely | being, | scarcelyformedor | moulded; |
+| E | Alovely | being, | scarcelyformedor | moulded; |
+| F | Alovely | being, | scarcelyformedor | moulded; |
++---+---------+--------+------------------+----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------+
+| B | Arosewithallitssweetestleavesyetfolded." |
+| C | Arosewithallitssweetestleavesyetfolded." |
+| D | Arosewithallitssweetestleavesyetfolded." |
+| E | Arosewithallitssweetestleavesyetfolded." |
+| F | Arosewithallitssweetestleavesyetfolded." |
++---+------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------+--------------+------+-----------------+-------+-------------------+----------+----------------------------+--------------+----------------------------------------------------------------------------------------------------+-------------+
+| B | <hi n="start"/>The<hi n="end"/>Mississippi!   | -            | How, | asbyanenchanted | wand, | haveitsscenesbeen | changed, | sinceChateaubriandwrotehis | prose-poetic | descriptionofit,asariverofmighty,unbrokensolitudes,rollingamidundreamedwondersofvegetableandanimal | existence.~ |
+| C | The                                           | Mississippi! | How  | asbyanenchanted | wand  | haveitsscenesbeen | changed  | sinceChateaubriandwrotehis | prosepoetic  | descriptionofit,asariverofmighty,unbrokensolitudes,rollingamidundreamedwondersofvegetableandanimal | existence.~ |
+| D | <hi n="start"/>The<hi n="end"/>Mississippi!   | -            | How, | asbyanenchanted | wand, | haveitsscenesbeen | changed, | sinceChateaubriandwrotehis | prose-poetic | descriptionofit,asariverofmighty,unbrokensolitudes,rollingamidundreamedwondersofvegetableandanimal | existence.~ |
+| E | [T]<hi n="start"/>he<hi n="end"/>Mississippi! | -            | How, | asbyanenchanted | wand, | haveitsscenesbeen | changed, | sinceChateaubriandwrotehis | prose-poetic | descriptionofit,asariverofmighty,unbrokensolitudes,rollingamidundreamedwondersofvegetableandanimal | existence!~ |
+| F | [T]HE                                         | Mississippi! | How, | asbyanenchanted | wand, | haveitsscenesbeen | changed, | sinceChateaubriandwrotehis | prose-poetic | descriptionofit,asariverofmighty,unbrokensolitudes,rollingamidundreamedwondersofvegetableandanimal | existence.~ |
++---+-----------------------------------------------+--------------+------+-----------------+-------+-------------------+----------+----------------------------+--------------+----------------------------------------------------------------------------------------------------+-------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------+
+| B | But,asinanhour,thisriverofdreamsandwildromancehasemergedtoarealityscarcelylessvisionaryandsplendid.~ |
+| C | But,asinanhour,thisriverofdreamsandwildromancehasemergedtoarealityscarcelylessvisionaryandsplendid.~ |
+| D | But,asinanhour,thisriverofdreamsandwildromancehasemergedtoarealityscarcelylessvisionaryandsplendid.~ |
+| E | But,asinanhour,thisriverofdreamsandwildromancehasemergedtoarealityscarcelylessvisionaryandsplendid.~ |
+| F | But,asinanhour,thisriverofdreamsandwildromancehasemergedtoarealityscarcelylessvisionaryandsplendid.~ |
++---+------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------+------------+--------------+--------------------------------------------------+
+| B | Whatotherriveroftheworldbearsonitsbosomtotheoceanthewealthandenterpriseofsuchanother | country?—a | countrywhose | productsembraceallbetweenthetropicsandthepoles!~ |
+| C | Whatotherriveroftheworldbearsonitsbosomtotheoceanthewealthandenterpriseofsuchanother | country—a  | countrywhose | productsembraceallbetweenthetropicsandthepoles!~ |
+| D | Whatotherriveroftheworldbearsonitsbosomtotheoceanthewealthandenterpriseofsuchanother | country?—a | countrywhose | productsembraceallbetweenthetropicsandthepoles!~ |
+| E | Whatotherriveroftheworldbearsonitsbosomtotheoceanthewealthandenterpriseofsuchanother | country?—a | countrywhose | productsembraceallbetweenthetropicsandthepoles!~ |
+| F | Whatotherriveroftheworldbearsonitsbosomtotheoceanthewealthandenterpriseofsuchanother | country?—a | countrywhose | productsembraceallbetweenthetropicsandthepoles!~ |
++---+--------------------------------------------------------------------------------------+------------+--------------+--------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------------------------------------+--------------+------------------------+---------+----------------------------------------------+--------------+--------------------------------------------------------------------------------------------+---------------+---------+-----+------------+-----------------------------------------------------------+
+| B | Thoseturbidwaters,hurrying,foaming,tearingalong,anaptresemblanceofthatheadlongtideofbusinesswhichispouredalongitswavebyaracemorevehement | andenergetic | thananytheoldworldever | saw.Ah! | wouldthattheydidnotalsobearalongamorefearful | freight,—the | tearsoftheoppressed,thesighsofthehelpless,thebitterprayersofpoor,ignorantheartstoanunknown | God—unknown,  | unseen  | and | silent,but | whowillyet“comeoutofhisplacetosaveallthepooroftheearth!”~ |
+| C | Thoseturbidwaters,hurrying,foaming,tearingalong,anaptresemblanceofthatheadlongtideofbusinesswhichispouredalongitswavebyaracemorevehement | andenergetic | thananytheoldworldever | saw—ah! | wouldthattheydidnotalsobearalongamorefearful | freight—the  | tearsoftheoppressed,thesighsofthehelpless,thebitterprayersofpoor,ignorantheartstoanunknown | God—unknown,  | unseen, | and | silent—but | whowillyet“comeoutofhisplacetosaveallthepooroftheearth!”~ |
+| D | Thoseturbidwaters,hurrying,foaming,tearingalong,anaptresemblanceofthatheadlongtideofbusinesswhichispouredalongitswavebyaracemorevehement | andenergetic | thananytheoldworldever | saw.Ah! | wouldthattheydidnotalsobearalongamorefearful | freight,—the | tearsoftheoppressed,thesighsofthehelpless,thebitterprayersofpoor,ignorantheartstoanunknown | God—unknown,  | unseen  | and | silent,but | whowillyet“comeoutofhisplacetosaveallthepooroftheearth!”~ |
+| E | Thoseturbidwaters,hurrying,foaming,tearingalong,anaptresemblanceofthatheadlongtideofbusinesswhichispouredalongitswavebyaracemorevehement | andenergetic | thananytheoldworldever | saw.Ah! | wouldthattheydidnotalsobearalongamorefearful | freight,—the | tearsoftheoppressed,thesighsofthehelpless,thebitterprayersofpoor,ignorantheartstoanunknown | God—unknown,  | unseen, | and | silent,but | whowillyet“comeoutofhisplacetosaveallthepooroftheearth!”~ |
+| F | Thoseturbidwaters,hurrying,foaming,tearingalong,anaptresemblanceofthatheadlongtideofbusinesswhichispouredalongitswavebyaracemorevehement | andenergetic | thananytheoldworldever | saw.Ah! | wouldthattheydidnotalsobearalongamorefearful | freight,—the | tearsoftheoppressed,thesighsofthehelpless,thebitterprayersofpoor,ignorantheartstoanunknown | God,—unknown, | unseen, | and | silent,but | whowillyet“comeoutofhisplacetosaveallthepooroftheearth!”~ |
++---+------------------------------------------------------------------------------------------------------------------------------------------+--------------+------------------------+---------+----------------------------------------------+--------------+--------------------------------------------------------------------------------------------+---------------+---------+-----+------------+-----------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------+--------+-----------------------------------------------+----------+----------------------+------+-------+---------------+--------------------------+
+| B | Theslantinglightofthesettingsunquiversonthesea-likeexpanseoftheriver;theshivery | canes, | andthetall,darkcypress,hungwithwreathsofdark, | funereal | moss,glowinthegolden | ray, | asthe | heavily-laden | steamboatmarchesonward.~ |
+| C | Theslantinglightofthesettingsunquiversonthesea-likeexpanseoftheriver;theshivery | canes  | andthetall,darkcypress,hungwithwreathsofdark, | funeral  | moss,glowinthegolden | ray  | asthe | heavilyladen  | steamboatmarchesonward.~ |
+| D | Theslantinglightofthesettingsunquiversonthesea-likeexpanseoftheriver;theshivery | canes, | andthetall,darkcypress,hungwithwreathsofdark, | funereal | moss,glowinthegolden | ray, | asthe | heavily-laden | steamboatmarchesonward.~ |
+| E | Theslantinglightofthesettingsunquiversonthesea-likeexpanseoftheriver;theshivery | canes, | andthetall,darkcypress,hungwithwreathsofdark, | funereal | moss,glowinthegolden | ray, | asthe | heavily-laden | steamboatmarchesonward.~ |
+| F | Theslantinglightofthesettingsunquiversonthesea-likeexpanseoftheriver;theshivery | canes, | andthetall,darkcypress,hungwithwreathsofdark, | funereal | moss,glowinthegolden | ray, | asthe | heavilyladen  | steamboatmarchesonward.~ |
++---+---------------------------------------------------------------------------------+--------+-----------------------------------------------+----------+----------------------+------+-------+---------------+--------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------+---------------+------------------------------------------------------------------------------------------------------------------------------------+
+| B | Piledwith | cotton-bales, | frommanyaplantation,upoverdeckandsides,tillsheseemsinthedistanceasquare,massiveblockofgray,shemovesheavilyonwardtothenearingmart.~ |
+| C | Piledwith | cottonbales,  | frommanyaplantation,upoverdeckandsides,tillsheseemsinthedistanceasquare,massiveblockofgray,shemovesheavilyonwardtothenearingmart.~ |
+| D | Piledwith | cotton-bales, | frommanyaplantation,upoverdeckandsides,tillsheseemsinthedistanceasquare,massiveblockofgray,shemovesheavilyonwardtothenearingmart.~ |
+| E | Piledwith | cottonbales,  | frommanyaplantation,upoverdeckandsides,tillsheseemsinthedistanceasquare,massiveblockofgray,shemovesheavilyonwardtothenearingmart.~ |
+| F | Piledwith | cotton-bales, | frommanyaplantation,upoverdeckandsides,tillsheseemsinthedistanceasquare,massiveblockofgray,shemovesheavilyonwardtothenearingmart.~ |
++---+-----------+---------------+------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------+-----------+----------------------------------------------------------------+
+| B | Wemustlook | sometime  | amongitscrowdeddecksbeforeweshallfindagainourhumblefriendTom.~ |
+| C | Wemustlook | sometimes | amongitscrowdeddecksbeforeweshallfindagainourhumblefriendTom.~ |
+| D | Wemustlook | sometime  | amongitscrowdeddecksbeforeweshallfindagainourhumblefriendTom.~ |
+| E | Wemustlook | sometime  | amongitscrowdeddecksbeforeweshallfindagainourhumblefriendTom.~ |
+| F | Wemustlook | sometime  | amongitscrowdeddecksbeforeweshallfindagainourhumblefriendTom.~ |
++---+------------+-----------+----------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------+------------+-------------+---------------+----------------------+
+| B | Highontheupperdeck,inalittlenookamongthe | everywhere | predominant | cotton-bales, | atlastwemayfindhim.~ |
+| C | Highontheupperdeck,inalittlenookamongthe | everywhere | predominant | cottonbales,  | atlastwemayfindhim.~ |
+| D | Highontheupperdeck,inalittlenookamongthe | everywhere | predominant | cotton-bales, | atlastwemayfindhim.~ |
+| E | Highontheupperdeck,inalittlenookamongthe | everywhere | predominant | cottonbales,  | atlastwemayfindhim.~ |
+| F | Highontheupperdeck,inalittlenookamongthe | everywhere | predominant | cotton-bales, | atlastwemayfindhim.~ |
++---+------------------------------------------+------------+-------------+---------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Partly       | fromconfidenceinspiredbyMr.Shelby'srepresentations,andpartlyfromtheremarkablyinoffensiveandquietcharacteroftheman,TomhadinsensiblywonhiswayfarintotheconfidenceevenofsuchamanasHaley.~ |
+| C | --&gt;Partly | fromconfidenceinspiredbyMr.Shelby'srepresentations,andpartlyfromtheremarkablyinoffensiveandquietcharacteroftheman,TomhadinsensiblywonhiswayfarintotheconfidenceevenofsuchamanasHaley.~ |
+| D | Partly       | fromconfidenceinspiredbyMr.Shelby'srepresentations,andpartlyfromtheremarkablyinoffensiveandquietcharacteroftheman,TomhadinsensiblywonhiswayfarintotheconfidenceevenofsuchamanasHaley.~ |
+| E | Partly       | fromconfidenceinspiredbyMr.Shelby'srepresentations,andpartlyfromtheremarkablyinoffensiveandquietcharacteroftheman,TomhadinsensiblywonhiswayfarintotheconfidenceevenofsuchamanasHaley.~ |
+| F | Partly       | fromconfidenceinspiredbyMr.Shelby'srepresentations,andpartlyfromtheremarkablyinoffensiveandquietcharacteroftheman,TomhadinsensiblywonhiswayfarintotheconfidenceevenofsuchamanasHaley.~ |
++---+--------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------+---------------------------------------------------------------------------------------------------------------------------------------+
+| B | Atfirsthehadwatchedhimnarrowlythroughtheday,andneverallowedhimtosleepatnightunfettered;buttheuncomplainingpatienceandapparentcontentmentofTom'smannerledhim | gradually | todiscontinuetheserestraints,andforsometimeTomhadenjoyedasortofparoleofhonor,beingpermittedtocomeandgofreelywherehepleasedontheboat.~ |
+| C | Atfirsthehadwatchedhimnarrowlythroughtheday,andneverallowedhimtosleepatnightunfettered;buttheuncomplainingpatienceandapparentcontentmentofTom'smannerledhim | gradually | todiscontinuetheserestraints,andforsometimeTomhadenjoyedasortofparoleofhonor,beingpermittedtocomeandgofreelywherehepleasedontheboat.~ |
+| D | Atfirsthehadwatchedhimnarrowlythroughtheday,andneverallowedhimtosleepatnightunfettered;buttheuncomplainingpatienceandapparentcontentmentofTom'smannerledhim | -         | todiscontinuetheserestraints,andforsometimeTomhadenjoyedasortofparoleofhonor,beingpermittedtocomeandgofreelywherehepleasedontheboat.~ |
+| E | Atfirsthehadwatchedhimnarrowlythroughtheday,andneverallowedhimtosleepatnightunfettered;buttheuncomplainingpatienceandapparentcontentmentofTom'smannerledhim | gradually | todiscontinuetheserestraints,andforsometimeTomhadenjoyedasortofparoleofhonor,beingpermittedtocomeandgofreelywherehepleasedontheboat.~ |
+| F | Atfirsthehadwatchedhimnarrowlythroughtheday,andneverallowedhimtosleepatnightunfettered;buttheuncomplainingpatienceandapparentcontentmentofTom'smannerledhim | gradually | todiscontinuetheserestraints,andforsometimeTomhadenjoyedasortofparoleofhonor,beingpermittedtocomeandgofreelywherehepleasedontheboat.~ |
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------+---------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------+-----------------------------------------------------------------------------------+----------+--------------------------------------------+----------+-------------------------------------+-----------+---------------------------------+
+| B | Ever       | quietandobliging,andmorethanreadytolendahandineveryemergencywhichoccurredamongthe | workmen  | below,hehadwonthegoodopinionofallthehands, | andspent | manyhoursinhelpingthemwithasheartya | goodwill  | aseverheworkedonaKentuckyfarm.~ |
+| C | --&gt;Ever | quietandobliging,andmorethanreadytolendahandineveryemergencywhichoccurredamongthe | work-men | below,hehadwonthegoodopinionofallthehands, | andspent | manyhoursinhelpingthemwithasheartya | goodwill  | aseverheworkedonaKentuckyfarm.~ |
+| D | Ever       | quietandobliging,andmorethanreadytolendahandineveryemergencywhichoccurredamongthe | workmen  | below,hehadwonthegoodopinionofallthehands, | andspent | manyhoursinhelpingthemwithasheartya | goodwill  | aseverheworkedonaKentuckyfarm.~ |
+| E | Ever       | quietandobliging,andmorethanreadytolendahandineveryemergencywhichoccurredamongthe | workmen  | below,hehadwonthegoodopinionofallthehands, | andspent | manyhoursinhelpingthemwithasheartya | goodwill  | aseverheworkedonaKentuckyfarm.~ |
+| F | Ever       | quietandobliging,andmorethanreadytolendahandineveryemergencywhichoccurredamongthe | workmen  | below,hehadwonthegoodopinionofallthehands, | andspent | manyhoursinhelpingthemwithasheartya | good-will | aseverheworkedonaKentuckyfarm.~ |
++---+------------+-----------------------------------------------------------------------------------+----------+--------------------------------------------+----------+-------------------------------------+-----------+---------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------+--------------+-----------------+---------+--------------------------+------------------+------------------------+
+| B | Whenthereseemedtobenothingforhimtodo,hewouldclimbtoanookamongthe | cotton-bales | oftheupperdeck, | andbusy | himselfinstudyingoverhis | Bible,—and       | itisthereweseehimnow.~ |
+| C | Whenthereseemedtobenothingforhimtodo,hewouldclimbtoanookamongthe | cottonbales  | oftheupperdeck, | andbusy | himselfinstudyingoverhis | NewTestament,and | itisthereweseehimnow.~ |
+| D | Whenthereseemedtobenothingforhimtodo,hewouldclimbtoanookamongthe | cotton-bales | oftheupperdeck, | andbusy | himselfinstudyingoverhis | Bible,—and       | itisthereweseehimnow.~ |
+| E | Whenthereseemedtobenothingforhimtodo,hewouldclimbtoanookamongthe | cottonbales  | oftheupperdeck, | andbusy | himselfinstudyingoverhis | Bible,—and       | itisthereweseehimnow.~ |
+| F | Whenthereseemedtobenothingforhimtodo,hewouldclimbtoanookamongthe | cotton-bales | oftheupperdeck, | andbusy | himselfinstudyingoverhis | Bible,—and       | itisthereweseehimnow.~ |
++---+------------------------------------------------------------------+--------------+-----------------+---------+--------------------------+------------------+------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------+----------+---------------------------------------------------------------------------------------------------------------+
+| B | ForahundredormoremilesaboveNew | Orleans, | theriverishigherthanthesurroundingcountry,androllsitstremendousvolumebetweenmassiveleveestwentyfeetinheight.~ |
+| C | ForahundredormoremilesaboveNew | Orleans  | theriverishigherthanthesurroundingcountry,androllsitstremendousvolumebetweenmassiveleveestwentyfeetinheight.~ |
+| D | ForahundredormoremilesaboveNew | Orleans, | theriverishigherthanthesurroundingcountry,androllsitstremendousvolumebetweenmassiveleveestwentyfeetinheight.~ |
+| E | ForahundredormoremilesaboveNew | Orleans, | theriverishigherthanthesurroundingcountry,androllsitstremendousvolumebetweenmassiveleveestwentyfeetinheight.~ |
+| F | ForahundredormoremilesaboveNew | Orleans, | theriverishigherthanthesurroundingcountry,androllsitstremendousvolumebetweenmassiveleveestwentyfeetinheight.~ |
++---+--------------------------------+----------+---------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------------+
+| B | Thetravellerfromthedeckofthesteamer,asfromsomefloatingcastletop,overlooksthewholecountryformilesandmilesaround.~ |
+| C | Thetravellerfromthedeckofthesteamer,asfromsomefloatingcastletop,overlooksthewholecountryformilesandmilesaround.~ |
+| D | Thetravellerfromthedeckofthesteamer,asfromsomefloatingcastletop,overlooksthewholecountryformilesandmilesaround.~ |
+| E | Thetravellerfromthedeckofthesteamer,asfromsomefloatingcastletop,overlooksthewholecountryformilesandmilesaround.~ |
+| F | Thetravellerfromthedeckofthesteamer,asfromsomefloatingcastletop,overlooksthewholecountryformilesandmilesaround.~ |
++---+------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------+----------------------------------------------------------------------------------------------+
+| B | Tom,therefore, | hadspreadoutfullbeforehim,inplantationafterplantation,amapofthelifetowhichhewasapproaching.~ |
+| C | Tomtherefore   | hadspreadoutfullbeforehim,inplantationafterplantation,amapofthelifetowhichhewasapproaching.~ |
+| D | Tom,therefore, | hadspreadoutfullbeforehim,inplantationafterplantation,amapofthelifetowhichhewasapproaching.~ |
+| E | Tom,therefore, | hadspreadoutfullbeforehim,inplantationafterplantation,amapofthelifetowhichhewasapproaching.~ |
+| F | Tom,therefore, | hadspreadoutfullbeforehim,inplantationafterplantation,amapofthelifetowhichhewasapproaching.~ |
++---+----------------+----------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------+------------------------------------------------------------------------------------------------------------------------------------+------------------+-------+-------------+--------------------------------+-------+-----------------------------------------+-----+----------------------+------+---------+-------------+----------------------------------------------------------------------------------------------------------+
+| B | He       | sawthedistantslavesattheirtoil;hesawafartheirvillagesofhutsgleamingoutinlongrowsonmanyaplantation,distantfromthestatelymansionsand | pleasure-grounds | ofthe | master;—and | asthemovingpicturepassedon,his | poor, | foolishheartwouldbeturningbackwardtothe | -   | Kentuckyfarm,withits | old  | shadowy | beeches,—to | themaster'shouse,withitswide,coolhalls,and,nearby,thelittlecabin,overgrownwiththemultifloraandbignonia.~ |
+| C | --&gt;He | sawthedistantslavesattheirtoil;hesawafartheirvillagesofhutsgleamingoutinlongrowsonmanyaplantation,distantfromthestatelymansionsand | pleasuregrounds  | ofthe | master;and  | asthemovingpicturepassedon,his | poor, | foolishheartwouldbeturningbackwardtothe | old | Kentuckyfarm,withits | old  | shadowy | beeches—to  | themaster'shouse,withitswide,coolhalls,and,nearby,thelittlecabin,overgrownwiththemultifloraandbignonia.~ |
+| D | He       | sawthedistantslavesattheirtoil;hesawafartheirvillagesofhutsgleamingoutinlongrowsonmanyaplantation,distantfromthestatelymansionsand | pleasure-grounds | ofthe | master;—and | asthemovingpicturepassedon,his | poor  | foolishheartwouldbeturningbackwardtothe | -   | Kentuckyfarm,withits | old  | shadowy | beeches,—to | themaster'shouse,withitswide,coolhalls,and,nearby,thelittlecabin,overgrownwiththemultifloraandbignonia.~ |
+| E | He       | sawthedistantslavesattheirtoil;hesawafartheirvillagesofhutsgleamingoutinlongrowsonmanyaplantation,distantfromthestatelymansionsand | pleasuregrounds  | ofthe | master;—and | asthemovingpicturepassedon,his | poor, | foolishheartwouldbeturningbackwardtothe | -   | Kentuckyfarm,withits | old, | shadowy | beeches,—to | themaster'shouse,withitswide,coolhalls,and,nearby,thelittlecabin,overgrownwiththemultifloraandbignonia.~ |
+| F | He       | sawthedistantslavesattheirtoil;hesawafartheirvillagesofhutsgleamingoutinlongrowsonmanyaplantation,distantfromthestatelymansionsand | pleasure-grounds | ofthe | master;—and | asthemovingpicturepassedon,his | poor, | foolishheartwouldbeturningbackwardtothe | -   | Kentuckyfarm,withits | old  | shadowy | beeches,—to | themaster'shouse,withitswide,coolhalls,and,nearby,thelittlecabin,overgrownwiththemultifloraandbignonia.~ |
++---+----------+------------------------------------------------------------------------------------------------------------------------------------+------------------+-------+-------------+--------------------------------+-------+-----------------------------------------+-----+----------------------+------+---------+-------------+----------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------+-----+--------------------------------------------------+------------+------------+-------+---------------+-----------------+------------+----------+------------------------------------+---------+--------+---------+-----------------------------------------------------------------+-------------+-----+------------+-----------------------------------------------------------------------------------------------------------------------------------------+
+| B | Thereheseemedtosee | -   | familiarfacesofcomrades,whohadgrownupwithhimfrom | infancy;he | sawhisbusy | wife, | bustlinginher | preparationsfor | hisevening | meals;he | heardthemerrylaughofhisboysattheir | play,   | andthe | chirrup | ofthebabyathisknee;andthen,withastart,allfaded,andhesawagainthe | cane-brakes | and | cypresses  | andglidingplantations,andheardagainthecreakingandgroaningofthemachinery,alltellinghimtooplainlythatallthatphaseoflifehadgonebyforever.~ |
+| C | Thereheseemedtosee | old | familiarfacesofcomrades,whohadgrownupwithhimfrom | infancy—he | sawhisbusy | wife  | bustlinginher | preparationsfor | hisevening | meals—he | heardthemerrylaughofhisboysattheir | places, | andthe | cherrup | ofthebabyathisknee;andthen,withastart,allfaded,andhesawagainthe | cane-brakes | and | cypresses  | andglidingplantations,andheardagainthecreakingandgroaningofthemachinery,alltellinghimtooplainlythatallthatphaseoflifehadgonebyforever.~ |
+| D | Thereheseemedtosee | -   | familiarfacesofcomrades,whohadgrownupwithhimfrom | infancy;he | sawhisbusy | wife, | bustlinginher | preparationsfor | hisevening | meals;he | heardthemerrylaughofhisboysattheir | play,   | andthe | chirrup | ofthebabyathisknee;andthen,withastart,allfaded,andhesawagainthe | cane-brakes | and | cypresses  | andglidingplantations,andheardagainthecreakingandgroaningofthemachinery,alltellinghimtooplainlythatallthatphaseoflifehadgonebyforever.~ |
+| E | Thereheseemedtosee | -   | familiarfacesofcomrades,whohadgrownupwithhimfrom | infancy;he | sawhisbusy | wife, | bustlinginher | preparationsfor | hisevening | meals;he | heardthemerrylaughofhisboysattheir | play,   | andthe | chirrup | ofthebabyathisknee;andthen,withastart,allfaded,andhesawagainthe | canebrakes, | and | cypresses, | andglidingplantations,andheardagainthecreakingandgroaningofthemachinery,alltellinghimtooplainlythatallthatphaseoflifehadgonebyforever.~ |
+| F | Thereheseemedtosee | -   | familiarfacesofcomrades,whohadgrownupwithhimfrom | infancy;he | sawhisbusy | wife, | bustlinginher | preparationsfor | hisevening | meals;he | heardthemerrylaughofhisboysattheir | play,   | andthe | chirrup | ofthebabyathisknee;andthen,withastart,allfaded,andhesawagainthe | cane-brakes | and | cypresses  | andglidingplantations,andheardagainthecreakingandgroaningofthemachinery,alltellinghimtooplainlythatallthatphaseoflifehadgonebyforever.~ |
++---+--------------------+-----+--------------------------------------------------+------------+------------+-------+---------------+-----------------+------------+----------+------------------------------------+---------+--------+---------+-----------------------------------------------------------------+-------------+-----+------------+-----------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------+------------+-----------------------------+------------+------------------------------------------------------------------------------------------+
+| B | Insuchacase,youwritetoyourwife,andsend | messagesto | yourchildren;butTomcouldnot | write,—the | mailforhimhadnoexistence,andthegulfofseparationwasunbridgedbyevenafriendlywordorsignal.~ |
+| C | Insuchacase,youwritetoyourwife,andsend | messagesto | yourchildren;butTomcouldnot | write,the  | mailforhimhadnoexistence,andthegulfofseparationwasunbridgedbyevenafriendlywordorsignal.~ |
+| D | Insuchacase,youwritetoyourwife,andsend | messagesto | yourchildren;butTomcouldnot | write,—the | mailforhimhadnoexistence,andthegulfofseparationwasunbridgedbyevenafriendlywordorsignal.~ |
+| E | Insuchacase,youwritetoyourwife,andsend | messagesto | yourchildren;butTomcouldnot | write,—the | mailforhimhadnoexistence,andthegulfofseparationwasunbridgedbyevenafriendlywordorsignal.~ |
+| F | Insuchacase,youwritetoyourwife,andsend | messagesto | yourchildren;butTomcouldnot | write,—the | mailforhimhadnoexistence,andthegulfofseparationwasunbridgedbyevenafriendlywordorsignal.~ |
++---+----------------------------------------+------------+-----------------------------+------------+------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------+------------+-----------------+--------------+------+----------------------------------------------------------------------------+
+| B | Isitstrange,then,thatsometearsfallonthepagesofhis | Bible,     | ashelaysitonthe | cotton-bale, | and, | withpatientfinger,threadinghisslowwayfromwordtoword,tracesoutitspromises?~ |
+| C | Isitstrange,then,thatsometearsfallonthepagesofhis | Testament, | ashelaysitonthe | cottonbale,  | and  | withpatientfinger,threadinghisslowwayfromwordtoword,tracesoutitspromises?~ |
+| D | Isitstrange,then,thatsometearsfallonthepagesofhis | Bible,     | ashelaysitonthe | cotton-bale, | and, | withpatientfinger,threadinghisslowwayfromwordtoword,tracesoutitspromises?~ |
+| E | Isitstrange,then,thatsometearsfallonthepagesofhis | Bible,     | ashelaysitonthe | cottonbale,  | and, | withpatientfinger,threadinghisslowwayfromwordtoword,tracesoutitspromises?~ |
+| F | Isitstrange,then,thatsometearsfallonthepagesofhis | Bible,     | ashelaysitonthe | cotton-bale, | and, | withpatientfinger,threadinghisslowwayfromwordtoword,tracesoutitspromises?~ |
++---+---------------------------------------------------+------------+-----------------+--------------+------+----------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------------+
+| B | Havinglearnedlateinlife,Tomwasbutaslowreader,andpassedonlaboriouslyfromversetoverse.~ |
+| C | Havinglearnedlateinlife,Tomwasbutaslowreader,andpassedonlaboriouslyfromversetoverse.~ |
+| D | Havinglearnedlateinlife,Tomwasbutaslowreader,andpassedonlaboriouslyfromversetoverse.~ |
+| E | Havinglearnedlateinlife,Tomwasbutaslowreader,andpassedonlaboriouslyfromversetoverse.~ |
+| F | Havinglearnedlateinlife,Tomwasbutaslowreader,andpassedonlaboriouslyfromversetoverse.~ |
++---+---------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------+--------------+-----------------------------------------------------------+-----------------+---------------------------------------+
+| B | Fortunateforhimwasitthatthebookhewasintentonwasonewhichslowreadingcannot | injure,—nay, | onewhosewords,likeingotsofgold,seemoftentoneedtobeweighed | separately,that | themindmaytakeintheirpricelessvalue.~ |
+| C | Fortunateforhimwasitthatthebookhewasintentonwasonewhichslowreadingcannot | injure—nay,  | onewhosewords,likeingotsofgold,seemoftentoneedtobeweighed | separately,that | themindmaytakeintheirpricelessvalue.~ |
+| D | Fortunateforhimwasitthatthebookhewasintentonwasonewhichslowreadingcannot | injure,—nay, | onewhosewords,likeingotsofgold,seemoftentoneedtobeweighed | separately,that | themindmaytakeintheirpricelessvalue.~ |
+| E | Fortunateforhimwasitthatthebookhewasintentonwasonewhichslowreadingcannot | injure,—nay, | onewhosewords,likeingotsofgold,seemoftentoneedtobeweighed | separately,that | themindmaytakeintheirpricelessvalue.~ |
+| F | Fortunateforhimwasitthatthebookhewasintentonwasonewhichslowreadingcannot | injure,—nay, | onewhosewords,likeingotsofgold,seemoftentoneedtobeweighed | separately,that | themindmaytakeintheirpricelessvalue.~ |
++---+--------------------------------------------------------------------------+--------------+-----------------------------------------------------------+-----------------+---------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------+---------+------------------------------------------+-------------+----+----------+
+| B | Letusfollowhima | moment, | as,pointingtoeachword,andpronouncingeach | halfaloud,  | he | reads,~  |
+| C | Letusfollowhima | moment  | as,pointingtoeachword,andpronouncingeach | half-aloud, | he | reads—~  |
+| D | Letusfollowhima | moment, | as,pointingtoeachword,andpronouncingeach | halfaloud,  | he | reads,~  |
+| E | Letusfollowhima | moment, | as,pointingtoeachword,andpronouncingeach | halfaloud,  | he | reads,—~ |
+| F | Letusfollowhima | moment, | as,pointingtoeachword,andpronouncingeach | halfaloud,  | he | reads,—~ |
++---+-----------------+---------+------------------------------------------+-------------+----+----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------+
+| B | “Let—not—your—heart—be—troubled.~ |
+| C | “Let—not—your—heart—be—troubled.~ |
+| D | “Let—not—your—heart—be—troubled.~ |
+| E | “Let—not—your—heart—be—troubled.~ |
+| F | “Let—not—your—heart—be—troubled.~ |
++---+-----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------+
+| B | In—my—Father's—house—are—many—mansions.~ |
+| C | InmyFather's—houseare—many—mansions.~    |
+| D | In—my—Father's—house—are—many—mansions.~ |
+| E | In—my—Father's—house—are—many—mansions.~ |
+| F | In—my—Father's—house—are—many—mansions.~ |
++---+------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------+
+| B | I—go—to—prepare—a—place—for—you.”~ |
+| C | Igoto—prepare—aplace—foryou.”~     |
+| D | I—go—to—prepare—a—place—for—you.”~ |
+| E | I—go—to—prepare—a—place—for—you.”~ |
+| F | I—go—to—prepare—a—place—for—you.”~ |
++---+------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------+----------------+--------------------------+----------+--------------------------------------------------------------------+----------+-----------------------------------------------------------------------+--------------+------------------------------------------------------------+-------------+-------------------------------+
+| B | Cicero,whenheburiedhisdarlingandonlydaughter,hadaheartasfullofhonestgriefaspoor | Tom's,—perhaps | nofuller,forbothwereonly | men;—but | Cicerocouldpauseovernosuchsublimewordsofhope,andlooktonosuchfuture | reünion; | andifhe<hi n="start"/>had<hi n="end"/>seenthem,tentoonehewouldnothave | believed,—he | mustfillhisheadfirstwithathousandquestionsofauthenticityof | manuscript, | andcorrectnessoftranslation.~ |
+| C | Cicero,whenheburiedhisdarlingandonlydaughter,hadaheartasfullofhonestgriefaspoor | Tom's—perhaps  | nofuller,forbothwereonly | men—but  | Cicerocouldpauseovernosuchsublimewordsofhope,andlooktonosuchfuture | reunion; | andifhe<hi n="start"/>had<hi n="end"/>seenthem,tentoonehewouldnothave | believed—he  | mustfillhisheadfirstwithathousandquestionsofauthenticityof | manuscript  | andcorrectnessoftranslation.~ |
+| D | Cicero,whenheburiedhisdarlingandonlydaughter,hadaheartasfullofhonestgriefaspoor | Tom's,—perhaps | nofuller,forbothwereonly | men;—but | Cicerocouldpauseovernosuchsublimewordsofhope,andlooktonosuchfuture | reünion; | andifhe<hi n="start"/>had<hi n="end"/>seenthem,tentoonehewouldnothave | believed,—he | mustfillhisheadfirstwithathousandquestionsofauthenticityof | manuscript, | andcorrectnessoftranslation.~ |
+| E | Cicero,whenheburiedhisdarlingandonlydaughter,hadaheartasfullofhonestgriefaspoor | Tom's,—perhaps | nofuller,forbothwereonly | men;—but | Cicerocouldpauseovernosuchsublimewordsofhope,andlooktonosuchfuture | reunion; | andifhe<hi n="start"/>had<hi n="end"/>seenthem,tentoonehewouldnothave | believed,—he | mustfillhisheadfirstwithathousandquestionsofauthenticityof | manuscript, | andcorrectnessoftranslation.~ |
+| F | Cicero,whenheburiedhisdarlingandonlydaughter,hadaheartasfullofhonestgriefaspoor | Tom's,—perhaps | nofuller,forbothwereonly | men;—but | Cicerocouldpauseovernosuchsublimewordsofhope,andlooktonosuchfuture | reunion; | andifhe<hi n="start"/>had<hi n="end"/>seenthem,tentoonehewouldnothave | believed,—he | mustfillhisheadfirstwithathousandquestionsofauthenticityof | manuscript, | andcorrectnessoftranslation.~ |
++---+---------------------------------------------------------------------------------+----------------+--------------------------+----------+--------------------------------------------------------------------+----------+-----------------------------------------------------------------------+--------------+------------------------------------------------------------+-------------+-------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+--------+------+--------------------------------------------------------------------------------------------------------------+
+| B | But, | topoor | Tom, | thereitlay,justwhatheneeded,soevidentlytrueanddivinethatthepossibilityofaquestionneverenteredhissimplehead.~ |
+| C | But  | topoor | Tom  | thereitlay,justwhatheneeded,soevidentlytrueanddivinethatthepossibilityofaquestionneverenteredhissimplehead.~ |
+| D | But, | topoor | Tom, | thereitlay,justwhatheneeded,soevidentlytrueanddivinethatthepossibilityofaquestionneverenteredhissimplehead.~ |
+| E | But, | topoor | Tom, | thereitlay,justwhatheneeded,soevidentlytrueanddivinethatthepossibilityofaquestionneverenteredhissimplehead.~ |
+| F | But, | topoor | Tom, | thereitlay,justwhatheneeded,soevidentlytrueanddivinethatthepossibilityofaquestionneverenteredhissimplehead.~ |
++---+------+--------+------+--------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------+------+----------------------------+
+| B | Itmustbetrue; | for, | ifnottrue,howcouldhelive?~ |
+| C | Itmustbetrue; | for  | ifnottrue,howcouldhelive?~ |
+| D | Itmustbetrue; | for, | ifnottrue,howcouldhelive?~ |
+| E | Itmustbetrue; | for, | ifnottrue,howcouldhelive?~ |
+| F | Itmustbetrue; | for, | ifnottrue,howcouldhelive?~ |
++---+---------------+------+----------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------+---------------+------------------------------------------------------------------------------------------------------+-----------+-----+--------------+------------------------------------------------------+--------------------+-----------------+
+| B | AsforTom's | Bible,        | thoughithadnoannotationsandhelpsinmarginfromlearnedcommentators,stillithadbeenembellishedwithcertain | way-marks | and | guide-boards | ofTom'sowninvention,andwhichhelpedhimmorethanthemost | learnedexpositions | couldhavedone.~ |
+| C | AsforTom's | NewTestament, | thoughithadnoannotationsandhelpsinmarginfromlearnedcommentators,stillithadbeenembellishedwithcertain | way-marks | and | guide-boards | ofTom'sowninvention,andwhichhelpedhimmorethanthemost | learnedexpositions | couldhavedone.~ |
+| D | AsforTom's | Bible,        | thoughithadnoannotationsandhelpsinmarginfromlearnedcommentators,stillithadbeenembellishedwithcertain | way-marks | and | guide-boards | ofTom'sowninvention,andwhichhelpedhimmorethanthemost | learnedexpositions | couldhavedone.~ |
+| E | AsforTom's | Bible,        | thoughithadnoannotationsandhelpsinmarginfromlearnedcommentators,stillithadbeenembellishedwithcertain | waymarks  | and | guideboards  | ofTom'sowninvention,andwhichhelpedhimmorethanthemost | learnedexpositions | couldhavedone.~ |
+| F | AsforTom's | Bible,        | thoughithadnoannotationsandhelpsinmarginfromlearnedcommentators,stillithadbeenembellishedwithcertain | way-marks | and | guide-boards | ofTom'sowninvention,andwhichhelpedhimmorethanthemost | learnedexpositions | couldhavedone.~ |
++---+------------+---------------+------------------------------------------------------------------------------------------------------+-----------+-----+--------------+------------------------------------------------------+--------------------+-----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------+-----------+----------------------------------------------------+--------+---------+------+--------------------+--------------+----+----------------------------+---------+----------------------------------------------------------------------------+
+| B | Ithadbeenhiscustomtogetthe | Bible     | readtohimbyhismaster'schildren,inparticularbyyoung | Master | George; | and, | astheyread,hewould | designate,   | by | bold,strongmarksanddashes, | withpen | andink,thepassageswhichmoreparticularlygratifiedhisearoraffectedhisheart.~ |
+| C | Ithadbeenhiscustomtogetthe | Testament | readtohimbyhismaster'schildren,inparticularbyyoung | master | George; | and  | astheyread,hewould | designate    | by | bold,strongmarksanddashes, | withpen | andink,thepassageswhichmoreparticularlygratifiedhisearoraffectedhisheart.~ |
+| D | Ithadbeenhiscustomtogetthe | Bible     | readtohimbyhismaster'schildren,inparticularbyyoung | Master | George; | and  | astheyread,hewould | designate    | by | bold,strongmarksanddashes, | withpen | andink,thepassageswhichmoreparticularlygratifiedhisearoraffectedhisheart.~ |
+| E | Ithadbeenhiscustomtogetthe | Bible     | readtohimbyhismaster'schildren,inparticularbyyoung | Master | George; | and, | astheyread,hewould | designate,   | by | bold,strongmarksanddashes, | withpen | andink,thepassageswhichmoreparticularlygratifiedhisearoraffectedhisheart.~ |
+| F | Ithadbeenhiscustomtogetthe | Bible     | readtohimbyhismaster'schildren,inparticularbyyoung | Master | George; | and, | astheyread,hewould | designate,by | -  | bold,strongmarksanddashes, | withpen | andink,thepassageswhichmoreparticularlygratifiedhisearoraffectedhisheart.~ |
++---+----------------------------+-----------+----------------------------------------------------+--------+---------+------+--------------------+--------------+----+----------------------------+---------+----------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----+-----------+---------------+----------+-----------------+--------+-------------------------+---------------+-------------------------------------------------------------------------------------------+-----------+----------------------------------------------------------------------------------------------------+-----------+-----------------------------------------------------------------------+
+| B | His | Bible     | wasthusmarked | through, | fromoneendtothe | other, | withavarietyofstylesand | designations; | sohecouldinamomentseizeuponhisfavoritepassages,withoutthelaborofspellingoutwhatlaybetween | them;—and | whileitlaytherebeforehim,everypassagebreathingofsomeoldhomescene,andrecallingsomepastenjoyment,his | Bible     | seemedtohimallofthislifethatremained,aswellasthepromiseofafutureone.~ |
+| C | His | Testament | wasthusmarked | through  | fromoneendtothe | other  | withavarietyofstylesand | designations, | sohecouldinamomentseizeuponhisfavoritepassages,withoutthelaborofspellingoutwhatlaybetween | them;and  | whileitlaytherebeforehim,everypassagebreathingofsomeoldhomescene,andrecallingsomepastenjoyment,his | Testament | seemedtohimallofthislifethatremained,aswellasthepromiseofafutureone.~ |
+| D | His | Bible     | wasthusmarked | through, | fromoneendtothe | other, | withavarietyofstylesand | designations; | sohecouldinamomentseizeuponhisfavoritepassages,withoutthelaborofspellingoutwhatlaybetween | them;—and | whileitlaytherebeforehim,everypassagebreathingofsomeoldhomescene,andrecallingsomepastenjoyment,his | Bible     | seemedtohimallofthislifethatremained,aswellasthepromiseofafutureone.~ |
+| E | His | Bible     | wasthusmarked | through, | fromoneendtothe | other, | withavarietyofstylesand | designations; | sohecouldinamomentseizeuponhisfavoritepassages,withoutthelaborofspellingoutwhatlaybetween | them;—and | whileitlaytherebeforehim,everypassagebreathingofsomeoldhomescene,andrecallingsomepastenjoyment,his | Bible     | seemedtohimallofthislifethatremained,aswellasthepromiseofafutureone.~ |
+| F | His | Bible     | wasthusmarked | through, | fromoneendtothe | other, | withavarietyofstylesand | designations; | sohecouldinamomentseizeuponhisfavoritepassages,withoutthelaborofspellingoutwhatlaybetween | them;—and | whileitlaytherebeforehim,everypassagebreathingofsomeoldhomescene,andrecallingsomepastenjoyment,his | Bible     | seemedtohimallofthislifethatremained,aswellasthepromiseofafutureone.~ |
++---+-----+-----------+---------------+----------+-----------------+--------+-------------------------+---------------+-------------------------------------------------------------------------------------------+-----------+----------------------------------------------------------------------------------------------------+-----------+-----------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------------------------+
+| B | Amongthepassengersontheboatwasayounggentlemanoffortuneandfamily,residentinNewOrleans,whoborethenameofSt.Clare.~ |
+| C | Amongthepassengersontheboatwasayounggentlemanoffortuneandfamily,residentinNewOrleans,whoborethenameofSt.Clare.~ |
+| D | Amongthepassengersontheboatwasayounggentlemanoffortuneandfamily,residentinNewOrleans,whoborethenameofSt.Clare.~ |
+| E | Amongthepassengersontheboatwasayounggentlemanoffortuneandfamily,residentinNewOrleans,whoborethenameofSt.Clare.~ |
+| F | Amongthepassengersontheboatwasayounggentlemanoffortuneandfamily,residentinNewOrleans,whoborethenameofSt.Clare.~ |
++---+-----------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------+-------+----------------------------------------------------------+------------+------------------+
+| B | Hehadwithhimadaughterbetweenfiveandsixyearsofage,togetherwitha | lady  | whoseemedtoclaimrelationshiptoboth,andtohavethelittleone | especially | underhercharge.~ |
+| C | Hehadwithhimadaughterbetweenfiveandsixyearsofage,togetherwitha | lady, | whoseemedtoclaimrelationshiptoboth,andtohavethelittleone | specially  | underhercharge.~ |
+| D | Hehadwithhimadaughterbetweenfiveandsixyearsofage,togetherwitha | lady  | whoseemedtoclaimrelationshiptoboth,andtohavethelittleone | especially | underhercharge.~ |
+| E | Hehadwithhimadaughterbetweenfiveandsixyearsofage,togetherwitha | lady  | whoseemedtoclaimrelationshiptoboth,andtohavethelittleone | especially | underhercharge.~ |
+| F | Hehadwithhimadaughterbetweenfiveandsixyearsofage,togetherwitha | lady  | whoseemedtoclaimrelationshiptoboth,andtohavethelittleone | especially | underhercharge.~ |
++---+----------------------------------------------------------------+-------+----------------------------------------------------------+------------+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------+-----------+-------------------------------+----------------+-----+----+--------+----+------------------------------------------+-------------+-----------+-------+------+-------+--------------------------+
+| B | Tomhadoftencaughtglimpsesofthislittle | girl,—for | shewasoneofthosebusy,tripping | creatures,that | can | be | nomore | -  | containedinoneplacethanasunbeamorasummer | breeze,—nor | wassheone | that, | once | seen, | couldbeeasilyforgotten.~ |
+| C | Tomhadoftencaughtglimpsesofthislittle | girl,for  | shewasoneofthosebusy,tripping | creaturesthan  | can | -  | nomore | be | containedinoneplacethanasunbeamorasummer | breeze,nor  | wassheone | that  | once | seen  | couldbeeasilyforgotten.~ |
+| D | Tomhadoftencaughtglimpsesofthislittle | girl,—for | shewasoneofthosebusy,tripping | creatures,that | can | be | nomore | -  | containedinoneplacethanasunbeamorasummer | breeze,—nor | wassheone | that, | once | seen, | couldbeeasilyforgotten.~ |
+| E | Tomhadoftencaughtglimpsesofthislittle | girl,—for | shewasoneofthosebusy,tripping | creatures,that | can | be | nomore | -  | containedinoneplacethanasunbeamorasummer | breeze,—nor | wassheone | that, | once | seen, | couldbeeasilyforgotten.~ |
+| F | Tomhadoftencaughtglimpsesofthislittle | girl,—for | shewasoneofthosebusy,tripping | creatures,that | can | be | nomore | -  | containedinoneplacethanasunbeamorasummer | breeze,—nor | wassheone | that, | once | seen, | couldbeeasilyforgotten.~ |
++---+---------------------------------------+-----------+-------------------------------+----------------+-----+----+--------+----+------------------------------------------+-------------+-----------+-------+------+-------+--------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------+
+| B | Herformwastheperfectionofchildishbeauty,withoutitsusualchubbinessandsquarenessofoutline.~ |
+| C | Herformwastheperfectionofchildishbeauty,withoutitsusualchubbinessandsquarenessofoutline.~ |
+| D | Herformwastheperfectionofchildishbeauty,withoutitsusualchubbinessandsquarenessofoutline.~ |
+| E | Herformwastheperfectionofchildishbeauty,withoutitsusualchubbinessandsquarenessofoutline.~ |
+| F | Herformwastheperfectionofchildishbeauty,withoutitsusualchubbinessandsquarenessofoutline.~ |
++---+-------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------+--------+---------------------------------------------+-------------+---------+
+| B | Therewasaboutitanundulatingand | aërial | grace,suchasonemightdreamofforsomemythicand | allegorical | being.~ |
+| C | Therewasaboutitanundulatingand | aerial | grace,suchasonemightdreamofforsomemythicand | alegorical  | being.~ |
+| D | Therewasaboutitanundulatingand | aërial | grace,suchasonemightdreamofforsomemythicand | allegorical | being.~ |
+| E | Therewasaboutitanundulatingand | aerial | grace,suchasonemightdreamofforsomemythicand | allegorical | being.~ |
+| F | Therewasaboutitanundulatingand | aerial | grace,suchasonemightdreamofforsomemythicand | allegorical | being.~ |
++---+--------------------------------+--------+---------------------------------------------+-------------+---------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------+-------------+------------------------------------------------------------------------+-------------+----------------------------------------------------------------------------------+------------+----------------------------+
+| B | Herfacewas | remarkable  | lessforitsperfectbeautyoffeaturethanforasingularanddreamyearnestnessof | expression, | whichmadetheidealstartwhentheylookedather,andbywhichthedullestandmostliteralwere | impressed, | withoutexactlyknowingwhy.~ |
+| C | Herfacewas | remarkable  | lessforitsperfectbeautyoffeaturethanforasingularanddreamyearnestnessof | expression  | whichmadetheidealstartwhentheylookedather,andbywhichthedullestandmostliteralwere | impressed  | withoutexactlyknowingwhy.~ |
+| D | Herfacewas | remarkable  | lessforitsperfectbeautyoffeaturethanforasingularanddreamyearnestnessof | expression, | whichmadetheidealstartwhentheylookedather,andbywhichthedullestandmostliteralwere | impressed, | withoutexactlyknowingwhy.~ |
+| E | Herfacewas | remarkable  | lessforitsperfectbeautyoffeaturethanforasingularanddreamyearnestnessof | expression, | whichmadetheidealstartwhentheylookedather,andbywhichthedullestandmostliteralwere | impressed, | withoutexactlyknowingwhy.~ |
+| F | Herfacewas | remarkable, | lessforitsperfectbeautyoffeaturethanforasingularanddreamyearnestnessof | expression, | whichmadetheidealstartwhentheylookedather,andbywhichthedullestandmostliteralwere | impressed, | withoutexactlyknowingwhy.~ |
++---+------------+-------------+------------------------------------------------------------------------+-------------+----------------------------------------------------------------------------------+------------+----------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------+---------------+------------+--------------------------------------------------------------------------------------------+-------------+-----------------------------------+------------+---------------------------------------------------+-----+-----------+------+----------------------------------------+
+| B | Theshapeofherheadandtheturnofherneckandbust | waspeculiarly | -          | noble,andthelonggolden-brownhairthatfloatedlikeacloudaroundit,thedeepspiritualgravityofher | violetblue  | eyes,shadedbyheavyfringesofgolden | brown,—all | markedheroutfromotherchildren,andmadeeveryoneturn | and | lookafter | her, | assheglidedhitherandthitherontheboat.~ |
+| C | Theshapeofherheadandtheturnofherneckandbust | was           | peculiarly | noble,andthelonggolden-brownhairthatfloatedlikeacloudaroundit,thedeepspiritualgravityofher | violetblue  | eyes,shadedbyheavyfringesofgolden | brown,all  | markedheroutfromotherchildren,andmadeeveryoneturn | and | lookafter | her  | assheglidedhitherandthitherontheboat.~ |
+| D | Theshapeofherheadandtheturnofherneckandbust | were          | peculiarly | noble,andthelonggolden-brownhairthatfloatedlikeacloudaroundit,thedeepspiritualgravityofher | violet-blue | eyes,shadedbyheavyfringesofgolden | brown,—all | markedheroutfromotherchildren,andmadeeveryoneturn | to  | lookafter | her, | assheglidedhitherandthitherontheboat.~ |
+| E | Theshapeofherheadandtheturnofherneckandbust | were          | peculiarly | noble,andthelonggolden-brownhairthatfloatedlikeacloudaroundit,thedeepspiritualgravityofher | violet-blue | eyes,shadedbyheavyfringesofgolden | brown,—all | markedheroutfromotherchildren,andmadeeveryoneturn | and | lookafter | her, | assheglidedhitherandthitherontheboat.~ |
+| F | Theshapeofherheadandtheturnofherneckandbust | were          | peculiarly | noble,andthelonggolden-brownhairthatfloatedlikeacloudaroundit,thedeepspiritualgravityofher | violetblue  | eyes,shadedbyheavyfringesofgolden | brown,—all | markedheroutfromotherchildren,andmadeeveryoneturn | and | lookafter | her, | assheglidedhitherandthitherontheboat.~ |
++---+---------------------------------------------+---------------+------------+--------------------------------------------------------------------------------------------+-------------+-----------------------------------+------------+---------------------------------------------------+-----+-----------+------+----------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------+
+| B | Nevertheless,thelittleonewasnotwhatyouwouldhavecalledeitheragravechildorasadone.~ |
+| C | Nevertheless,thelittleonewasnotwhatyouwouldhavecalledeitheragravechildorasadone.~ |
+| D | Nevertheless,thelittleonewasnotwhatyouwouldhavecalledeitheragravechildorasadone.~ |
+| E | Nevertheless,thelittleonewasnotwhatyouwouldhavecalledeitheragravechildorasadone.~ |
+| F | Nevertheless,thelittleonewasnotwhatyouwouldhavecalledeitheragravechildorasadone.~ |
++---+-----------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------------+-------+--------------+---------+----------+
+| B | Onthecontrary,anairyandinnocentplayfulnessseemedtoflickerliketheshadowofsummerleavesoverherchildish | face, | andaroundher | buoyant | figure.~ |
+| C | Onthecontrary,anairyandinnocentplayfulnessseemedtoflickerliketheshadowofsummerleavesoverherchildish | face  | andaroundher | bouyant | figure.~ |
+| D | Onthecontrary,anairyandinnocentplayfulnessseemedtoflickerliketheshadowofsummerleavesoverherchildish | face, | andaroundher | buoyant | figure.~ |
+| E | Onthecontrary,anairyandinnocentplayfulnessseemedtoflickerliketheshadowofsummerleavesoverherchildish | face, | andaroundher | buoyant | figure.~ |
+| F | Onthecontrary,anairyandinnocentplayfulnessseemedtoflickerliketheshadowofsummerleavesoverherchildish | face, | andaroundher | buoyant | figure.~ |
++---+-----------------------------------------------------------------------------------------------------+-------+--------------+---------+----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------+------------+-----------------------------------------------------------+------------+-----------------------------+--------+-------------------+
+| B | Shewasalwaysinmotion,alwayswitha | halfsmile  | onherrosymouth,flyinghitherandthither,withanundulatingand | cloud-like | tread,singingtoherselfasshe | moved  | asinahappydream.~ |
+| C | Shewasalwaysinmotion,alwayswitha | halfsmile  | onherrosymouth,flyinghitherandthither,withanundulatingand | cloudlike  | tread,singingtoherselfasshe | moved  | asinahappydream.~ |
+| D | Shewasalwaysinmotion,alwayswitha | halfsmile  | onherrosymouth,flyinghitherandthither,withanundulatingand | cloud-like | tread,singingtoherselfasshe | moved, | asinahappydream.~ |
+| E | Shewasalwaysinmotion,alwayswitha | halfsmile  | onherrosymouth,flyinghitherandthither,withanundulatingand | cloudlike  | tread,singingtoherselfasshe | moved  | asinahappydream.~ |
+| F | Shewasalwaysinmotion,alwayswitha | half-smile | onherrosymouth,flyinghitherandthither,withanundulatingand | cloud-like | tread,singingtoherselfasshe | moved, | asinahappydream.~ |
++---+----------------------------------+------------+-----------------------------------------------------------+------------+-----------------------------+--------+-------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------+--------------+----------------------------+-----------+------+---------+-----------------------------------+----------+----------------------------------------------------------------------------------------------------------+
+| B | Herfatherandfemale | guardianwere | incessantlybusyinpursuitof | her,—but, | when | caught, | shemeltedfromthemagainlikeasummer | cloud;   | andasnowordofchidingorreproofeverfellonherearforwhatevershechosetodo,shepursuedherownwayallovertheboat.~ |
+| C | Herfatherandfemale | guardianwere | incessantlybusyinpursuitof | her,but   | when | caught  | shemeltedfromthemagainlikeasummer | cloud;   | andasnowordofchidingorreproofeverfellonherearforwhatevershechosetodo,shepursuedherownwayallovertheboat.~ |
+| D | Herfatherandfemale | guardianwere | incessantlybusyinpursuitof | her,—but, | when | caught, | shemeltedfromthemagainlikeasummer | cloud\,, | andasnowordofchidingorreproofeverfellonherearforwhatevershechosetodo,shepursuedherownwayallovertheboat.~ |
+| E | Herfatherandfemale | guardianwere | incessantlybusyinpursuitof | her,—but, | when | caught, | shemeltedfromthemagainlikeasummer | cloud;   | andasnowordofchidingorreproofeverfellonherearforwhatevershechosetodo,shepursuedherownwayallovertheboat.~ |
+| F | Herfatherandfemale | guardianwere | incessantlybusyinpursuitof | her,—but, | when | caught, | shemeltedfromthemagainlikeasummer | cloud;   | andasnowordofchidingorreproofeverfellonherearforwhatevershechosetodo,shepursuedherownwayallovertheboat.~ |
++---+--------------------+--------------+----------------------------+-----------+------+---------+-----------------------------------+----------+----------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------+--------+-------------------------+-------+---------+--------+----------------------------------------------+------------+--------------------+-----------+---------------------+
+| B | Alwaysdressedinwhite,sheseemedtomovelikeashadowthroughallsortsofplaces,withoutcontractingspotor | stain; | andtherewasnotacorneror | nook, | aboveor | below, | wherethosefairyfootstepshadnotglided,andthat | visionary  | goldenhead,withits | deepblue  | eyes,fleetedalong.~ |
+| C | Alwaysdressedinwhite,sheseemedtomovelikeashadowthroughallsortsofplaces,withoutcontractingspotor | stain, | andtherewasnotacorneror | nook  | aboveor | below  | wherethosefairyfootstepshadnotglided,andthat | visionary, | goldenhead,withits | deepblue  | eyes,fleetedalong.~ |
+| D | Alwaysdressedinwhite,sheseemedtomovelikeashadowthroughallsortsofplaces,withoutcontractingspotor | stain; | andtherewasnotacorneror | nook, | aboveor | below, | wherethosefairyfootstepshadnotglided,andthat | visionary  | goldenhead,withits | deepblue  | eyes,fleetedalong.~ |
+| E | Alwaysdressedinwhite,sheseemedtomovelikeashadowthroughallsortsofplaces,withoutcontractingspotor | stain; | andtherewasnotacorneror | nook, | aboveor | below, | wherethosefairyfootstepshadnotglided,andthat | visionary  | goldenhead,withits | deep-blue | eyes,fleetedalong.~ |
+| F | Alwaysdressedinwhite,sheseemedtomovelikeashadowthroughallsortsofplaces,withoutcontractingspotor | stain; | andtherewasnotacorneror | nook, | aboveor | below, | wherethosefairyfootstepshadnotglided,andthat | visionary  | goldenhead,withits | deepblue  | eyes,fleetedalong.~ |
++---+-------------------------------------------------------------------------------------------------+--------+-------------------------+-------+---------+--------+----------------------------------------------+------------+--------------------+-----------+---------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------+-----------------------------------------------------------------------------------------------------------------------------------------------+------+-------------------------------------+
+| B | The       | fireman,ashelookedupfromhissweatytoil,sometimesfoundthoseeyeslookingwonderinglyintotheragingdepthsofthefurnace,andfearfullyandpityinglyathim, | asif | shethoughthiminsomedreadfuldanger.~ |
+| C | --&gt;The | fireman,ashelookedupfromhissweatytoil,sometimesfoundthoseeyeslookingwonderinglyintotheragingdepthsofthefurnace,andfearfullyandpityinglyathim, | asif | shethoughthiminsomedreadfuldanger.~ |
+| D | The       | fireman,ashelookedupfromhissweatytoil,sometimesfoundthoseeyeslookingwonderinglyintotheragingdepthsofthefurnace,andfearfullyandpityinglyathim, | asif | shethoughthiminsomedreadfuldanger.~ |
+| E | The       | fireman,ashelookedupfromhissweatytoil,sometimesfoundthoseeyeslookingwonderinglyintotheragingdepthsofthefurnace,andfearfullyandpityinglyathim, | asif | shethoughthiminsomedreadfuldanger.~ |
+| F | The       | fireman,ashelookedupfromhissweatytoil,sometimesfoundthoseeyeslookingwonderinglyintotheragingdepthsofthefurnace,andfearfullyandpityinglyathim, | asif | shethoughthiminsomedreadfuldanger.~ |
++---+-----------+-----------------------------------------------------------------------------------------------------------------------------------------------+------+-------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------+---------+---------------------------------------------------+--------------+----------------------------+
+| B | Anonthesteersmanatthewheelpausedand | smiled, | asthepicture-likeheadgleamedthroughthewindowofthe | roundhouse,  | andinamomentwasgoneagain.~ |
+| C | Anonthesteersmanatthewheelpausedand | smiled  | asthepicture-likeheadgleamedthroughthewindowofthe | roundhouse,  | andinamomentwasgoneagain.~ |
+| D | Anonthesteersmanatthewheelpausedand | smiled, | asthepicture-likeheadgleamedthroughthewindowofthe | round-house, | andinamomentwasgoneagain.~ |
+| E | Anonthesteersmanatthewheelpausedand | smiled, | asthepicture-likeheadgleamedthroughthewindowofthe | roundhouse,  | andinamomentwasgoneagain.~ |
+| F | Anonthesteersmanatthewheelpausedand | smiled, | asthepicture-likeheadgleamedthroughthewindowofthe | roundhouse,  | andinamomentwasgoneagain.~ |
++---+-------------------------------------+---------+---------------------------------------------------+--------------+----------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------+--------+-------------------------------+----------------+---------------------------------------------------------------------+------+--------------------+
+| B | Athousandtimesadayroughvoicesblessedher,andsmilesofunwontedsoftnessstoleoverhard | faces, | asshepassed;andwhenshetripped | fearlesslyover | dangerousplaces,rough,sootyhandswerestretchedinvoluntarilyouttosave | her, | andsmoothherpath.~ |
+| C | Athousandtimesadayroughvoicesblessedher,andsmilesofunwontedsoftnessstoleoverhard | faces  | asshepassed;andwhenshetripped | fearlesslyover | dangerousplaces,rough,sootyhandswerestretchedinvoluntarilyouttosave | her  | andsmoothherpath.~ |
+| D | Athousandtimesadayroughvoicesblessedher,andsmilesofunwontedsoftnessstoleoverhard | faces, | asshepassed;andwhenshetripped | fearlesslyover | dangerousplaces,rough,sootyhandswerestretchedinvoluntarilyouttosave | her, | andsmoothherpath.~ |
+| E | Athousandtimesadayroughvoicesblessedher,andsmilesofunwontedsoftnessstoleoverhard | faces, | asshepassed;andwhenshetripped | fearlesslyover | dangerousplaces,rough,sootyhandswerestretchedinvoluntarilyouttosave | her, | andsmoothherpath.~ |
+| F | Athousandtimesadayroughvoicesblessedher,andsmilesofunwontedsoftnessstoleoverhard | faces, | asshepassed;andwhenshetripped | fearlesslyover | dangerousplaces,rough,sootyhandswerestretchedinvoluntarilyouttosave | her, | andsmoothherpath.~ |
++---+----------------------------------------------------------------------------------+--------+-------------------------------+----------------+---------------------------------------------------------------------+------+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------+---------+-----------------------------------------------------------------------------+
+| B | Tom,whohadthesoft,impressiblenatureofhiskindlyrace,everyearning | toward  | thesimpleandchildlike,watchedthelittlecreaturewithdailyincreasinginterest.~ |
+| C | Tom,whohadthesoft,impressiblenatureofhiskindlyrace,everyearning | toward  | thesimpleandchildlike,watchedthelittlecreaturewithdailyincreasinginterest.~ |
+| D | Tom,whohadthesoft,impressiblenatureofhiskindlyrace,everyearning | toward  | thesimpleandchildlike,watchedthelittlecreaturewithdailyincreasinginterest.~ |
+| E | Tom,whohadthesoft,impressiblenatureofhiskindlyrace,everyearning | towards | thesimpleandchildlike,watchedthelittlecreaturewithdailyincreasinginterest.~ |
+| F | Tom,whohadthesoft,impressiblenatureofhiskindlyrace,everyearning | toward  | thesimpleandchildlike,watchedthelittlecreaturewithdailyincreasinginterest.~ |
++---+-----------------------------------------------------------------+---------+-----------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----+------+------------------------------------------------------------+-----------+-----------------------------------------+--------------+---------------------------------------------------------------------------------------------------------------+
+| B | To | him  | sheseemedsomethingalmostdivine;andwheneverhergoldenheadand | deepblue  | eyespeeredoutuponhimfrombehindsomedusky | cotton-bale, | orlookeddownuponhimoversomeridgeofpackages,hehalfbelievedthathesawoneoftheangelssteppedoutofhisNewTestament.~ |
+| C | To | him, | sheseemedsomethingalmostdivine;andwheneverhergoldenheadand | deepblue  | eyespeeredoutuponhimfrombehindsomedusky | cottonbale,  | orlookeddownuponhimoversomeridgeofpackages,hehalfbelievedthathesawoneoftheangelssteppedoutofhisNewTestament.~ |
+| D | To | him  | sheseemedsomethingalmostdivine;andwheneverhergoldenheadand | deepblue  | eyespeeredoutuponhimfrombehindsomedusky | cotton-bale, | orlookeddownuponhimoversomeridgeofpackages,hehalfbelievedthathesawoneoftheangelssteppedoutofhisNewTestament.~ |
+| E | To | him  | sheseemedsomethingalmostdivine;andwheneverhergoldenheadand | deep-blue | eyespeeredoutuponhimfrombehindsomedusky | cottonbale,  | orlookeddownuponhimoversomeridgeofpackages,hehalfbelievedthathesawoneoftheangelssteppedoutofhisNewTestament.~ |
+| F | To | him  | sheseemedsomethingalmostdivine;andwheneverhergoldenheadand | deepblue  | eyespeeredoutuponhimfrombehindsomedusky | cotton-bale, | orlookeddownuponhimoversomeridgeofpackages,hehalfbelievedthathesawoneoftheangelssteppedoutofhisNewTestament.~ |
++---+----+------+------------------------------------------------------------+-----------+-----------------------------------------+--------------+---------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------------+
+| B | OftenandoftenshewalkedmournfullyroundtheplacewhereHaley'sgangofmenandwomensatintheirchains.~ |
+| C | OftenandoftenshewalkedmournfullyroundtheplacewhereHaley'sgangofmenandwomensatintheirchains.~ |
+| D | OftenandoftenshewalkedmournfullyroundtheplacewhereHaley'sgangofmenandwomensatintheirchains.~ |
+| E | OftenandoftenshewalkedmournfullyroundtheplacewhereHaley'sgangofmenandwomensatintheirchains.~ |
+| F | OftenandoftenshewalkedmournfullyroundtheplacewhereHaley'sgangofmenandwomensatintheirchains.~ |
++---+----------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------------------------------------------------+----------+-------------------+
+| B | Shewouldglideinamongthem,andlookatthemwithanairofperplexedandsorrowfulearnestness;andsometimesshewouldlifttheirchainswithherslenderhands,andthensigh | wofully, | assheglidedaway.~ |
+| C | Shewouldglideinamongthem,andlookatthemwithanairofperplexedandsorrowfulearnestness;andsometimesshewouldlifttheirchainswithherslenderhands,andthensigh | wofully  | assheglidedaway.~ |
+| D | Shewouldglideinamongthem,andlookatthemwithanairofperplexedandsorrowfulearnestness;andsometimesshewouldlifttheirchainswithherslenderhands,andthensigh | wofully, | assheglidedaway.~ |
+| E | Shewouldglideinamongthem,andlookatthemwithanairofperplexedandsorrowfulearnestness;andsometimesshewouldlifttheirchainswithherslenderhands,andthensigh | wofully, | assheglidedaway.~ |
+| F | Shewouldglideinamongthem,andlookatthemwithanairofperplexedandsorrowfulearnestness;andsometimesshewouldlifttheirchainswithherslenderhands,andthensigh | wofully, | assheglidedaway.~ |
++---+------------------------------------------------------------------------------------------------------------------------------------------------------+----------+-------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Severaltimessheappearedsuddenlyamongthem,withherhandsfullofcandy,nuts,andoranges,whichshewoulddistributejoyfullytothem,andthenbegoneagain.~ |
+| C | Severaltimessheappearedsuddenlyamongthem,withherhandsfullofcandy,nuts,andoranges,whichshewoulddistributejoyfullytothem,andthenbegoneagain.~ |
+| D | Severaltimessheappearedsuddenlyamongthem,withherhandsfullofcandy,nuts,andoranges,whichshewoulddistributejoyfullytothem,andthenbegoneagain.~ |
+| E | Severaltimessheappearedsuddenlyamongthem,withherhandsfullofcandy,nuts,andoranges,whichshewoulddistributejoyfullytothem,andthenbegoneagain.~ |
+| F | Severaltimessheappearedsuddenlyamongthem,withherhandsfullofcandy,nuts,andoranges,whichshewoulddistributejoyfullytothem,andthenbegoneagain.~ |
++---+---------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------+-------+---------------------------------------------------------+
+| B | Tomwatchedthelittleladyagreat | deal, | beforeheventuredonanyoverturestowardsacquaintanceship.~ |
+| C | Tomwatchedthelittleladyagreat | deal  | beforeheventuredonanyoverturestowardsacquaintanceship.~ |
+| D | Tomwatchedthelittleladyagreat | deal, | beforeheventuredonanyoverturestowardsacquaintanceship.~ |
+| E | Tomwatchedthelittleladyagreat | deal, | beforeheventuredonanyoverturestowardsacquaintanceship.~ |
+| F | Tomwatchedthelittleladyagreat | deal, | beforeheventuredonanyoverturestowardsacquaintanceship.~ |
++---+-------------------------------+-------+---------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------------+--------------+
+| B | Heknewanabundanceofsimpleactstopropitiateandinvitetheapproachesofthelittlepeople,andheresolvedtoplayhispartright | skilfully.~  |
+| C | Heknewanabundanceofsimpleactstopropitiateandinvitetheapproachesofthelittlepeople,andheresolvedtoplayhispartright | skillfully.~ |
+| D | Heknewanabundanceofsimpleactstopropitiateandinvitetheapproachesofthelittlepeople,andheresolvedtoplayhispartright | skilfully.~  |
+| E | Heknewanabundanceofsimpleactstopropitiateandinvitetheapproachesofthelittlepeople,andheresolvedtoplayhispartright | skilfully.~  |
+| F | Heknewanabundanceofsimpleactstopropitiateandinvitetheapproachesofthelittlepeople,andheresolvedtoplayhispartright | skilfully.~  |
++---+------------------------------------------------------------------------------------------------------------------+--------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------+---------------------+-----------+------+------------------+---------------+-------+----+-------------+--------------+-------------+----------------------------------------------------------------+
+| B | Hecouldcutcunninglittlebasketsoutof | cherry-stones,      | could     | make | grotesquefaceson | hickory-nuts, | -     | or | odd-jumping | figuresoutof | elder-pith, | andhewasaveryPaninthemanufactureofwhistlesofallsizesandsorts.~ |
+| C | Hecouldcutcunninglittlebasketsoutof | cherrystones,       | could     | make | grotesquefaceson | hickory       | nuts  | or | odd-jumping | figuresoutof | elderpith,  | andhewasaveryPaninthemanufactureofwhistlesofallsizesandsorts.~ |
+| D | Hecouldcutcunninglittlebasketsoutof | cherry-stones,      | couldmake | -    | grotesquefaceson | hickory-nuts, | -     | or | odd-jumping | figuresoutof | elder-pith, | andhewasaveryPaninthemanufactureofwhistlesofallsizesandsorts.~ |
+| E | Hecouldcutcunninglittlebasketsoutof | cherrystones,       | could     | make | grotesquefaceson | hickory       | nuts, | or | oddjumping  | figuresoutof | elderpith,  | andhewasaveryPaninthemanufactureofwhistlesofallsizesandsorts.~ |
+| F | Hecouldcutcunninglittlebasketsoutof | cherry-stones,could | -         | make | grotesquefaceson | hickory-nuts, | -     | or | odd-jumping | figuresoutof | elder-pith, | andhewasaveryPaninthemanufactureofwhistlesofallsizesandsorts.~ |
++---+-------------------------------------+---------------------+-----------+------+------------------+---------------+-------+----+-------------+--------------+-------------+----------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------------------+-----------+--------------------------------------------------------------------------------------+
+| B | Hispocketswerefullofmiscellaneousarticlesofattraction,whichhehadhoardedindaysofoldforhismaster'schildren,andwhichhenow | produced, | withcommendableprudenceandeconomy,onebyone,asoverturesforacquaintanceandfriendship.~ |
+| C | Hispocketswerefullofmiscellaneousarticlesofattraction,whichhehadhoardedindaysofoldforhismaster'schildren,andwhichhenow | produced  | withcommendableprudenceandeconomy,onebyone,asoverturesforacquaintanceandfriendship.~ |
+| D | Hispocketswerefullofmiscellaneousarticlesofattraction,whichhehadhoardedindaysofoldforhismaster'schildren,andwhichhenow | produced, | withcommendableprudenceandeconomy,onebyone,asoverturesforacquaintanceandfriendship.~ |
+| E | Hispocketswerefullofmiscellaneousarticlesofattraction,whichhehadhoardedindaysofoldforhismaster'schildren,andwhichhenow | produced, | withcommendableprudenceandeconomy,onebyone,asoverturesforacquaintanceandfriendship.~ |
+| F | Hispocketswerefullofmiscellaneousarticlesofattraction,whichhehadhoardedindaysofoldforhismaster'schildren,andwhichhenow | produced, | withcommendableprudenceandeconomy,onebyone,asoverturesforacquaintanceandfriendship.~ |
++---+------------------------------------------------------------------------------------------------------------------------+-----------+--------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------+-----------------+-------+-------------------------------+
+| B | Thelittleonewasshy,forallherbusyinterestin | everythinggoing | -     | on,anditwasnoteasytotameher.~ |
+| C | Thelittleonewasshy,forallherbusyinterestin | everything      | going | on,anditwasnoteasytotameher.~ |
+| D | Thelittleonewasshy,forallherbusyinterestin | everything      | going | on,anditwasnoteasytotameher.~ |
+| E | Thelittleonewasshy,forallherbusyinterestin | everything      | going | on,anditwasnoteasytotameher.~ |
+| F | Thelittleonewasshy,forallherbusyinterestin | everything      | going | on,anditwasnoteasytotameher.~ |
++---+--------------------------------------------+-----------------+-------+-------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+-----------+-----------------+-------------+----------------------------------------------------+--------------+-------------+------+------------------+--------------+------------------------------+
+| B | Fora | while,she | wouldperchlikea | canary-bird | onsomeboxorpackagenearTom,whilebusyinthelittlearts | afore-named, | andtakefrom | him, | withakindofgrave | bashfulness, | thelittlearticlesheoffered.~ |
+| C | Fora | while,she | wouldperchlikea | canarybird  | onsomeboxorpackagenearTom,whilebusyinthelittlearts | aforenamed,  | andtakefrom | him  | withakindofgrave | bashfulness  | thelittlearticlesheoffered.~ |
+| D | Fora | while,she | wouldperchlikea | canary-bird | onsomeboxorpackagenearTom,whilebusyinthelittlearts | afore-named, | andtakefrom | him, | withakindofgrave | bashfulness, | thelittlearticlesheoffered.~ |
+| E | Fora | while,she | wouldperchlikea | canarybird  | onsomeboxorpackagenearTom,whilebusyinthelittlearts | aforenamed,  | andtakefrom | him, | withakindofgrave | bashfulness, | thelittlearticlesheoffered.~ |
+| F | Fora | while,she | wouldperchlikea | canary-bird | onsomeboxorpackagenearTom,whilebusyinthelittlearts | aforenamed,  | andtakefrom | him, | withakindofgrave | bashfulness, | thelittlearticlesheoffered.~ |
++---+------+-----------+-----------------+-------------+----------------------------------------------------+--------------+-------------+------+------------------+--------------+------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------+
+| B | Butatlasttheygotonquiteconfidentialterms.~ |
+| C | Butatlasttheygotonquiteconfidentialterms.~ |
+| D | Butatlasttheygotonquiteconfidentialterms.~ |
+| E | Butatlasttheygotonquiteconfidentialterms.~ |
+| F | Butatlasttheygotonquiteconfidentialterms.~ |
++---+--------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------+
+| B | “What'slittlemissy'sname?”saidTom,atlast,whenhethoughtmatterswereripetopushsuchaninquiry.~ |
+| C | “What'slittlemissy'sname?”saidTom,atlast,whenhethoughtmatterswereripetopushsuchaninquiry.~ |
+| D | “What'slittlemissy'sname?”saidTom,atlast,whenhethoughtmatterswereripetopushsuchaninquiry.~ |
+| E | “What'slittlemissy'sname?”saidTom,atlast,whenhethoughtmatterswereripetopushsuchaninquiry.~ |
+| F | “What'slittlemissy'sname?”saidTom,atlast,whenhethoughtmatterswereripetopushsuchaninquiry.~ |
++---+--------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------+---------+---------+-------------+-----------------+
+| B | “EvangelineSt.Clare,”saidthelittleone, | “though | papaand | everybody   | elsecallmeEva.~ |
+| C | “EvangelineSt.Clare,”saidthelittleone, | though  | papaand | everybody   | elsecallmeEva.~ |
+| D | “EvangelineSt.Clare,”saidthelittleone, | “though | papaand | everybody   | elsecallmeEva.~ |
+| E | “EvangelineSt.Clare,”saidthelittleone, | “though | papaand | everybody   | elsecallmeEva.~ |
+| F | “EvangelineSt.Clare,”saidthelittleone, | “though | papaand | every\/body | elsecallmeEva.~ |
++---+----------------------------------------+---------+---------+-------------+-----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------+
+| B | Now,what'syourname?”~ |
+| C | Now,what'syourname?”~ |
+| D | Now,what'syourname?”~ |
+| E | Now,what'syourname?”~ |
+| F | Now,what'syourname?”~ |
++---+-----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------+
+| B | “Myname'sTom;thelittlechil'enusedtocallmeUncleTom,waybacktharinKentuck.”~ |
+| C | “Myname'sTom;thelittlechil'enusedtocallmeUncleTom,waybacktharinKentuck.”~ |
+| D | “Myname'sTom;thelittlechil'enusedtocallmeUncleTom,waybacktharinKentuck.”~ |
+| E | “Myname'sTom;thelittlechil'enusedtocallmeUncleTom,waybacktharinKentuck.”~ |
+| F | “Myname'sTom;thelittlechil'enusedtocallmeUncleTom,waybacktharinKentuck.”~ |
++---+---------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------+
+| B | “ThenImeantocallyouUncleTom,because,yousee,Ilikeyou,”saidEva.~ |
+| C | “ThenImeantocallyouUncleTom,because,yousee,Ilikeyou,”saidEva.~ |
+| D | “ThenImeantocallyouUncleTom,because,yousee,Ilikeyou,”saidEva.~ |
+| E | “ThenImeantocallyouUncleTom,because,yousee,Ilikeyou,”saidEva.~ |
+| F | “ThenImeantocallyouUncleTom,because,yousee,Ilikeyou,”saidEva.~ |
++---+----------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------+
+| B | “So,UncleTom,whereareyougoing?”~ |
+| C | “So,UncleTom,whereareyougoing?”~ |
+| D | “So,UncleTom,whereareyougoing?”~ |
+| E | “So,UncleTom,whereareyougoing?”~ |
+| F | “So,UncleTom,whereareyougoing?”~ |
++---+----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------+
+| B | “Idon'tknow,MissEva.”~ |
+| C | “Idon'tknow,MissEva.”~ |
+| D | “Idon'tknow,MissEva.”~ |
+| E | “Idon'tknow,MissEva.”~ |
+| F | “Idon'tknow,MissEva.”~ |
++---+------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------+
+| B | “Don'tknow?”saidEva.~ |
+| C | “Don'tknow?”saidEva.~ |
+| D | “Don'tknow?”saidEva.~ |
+| E | “Don'tknow?”saidEva.~ |
+| F | “Don'tknow?”saidEva.~ |
++---+-----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------+
+| B | “No.~ |
+| C | “No.~ |
+| D | “No.~ |
+| E | “No.~ |
+| F | “No.~ |
++---+-------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------+---------+------------+
+| B | Iamgoingtobe | soldto  | somebody.~ |
+| C | Iamgoingtobe | sold—to | somebody.~ |
+| D | Iamgoingtobe | soldto  | somebody.~ |
+| E | Iamgoingtobe | soldto  | somebody.~ |
+| F | Iamgoingtobe | soldto  | somebody.~ |
++---+--------------+---------+------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------+
+| B | Idon'tknowwho.”~ |
+| C | Idon'tknowwho.”~ |
+| D | Idon'tknowwho.”~ |
+| E | Idon'tknowwho.”~ |
+| F | Idon'tknowwho.”~ |
++---+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------+------+------------------------------------+
+| B | “Mypapacanbuyyou,”saidEva,quickly; | “and | ifhebuysyou,youwillhavegoodtimes.~ |
+| C | “Mypapacanbuyyou,”saidEva,quickly; | and  | ifhebuysyou,youwillhavegoodtimes.~ |
+| D | “Mypapacanbuyyou,”saidEva,quickly; | “and | ifhebuysyou,youwillhavegoodtimes.~ |
+| E | “Mypapacanbuyyou,”saidEva,quickly; | “and | ifhebuysyou,youwillhavegoodtimes.~ |
+| F | “Mypapacanbuyyou,”saidEva,quickly; | “and | ifhebuysyou,youwillhavegoodtimes.~ |
++---+------------------------------------+------+------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------+-----+----------------+
+| B | Imeantoaskhim | to, | thisveryday.”~ |
+| C | Imeantoaskhim | to  | thisveryday.”~ |
+| D | Imeantoaskhim | to, | thisveryday.”~ |
+| E | Imeantoaskhim | to, | thisveryday.”~ |
+| F | Imeantoaskhim | to, | thisveryday.”~ |
++---+---------------+-----+----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------+
+| B | “Thankyou,mylittlelady,”saidTom.~ |
+| C | “Thankyou,mylittlelady,”saidTom.~ |
+| D | “Thankyou,mylittlelady,”saidTom.~ |
+| E | “Thankyou,mylittlelady,”saidTom.~ |
+| F | “Thankyou,mylittlelady,”saidTom.~ |
++---+-----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------+
+| B | Theboatherestoppedatasmalllandingtotakeinwood,andEva,hearingherfather'svoice,boundednimblyaway.~ |
+| C | Theboatherestoppedatasmalllandingtotakeinwood,andEva,hearingherfather'svoice,boundednimblyaway.~ |
+| D | Theboatherestoppedatasmalllandingtotakeinwood,andEva,hearingherfather'svoice,boundednimblyaway.~ |
+| E | Theboatherestoppedatasmalllandingtotakeinwood,andEva,hearingherfather'svoice,boundednimblyaway.~ |
+| F | Theboatherestoppedatasmalllandingtotakeinwood,andEva,hearingherfather'svoice,boundednimblyaway.~ |
++---+--------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------+
+| B | Tomroseup,andwentforwardtoofferhisserviceinwooding,andsoonwasbusyamongthehands.~ |
+| C | Tomroseup,andwentforwardtoofferhisserviceinwooding,andsoonwasbusyamongthehands.~ |
+| D | Tomroseup,andwentforwardtoofferhisserviceinwooding,andsoonwasbusyamongthehands.~ |
+| E | Tomroseup,andwentforwardtoofferhisserviceinwooding,andsoonwasbusyamongthehands.~ |
+| F | Tomroseup,andwentforwardtoofferhisserviceinwooding,andsoonwasbusyamongthehands.~ |
++---+----------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------+-----------+--------------------------+-------------------+-----+----------------------------------------------+-------+--------------+--------------+--------+-----+-----------------------------------------------------------------------+
+| B | Evaandherfatherwerestandingtogetherbythe | railings  | toseetheboatstartfromthe | landing-place,    | the | wheelhadmadetwoorthreerevolutionsinthewater, | when, | bysomesudden | movement,the | little | one | suddenlylostherbalance,andfellsheeroverthesideoftheboatintothewater.~ |
+| C | Evaandherfatherwerestandingtogetherbythe | railings, | toseetheboatstartfromthe | landing-place,    | the | wheelhadmadetwoorthreerevolutionsinthewater, | when  | bysomesudden | movement     | little | Eva | suddenlylostherbalance,andfellsheeroverthesideoftheboatintothewater.~ |
+| D | Evaandherfatherwerestandingtogetherbythe | railings, | toseetheboatstartfromthe | landing-place.The | -   | wheelhadmadetwoorthreerevolutionsinthewater, | when, | bysomesudden | movement,the | little | one | suddenlylostherbalance,andfellsheeroverthesideoftheboatintothewater.~ |
+| E | Evaandherfatherwerestandingtogetherbythe | railings, | toseetheboatstartfromthe | landing-place;    | the | wheelhadmadetwoorthreerevolutionsinthewater, | when, | bysomesudden | movement,the | little | one | suddenlylostherbalance,andfellsheeroverthesideoftheboatintothewater.~ |
+| F | Evaandherfatherwerestandingtogetherbythe | railings  | toseetheboatstartfromthe | landing-place,    | the | wheelhadmadetwoorthreerevolutionsinthewater, | when, | bysomesudden | movement,the | little | one | suddenlylostherbalance,andfellsheeroverthesideoftheboatintothewater.~ |
++---+------------------------------------------+-----------+--------------------------+-------------------+-----+----------------------------------------------+-------+--------------+--------------+--------+-----+-----------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----+---------------+----------------------------------------------------------------------------------------------------------------------+
+| B | Her | father,scarce | knowingwhathedid,wasplunginginafterher,butwasheldbackbysomebehindhim,whosawthatmoreefficientaidhadfollowedhischild.~ |
+| C | Her | father,scarce | knowingwhathedid,wasplunginginafterher,butwasheldbackbysomebehindhim,whosawthatmoreefficientaidhadfollowedhischild.~ |
+| D | Her | father,scarce | knowingwhathedid,wasplunginginafterher,butwasheldbackbysomebehindhim,whosawthatmoreefficientaidhadfollowedhischild.~ |
+| E | Her | father,scarce | knowingwhathedid,wasplunginginafterher,butwasheldbackbysomebehindhim,whosawthatmoreefficientaidhadfollowedhischild.~ |
+| F | Her | father,scarce | knowingwhathedid,wasplunginginafterher,butwasheldbackbysomebehindhim,whosawthatmoreefficientaidhadfollowedhischild.~ |
++---+-----+---------------+----------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------+------+-------------------+-----------+
+| B | Tomwasstandingjustunder | her  | onthelowerdeck,as | shefell.~ |
+| C | Tomwasstandingjustunder | her  | onthelowerdeck,as | shefell.~ |
+| D | Tomwasstandingjustunder | her, | onthelowerdeck,as | shefell.~ |
+| E | Tomwasstandingjustunder | her, | onthelowerdeck,as | shefell.~ |
+| F | Tomwasstandingjustunder | her  | onthelowerdeck,as | shefell.~ |
++---+-------------------------+------+-------------------+-----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------+--------+-----------------------------------+
+| B | Hesawherstrikethe | water, | andsink,andwasafterherinamoment.~ |
+| C | Hesawherstrikethe | water, | andsink,andwasafterherinamoment.~ |
+| D | Hesawherstrikethe | water  | andsink,andwasafterherinamoment.~ |
+| E | Hesawherstrikethe | water, | andsink,andwasafterherinamoment.~ |
+| F | Hesawherstrikethe | water, | andsink,andwasafterherinamoment.~ |
++---+-------------------+--------+-----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------+-------+-----+----------+------+---------------------------------------------------+------+----------------------+------------+--------------------------------------------------------------+--------+--------------------------------------------------------------+
+| B | Abroad-chested,strong-armedfellow,itwasnothingforhimtokeepafloatinthewater, | till, | ina | momentor | two, | thechildrosetothesurface,andhecaughtherinhisarms, | and, | swimmingwithhertothe | boat-side, | handedherup,alldripping,tothegraspofhundredsofhands,which,as | ifthey | hadallbelongedtooneman,werestretchedeagerlyouttoreceiveher.~ |
+| C | Abroad-chested,strong-armedfellow,itwasnothingforhimtokeepafloatinthewater, | till  | ina | momentor | two  | thechildrosetothesurface,andhecaughtherinhisarms, | and  | swimmingwithhertothe | boatside,  | handedherup,alldripping,tothegraspofhundredsofhands,which,as | ifthey | hadallbelongedtooneman,werestretchedeagerlyouttoreceiveher.~ |
+| D | Abroad-chested,strong-armedfellow,itwasnothingforhimtokeepafloatinthewater, | till, | ina | momentor | two, | thechildrosetothesurface,andhecaughtherinhisarms, | and, | swimmingwithhertothe | boat-side, | handedherup,alldripping,tothegraspofhundredsofhands,which,as | ifthey | hadallbelongedtooneman,werestretchedeagerlyouttoreceiveher.~ |
+| E | Abroad-chested,strong-armedfellow,itwasnothingforhimtokeepafloatinthewater, | till, | ina | momentor | two, | thechildrosetothesurface,andhecaughtherinhisarms, | and, | swimmingwithhertothe | boatside,  | handedherup,alldripping,tothegraspofhundredsofhands,which,as | ifthey | hadallbelongedtooneman,werestretchedeagerlyouttoreceiveher.~ |
+| F | Abroad-chested,strong-armedfellow,itwasnothingforhimtokeepafloatinthewater, | till, | ina | momentor | two, | thechildrosetothesurface,andhecaughtherinhisarms, | and, | swimmingwithhertothe | boat-side, | handedherup,alldripping,tothegraspofhundredsofhands,which,as | ifthey | hadallbelongedtooneman,werestretchedeagerlyouttoreceiveher.~ |
++---+-----------------------------------------------------------------------------+-------+-----+----------+------+---------------------------------------------------+------+----------------------+------------+--------------------------------------------------------------+--------+--------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------+--------------+------------+--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Afewmomentsmore,andherfatherboreher,drippingand | senseless,to | theladies' | cabin,where, | asisusualincasesofthekind,thereensuedaverywell-meaningandkind-heartedstrifeamongthefemaleoccupantsgenerally,astowhoshoulddothemostthingstomakeadisturbance,andtohinderherrecoveryineverywaypossible.~ |
+| C | Afewmomentsmore,andherfatherboreher,drippingand | senseless,to | theladies' | cabin—where, | asisusualincasesofthekind,thereensuedaverywell-meaningandkind-heartedstrifeamongthefemaleoccupantsgenerally,astowhoshoulddothemostthingstomakeadisturbance,andtohinderherrecoveryineverywaypossible.~ |
+| D | Afewmomentsmore,andherfatherboreher,drippingand | senseless,to | theladies' | cabin,where, | asisusualincasesofthekind,thereensuedaverywell-meaningandkind-heartedstrifeamongthefemaleoccupantsgenerally,astowhoshoulddothemostthingstomakeadisturbance,andtohinderherrecoveryineverywaypossible.~ |
+| E | Afewmomentsmore,andherfatherboreher,drippingand | senseless,to | theladies' | cabin,where, | asisusualincasesofthekind,thereensuedaverywell-meaningandkind-heartedstrifeamongthefemaleoccupantsgenerally,astowhoshoulddothemostthingstomakeadisturbance,andtohinderherrecoveryineverywaypossible.~ |
+| F | Afewmomentsmore,andherfatherboreher,drippingand | senseless,to | theladies' | cabin,where, | asisusualincasesofthekind,thereensuedaverywell-meaningandkind-heartedstrifeamongthefemaleoccupantsgenerally,astowhoshoulddothemostthingstomakeadisturbance,andtohinderherrecoveryineverywaypossible.~ |
++---+-------------------------------------------------+--------------+------------+--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------+--------------+---------------------------------------------------+
+| B | Itwasa | sultry,close | day,thenextday,asthesteamerdrewneartoNewOrleans.~ |
+| C | Itwasa | sultryclose, | day,thenextday,asthesteamerdrewneartoNewOrleans.~ |
+| D | Itwasa | sultry,close | day,thenextday,asthesteamerdrewneartoNewOrleans.~ |
+| E | Itwasa | sultry,close | day,thenextday,asthesteamerdrewneartoNewOrleans.~ |
+| F | Itwasa | sultry,close | day,thenextday,asthesteamerdrewneartoNewOrleans.~ |
++---+--------+--------------+---------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---+---------+----------------------------------------------------------------+--------+-------------------------------------------------------------------------------------------+
+| B | A | general | bustleofexpectationandpreparationwasspreadthroughtheboat;inthe | cabin, | oneandanotherweregatheringtheirthingstogether,andarrangingthem,preparatorytogoingashore.~ |
+| C | A | gentle  | bustleofexpectationandpreparationwasspreadthroughtheboat;inthe | cabin  | oneandanotherweregatheringtheirthingstogether,andarrangingthem,preparatorytogoingashore.~ |
+| D | A | general | bustleofexpectationandpreparationwasspreadthroughtheboat;inthe | cabin, | oneandanotherweregatheringtheirthingstogether,andarrangingthem,preparatorytogoingashore.~ |
+| E | A | general | bustleofexpectationandpreparationwasspreadthroughtheboat;inthe | cabin, | oneandanotherweregatheringtheirthingstogether,andarrangingthem,preparatorytogoingashore.~ |
+| F | A | general | bustleofexpectationandpreparationwasspreadthroughtheboat;inthe | cabin, | oneandanotherweregatheringtheirthingstogether,andarrangingthem,preparatorytogoingashore.~ |
++---+---+---------+----------------------------------------------------------------+--------+-------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------+------------+------------------------------------------------------------+--------------------------------------+
+| B | Thestewardandchambermaid,andall,werebusilyengagedin | cleaning,  | furbishing,andarrangingthesplendidboat,preparatorytoagrand | entree.~                             |
+| C | Thestewardandchambermaid,andall,werebusilyengagedin | cleaning,  | furbishing,andarrangingthesplendidboat,preparatorytoagrand | entree.~                             |
+| D | Thestewardandchambermaid,andall,werebusilyengagedin | cleansing, | furbishing,andarrangingthesplendidboat,preparatorytoagrand | entree.~                             |
+| E | Thestewardandchambermaid,andall,werebusilyengagedin | cleaning,  | furbishing,andarrangingthesplendidboat,preparatorytoagrand | <hi n="start"/>entrée<hi n="end"/>.~ |
+| F | Thestewardandchambermaid,andall,werebusilyengagedin | cleaning,  | furbishing,andarrangingthesplendidboat,preparatorytoagrand | <hi n="start"/>entrée<hi n="end"/>.~ |
++---+-----------------------------------------------------+------------+------------------------------------------------------------+--------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------+------------+------------+-------+------------------------------------------------------+
+| B | OnthelowerdecksatourfriendTom,withhisarmsfolded,and | anxiously, | fromtimeto | time, | turninghiseyestowardsagroupontheothersideoftheboat.~ |
+| C | OnthelowerdecksatourfriendTom,withhisarmsfolded,and | anxiously  | fromtimeto | time  | turninghiseyestowardsagroupontheothersideoftheboat.~ |
+| D | OnthelowerdecksatourfriendTom,withhisarmsfolded,and | anxiously, | fromtimeto | time, | turninghiseyestowardsagroupontheothersideoftheboat.~ |
+| E | OnthelowerdecksatourfriendTom,withhisarmsfolded,and | anxiously, | fromtimeto | time, | turninghiseyestowardsagroupontheothersideoftheboat.~ |
+| F | OnthelowerdecksatourfriendTom,withhisarmsfolded,and | anxiously, | fromtimeto | time, | turninghiseyestowardsagroupontheothersideoftheboat.~ |
++---+-----------------------------------------------------+------------+------------+-------+------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------------+---------------+------------------+
+| B | TherestoodthefairEvangeline,alittlepalerthanthedaybefore,butotherwiseexhibitingnotracesofthe | accidentwhich | hadbefallenher.~ |
+| C | TherestoodthefairEvangeline,alittlepalerthanthedaybefore,butotherwiseexhibitingnotracesofthe | accidentwhich | hadbefallenher.~ |
+| D | TherestoodthefairEvangeline,alittlepalerthanthedaybefore,butotherwiseexhibitingnotracesofthe | accidentwhich | hadbefallenher.~ |
+| E | TherestoodthefairEvangeline,alittlepalerthanthedaybefore,butotherwiseexhibitingnotracesofthe | accidentwhich | hadbefallenher.~ |
+| F | TherestoodthefairEvangeline,alittlepalerthanthedaybefore,butotherwiseexhibitingnotracesofthe | accidentwhich | hadbefallenher.~ |
++---+----------------------------------------------------------------------------------------------+---------------+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------+------------------+-------------------------------------------------------------------------+-------------+--------------------+
+| B | Agraceful, | elegantly-formed | youngmanstoodbyher,carelesslyleaningoneelbowonabaleofcotton,whilealarge | pocket-book | layopenbeforehim.~ |
+| C | Agraceful, | elegantly-formed | youngmanstoodbyher,carelesslyleaningoneelbowonabaleofcotton,whilealarge | pocket-book | layopenbeforehim.~ |
+| D | Agraceful, | elegantly-formed | youngmanstoodbyher,carelesslyleaningoneelbowonabaleofcotton,whilealarge | pocket-book | layopenbeforehim.~ |
+| E | Agraceful, | elegantly-formed | youngmanstoodbyher,carelesslyleaningoneelbowonabaleofcotton,whilealarge | pocketbook  | layopenbeforehim.~ |
+| F | Agraceful, | elegantlyformed  | youngmanstoodbyher,carelesslyleaningoneelbowonabaleofcotton,whilealarge | pocket-book | layopenbeforehim.~ |
++---+------------+------------------+-------------------------------------------------------------------------+-------------+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------+
+| B | Itwasquiteevident,ataglance,thatthegentlemanwasEva'sfather.~ |
+| C | Itwasquiteevident,ataglance,thatthegentlemanwasEva'sfather.~ |
+| D | Itwasquiteevident,ataglance,thatthegentlemanwasEva'sfather.~ |
+| E | Itwasquiteevident,ataglance,thatthegentlemanwasEva'sfather.~ |
+| F | Itwasquiteevident,ataglance,thatthegentlemanwasEva'sfather.~ |
++---+--------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------+----------------------+-----------------------------------+
+| B | Therewasthesamenoblecastofhead,thesamelargeblueeyes,thesame | golden-brownhair;yet | theexpressionwaswhollydifferent.~ |
+| C | Therewasthesamenoblecastofhead,thesamelargeblueeyes,thesame | goldenbrownhair—yet  | theexpressionwaswhollydifferent.~ |
+| D | Therewasthesamenoblecastofhead,thesamelargeblueeyes,thesame | golden-brownhair;yet | theexpressionwaswhollydifferent.~ |
+| E | Therewasthesamenoblecastofhead,thesamelargeblueeyes,thesame | golden-brownhair;yet | theexpressionwaswhollydifferent.~ |
+| F | Therewasthesamenoblecastofhead,thesamelargeblueeyes,thesame | golden-brownhair;yet | theexpressionwaswhollydifferent.~ |
++---+-------------------------------------------------------------+----------------------+-----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------+--------------+---------+-------------------+------------------------------------------------+--------+-----+-----------------+------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Inthelarge,clearblueeyes,thoughinformandcolorexactlysimilar,therewaswantingthat | misty,dreamy | depthof | expression;allwas | clear,bold,andbright,butwithalightwhollyofthis | world: | the | beautifullycut  | mouthhadaproudandsomewhatsarcasticexpression,whileanairoffree-and-easysuperioritysatnotungracefullyineveryturnandmovementofhisfineform.~ |
+| C | Inthelarge,clearblueeyes,thoughinformandcolorexactlysimilar,therewaswantingthat | misty,dreamy | depthof | expression—allwas | clear,bold,andbright,butwithalightwhollyofthis | world; | the | beautifullycut  | mouthhadaproudandsomewhatsarcasticexpression,whileanairoffree-and-easysuperioritysatnotungracefullyineveryturnandmovementofhisfineform.~ |
+| D | Inthelarge,clearblueeyes,thoughinformandcolorexactlysimilar,therewaswantingthat | misty,dreamy | depthof | expression;allwas | clear,bold,andbright,butwithalightwhollyofthis | world: | the | beautifullycut  | mouthhadaproudandsomewhatsarcasticexpression,whileanairoffree-and-easysuperioritysatnotungracefullyineveryturnandmovementofhisfineform.~ |
+| E | Inthelarge,clearblueeyes,thoughinformandcolorexactlysimilar,therewaswantingthat | misty,dreamy | depthof | expression;allwas | clear,bold,andbright,butwithalightwhollyofthis | world: | the | beautifully-cut | mouthhadaproudandsomewhatsarcasticexpression,whileanairoffree-and-easysuperioritysatnotungracefullyineveryturnandmovementofhisfineform.~ |
+| F | Inthelarge,clearblueeyes,thoughinformandcolorexactlysimilar,therewaswantingthat | misty,dreamy | depthof | expression;allwas | clear,bold,andbright,butwithalightwhollyofthis | world: | the | beautifullycut  | mouthhadaproudandsomewhatsarcasticexpression,whileanairoffree-and-easysuperioritysatnotungracefullyineveryturnandmovementofhisfineform.~ |
++---+---------------------------------------------------------------------------------+--------------+---------+-------------------+------------------------------------------------+--------+-----+-----------------+------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Hewaslistening,withagood-humored,negligentair,halfcomic,halfcontemptuous,toHaley,whowasveryvolublyexpatiatingonthequalityofthearticleforwhichtheywerebargaining.~ |
+| C | Hewaslistening,withagood-humored,negligentair,halfcomic,halfcontemptuous,toHaley,whowasveryvolublyexpatiatingonthequalityofthearticleforwhichtheywerebargaining.~ |
+| D | Hewaslistening,withagood-humored,negligentair,halfcomic,halfcontemptuous,toHaley,whowasveryvolublyexpatiatingonthequalityofthearticleforwhichtheywerebargaining.~ |
+| E | Hewaslistening,withagood-humored,negligentair,halfcomic,halfcontemptuous,toHaley,whowasveryvolublyexpatiatingonthequalityofthearticleforwhichtheywerebargaining.~ |
+| F | Hewaslistening,withagood-humored,negligentair,halfcomic,halfcontemptuous,toHaley,whowasveryvolublyexpatiatingonthequalityofthearticleforwhichtheywerebargaining.~ |
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------+--------------------+----+-------+------------------------+
+| B | “AllthemoralandChristianvirtuesboundinblack | morocco,complete!” | he | said, | whenHaleyhadfinished.~ |
+| C | “AllthemoralandChristianvirtuesboundinblack | morocco,complete!” | he | said, | whenHaleyhadfinished.~ |
+| D | “AllthemoralandChristianvirtuesboundinblack | morocco,complete!” | he | said  | whenHaleyhadfinished.~ |
+| E | “AllthemoralandChristianvirtuesboundinblack | morocco,complete!” | he | said, | whenHaleyhadfinished.~ |
+| F | “AllthemoralandChristianvirtuesboundinblack | morocco,complete!” | he | said, | whenHaleyhadfinished.~ |
++---+---------------------------------------------+--------------------+----+-------+------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------+-----------+--------------------------------------------+
+| B | “Well,now,mygoodfellow,what'sthedamage,astheysayin | Kentucky; | inshort,what'stobepaidoutforthisbusiness?~ |
+| C | “Well,now,mygoodfellow,what'sthedamage,astheysayin | Kentucky; | inshort,what'stobepaidoutforthisbusiness?~ |
+| D | “Well,now,mygoodfellow,what'sthedamage,astheysayin | Kentucky; | inshort,what'stobepaidoutforthisbusiness?~ |
+| E | “Well,now,mygoodfellow,what'sthedamage,astheysayin | Kentucky? | inshort,what'stobepaidoutforthisbusiness?~ |
+| F | “Well,now,mygoodfellow,what'sthedamage,astheysayin | Kentucky; | inshort,what'stobepaidoutforthisbusiness?~ |
++---+----------------------------------------------------+-----------+--------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------+-----+-------+
+| B | Howmuchareyougoingtocheat | me, | now?~ |
+| C | Howmuchareyougoingtocheat | me  | now?~ |
+| D | Howmuchareyougoingtocheat | me, | now?~ |
+| E | Howmuchareyougoingtocheat | me, | now?~ |
+| F | Howmuchareyougoingtocheat | me, | now?~ |
++---+---------------------------+-----+-------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------+
+| B | Outwithit!”~ |
+| C | Outwithit!”~ |
+| D | Outwithit!”~ |
+| E | Outwithit!”~ |
+| F | Outwithit!”~ |
++---+--------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------+----------+------------------------------------------+-----+---------------------+------------+------+-----------+
+| B | “Wal,”saidHaley,“ifIshouldsay | thirteen | hundreddollarsforthatarfellow,Ishouldn't | -   | butjustsavemyself;I | shouldn't, | now, | re'ly.”~  |
+| C | “Wal,”saidHaley,“ifIshouldsay | twelve   | hundreddollarsforthatarfellow,Ishouldn't | but | butjustsavemyself;I | shouldn't  | now, | re'ely.”~ |
+| D | “Wal,”saidHaley,“ifIshouldsay | thirteen | hundreddollarsforthatarfellow,Ishouldn't | -   | butjustsavemyself;I | shouldn't  | now, | re'ly.”~  |
+| E | “Wal,”saidHaley,“ifIshouldsay | thirteen | hundreddollarsforthatarfellow,Ishouldn't | -   | butjustsavemyself;I | shouldn't, | now, | re'ly.”~  |
+| F | “Wal,”saidHaley,“ifIshouldsay | thirteen | hundreddollarsforthatarfellow,Ishouldn't | -   | butjustsavemyself;I | shouldn't, | now, | re'ly.”~  |
++---+-------------------------------+----------+------------------------------------------+-----+---------------------+------------+------+-----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------+----------+---------------+------+-----------------------------------------------------------------+
+| B | “Poorfellow!”saidtheyoungman,fixinghiskeen, | mocking  | blueeyeonhim; | “but | Isupposeyou'dletmehavehimforthat,outofaparticularregardforme.”~ |
+| C | “Poorfellow!”saidtheyoungman,fixinghiskeen, | mocking  | blueeyeonhim; | but  | Isupposeyou'dletmehavehimforthat,outofaparticularregardforme.”~ |
+| D | “Poorfellow!”saidtheyoungman,fixinghiskeen, | mocking, | blueeyeonhim; | “but | Isupposeyou'dletmehavehimforthat,outofaparticularregardforme.”~ |
+| E | “Poorfellow!”saidtheyoungman,fixinghiskeen, | mocking  | blueeyeonhim; | “but | Isupposeyou'dletmehavehimforthat,outofaparticularregardforme.”~ |
+| F | “Poorfellow!”saidtheyoungman,fixinghiskeen, | mocking  | blueeyeonhim; | “but | Isupposeyou'dletmehavehimforthat,outofaparticularregardforme.”~ |
++---+---------------------------------------------+----------+---------------+------+-----------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------+
+| B | “Well,theyoungladyhereseemstobesotonhim,andnat'llyenough.”~ |
+| C | “Well,theyoungladyhereseemstobesotonhim,andnat'llyenough.”~ |
+| D | “Well,theyoungladyhereseemstobesotonhim,andnat'llyenough.”~ |
+| E | “Well,theyoungladyhereseemstobesotonhim,andnat'llyenough.”~ |
+| F | “Well,theyoungladyhereseemstobesotonhim,andnat'llyenough.”~ |
++---+-------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+----------------------------------------------------+
+| B | “O!  | certainly,there'sacallonyourbenevolence,myfriend.~ |
+| C | “Oh! | certainly,there'sacallonyourbenevolence,myfriend.~ |
+| D | “O!  | certainly,there'sacallonyourbenevolence,myfriend.~ |
+| E | “O!  | certainly,there'sacallonyourbenevolence,myfriend.~ |
+| F | “O,  | certainly,there'sacallonyourbenevolence,myfriend.~ |
++---+------+----------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------+------------+-------------------------------------------------------------------+
+| B | Now,asamatterofChristiancharity,how | cheapcould | youaffordtolethimgo,toobligeayoungladythat'sparticularsotonhim?”~ |
+| C | Now,asamatterofChristiancharity,how | cheapcould | youaffordtolethimgo,toobligeayoungladythat'sparticularsotonhim?”~ |
+| D | Now,asamatterofChristiancharity,how | cheapcould | youaffordtolethimgo,toobligeayoungladythat'sparticularsotonhim?”~ |
+| E | Now,asamatterofChristiancharity,how | cheapcould | youaffordtolethimgo,toobligeayoungladythat'sparticularsotonhim?”~ |
+| F | Now,asamatterofChristiancharity,how | cheapcould | youaffordtolethimgo,toobligeayoungladythat'sparticularsotonhim?”~ |
++---+-------------------------------------+------------+-------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------+-----------------------------------+-------+------------+----------------------------+--------+------------+
+| B | “Wal, | now,justthinkon't,”saidthetrader; | “just | lookatthem | limbs,—broad-chested,      | strong | asahorse.~ |
+| C | “Wal  | now,justthinkon't,”saidthetrader; | just  | lookatthem | limbs;broad-chested—strong | -      | asahorse.~ |
+| D | “Wal, | now,justthinkon't,”saidthetrader; | “just | lookatthem | limbs,—broad-chested,      | strong | asahorse.~ |
+| E | “Wal, | now,justthinkon't,”saidthetrader; | “just | lookatthem | limbs,—broadchested,       | strong | asahorse.~ |
+| F | “Wal, | now,justthinkon't,”saidthetrader; | “just | lookatthem | limbs,—broad-chested,      | strong | asahorse.~ |
++---+-------+-----------------------------------+-------+------------+----------------------------+--------+------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------+-------------+-----------------------------------+
+| B | Lookathishead;themhighforradsallaysshows | calculatin  | niggers,that'lldoanykindo'thing.~ |
+| C | Lookathishead;themhighforradsallaysshows | calculatin  | niggers,that'lldoanykindo'thing.~ |
+| D | Lookathishead;themhighforradsallaysshows | calculatin  | niggers,that'lldoanykindo'thing.~ |
+| E | Lookathishead;themhighforradsallaysshows | calculatin' | niggers,that'lldoanykindo'thing.~ |
+| F | Lookathishead;themhighforradsallaysshows | calculatin' | niggers,that'lldoanykindo'thing.~ |
++---+------------------------------------------+-------------+-----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------+
+| B | I'vemarkedthatar.~ |
+| C | I'vemarkedthatar.~ |
+| D | I'vemarkedthatar.~ |
+| E | I'vemarkedthatar.~ |
+| F | I'vemarkedthatar.~ |
++---+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+-------------------------------------------------+-------+-------------------------+-----------+------------------------------+-------------+---------------------------------------------------------------------------------+
+| B | Now, | aniggerofthatarheftandbuildisworthconsiderable, | just, | asyoumaysay,forhisbody, | supposin  | he'sstupid;butcometoputinhis | calculatin  | faculties,andthemwhichIcanshowhehasoncommon,why,ofcourse,itmakeshimcomehigher.~ |
+| C | Now  | aniggerofthatarheftandbuildisworthconsiderable, | just  | asyoumaysay,forhisbody, | supposin  | he'sstupid;butcometoputinhis | calculatin  | faculties,andthemwhichIcanshowhehasoncommon,why,ofcourse,itmakeshimcomehigher.~ |
+| D | Now, | aniggerofthatarheftandbuildisworthconsiderable, | just, | asyoumaysay,forhisbody, | supposin  | he'sstupid;butcometoputinhis | calculatin  | faculties,andthemwhichIcanshowhehasoncommon,why,ofcourse,itmakeshimcomehigher.~ |
+| E | Now, | aniggerofthatarheftandbuildisworthconsiderable, | just, | asyoumaysay,forhisbody, | supposin' | he'sstupid;butcometoputinhis | calculatin' | faculties,andthemwhichIcanshowhehasoncommon,why,ofcourse,itmakeshimcomehigher.~ |
+| F | Now, | aniggerofthatarheftandbuildisworthconsiderable, | just, | asyoumaysay,forhisbody, | supposin' | he'sstupid;butcometoputinhis | calculatin' | faculties,andthemwhichIcanshowhehasoncommon,why,ofcourse,itmakeshimcomehigher.~ |
++---+------+-------------------------------------------------+-------+-------------------------+-----------+------------------------------+-------------+---------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------+
+| B | Why,thatarfellowmanagedhismaster'swholefarm.~ |
+| C | Why,thatarfellowmanagedhismaster'swholefarm.~ |
+| D | Why,thatarfellowmanagedhismaster'swholefarm.~ |
+| E | Why,thatarfellowmanagedhismaster'swholefarm.~ |
+| F | Why,thatarfellowmanagedhismaster'swholefarm.~ |
++---+-----------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------+
+| B | Hehasastrornarytalentforbusiness.”~ |
+| C | Hehasastrornarytalentforbusiness.”~ |
+| D | Hehasastrornarytalentforbusiness.”~ |
+| E | Hehasastrornarytalentforbusiness.”~ |
+| F | Hehasastrornarytalentforbusiness.”~ |
++---+-------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------+
+| B | “Bad,bad,verybad;knowsaltogethertoomuch!”saidtheyoungman,withthesamemockingsmileplayingabouthismouth.~ |
+| C | “Bad,bad,verybad;knowsaltogethertoomuch!”saidtheyoungman,withthesamemockingsmileplayingabouthismouth.~ |
+| D | “Bad,bad,verybad;knowsaltogethertoomuch!”saidtheyoungman,withthesamemockingsmileplayingabouthismouth.~ |
+| E | “Bad,bad,verybad;knowsaltogethertoomuch!”saidtheyoungman,withthesamemockingsmileplayingabouthismouth.~ |
+| F | “Bad,bad,verybad;knowsaltogethertoomuch!”saidtheyoungman,withthesamemockingsmileplayingabouthismouth.~ |
++---+--------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------+-----+--------------+
+| B | “Neverwill | do, | intheworld.~ |
+| C | “Neverwill | do  | intheworld.~ |
+| D | “Neverwill | do, | intheworld.~ |
+| E | “Neverwill | do, | intheworld.~ |
+| F | “Neverwill | do, | intheworld.~ |
++---+------------+-----+--------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------+-----------+-----------------------------------------+------------------+
+| B | Yoursmartfellows | arealways | runningoff,stealinghorses,andraisingthe | devilgenerally.~ |
+| C | Yoursmartfellows | arealways | runningoff,stealinghorses,andraisingthe | devilgenerally.~ |
+| D | Yoursmartfellows | arealways | runningoff,stealinghorses,andraisingthe | devilgenerally.~ |
+| E | Yoursmartfellows | arealways | runningoff,stealinghorses,andraisingthe | devilgenerally.~ |
+| F | Yoursmartfellows | arealways | runningoff,stealinghorses,andraisingthe | devilgenerally.~ |
++---+------------------+-----------+-----------------------------------------+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------+
+| B | Ithinkyou'llhavetotakeoffacoupleofhundredforhissmartness.”~ |
+| C | Ithinkyou'llhavetotakeoffacoupleofhundredforhissmartness.”~ |
+| D | Ithinkyou'llhavetotakeoffacoupleofhundredforhissmartness.”~ |
+| E | Ithinkyou'llhavetotakeoffacoupleofhundredforhissmartness.”~ |
+| F | Ithinkyou'llhavetotakeoffacoupleofhundredforhissmartness.”~ |
++---+-------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------+--------+--------------------------------------------------------------------------------------+------------+-------------+----------+-------+---------+----------------+
+| B | “Wal,theremightbesomethinginthatar,ifit | warnt  | forhischaracter;butIcanshowrecommendsfromhismasterandothers,toproveheisoneofyourreal | pious,—the | mosthumble, | prayin,  | pious | crittur | yeeverdidsee.~ |
+| C | “Wal,theremightbesomethinginthatar,ifit | warnt  | forhischaracter;butIcanshowrecommendsfromhismasterandothers,toproveheisoneofyourreal | pious—the  | mosthumble, | prayin,  | pious | crittur | yeeverdidsee.~ |
+| D | “Wal,theremightbesomethinginthatar,ifit | warnt  | forhischaracter;butIcanshowrecommendsfromhismasterandothers,toproveheisoneofyourreal | pious,—the | mosthumble, | prayin,  | pious | crittur | yeeverdidsee.~ |
+| E | “Wal,theremightbesomethinginthatar,ifit | warn't | forhischaracter;butIcanshowrecommendsfromhismasterandothers,toproveheisoneofyourreal | pious,—the | mosthumble, | prayin', | pious | critter | yeeverdidsee.~ |
+| F | “Wal,theremightbesomethinginthatar,ifit | warn't | forhischaracter;butIcanshowrecommendsfromhismasterandothers,toproveheisoneofyourreal | pious,—the | mosthumble, | prayin', | pious | crittur | yeeverdidsee.~ |
++---+-----------------------------------------+--------+--------------------------------------------------------------------------------------+------------+-------------+----------+-------+---------+----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------+
+| B | Why,he'sbeencalledapreacherinthempartshecamefrom.”~ |
+| C | Why,he'sbeencalledapreacherinthempartshecamefrom.”~ |
+| D | Why,he'sbeencalledapreacherinthempartshecamefrom.”~ |
+| E | Why,he'sbeencalledapreacherinthempartshecamefrom.”~ |
+| F | Why,he'sbeencalledapreacherinthempartshecamefrom.”~ |
++---+-----------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------+
+| B | “AndImightusehimforafamilychaplain,possibly,”addedtheyoungman,dryly.~ |
+| C | “AndImightusehimforafamilychaplain,possibly,”addedtheyoungman,dryly.~ |
+| D | “AndImightusehimforafamilychaplain,possibly,”addedtheyoungman,dryly.~ |
+| E | “AndImightusehimforafamilychaplain,possibly,”addedtheyoungman,dryly.~ |
+| F | “AndImightusehimforafamilychaplain,possibly,”addedtheyoungman,dryly.~ |
++---+-----------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------+
+| B | “That'squiteanidea.~ |
+| C | “That'squiteanidea.~ |
+| D | “That'squiteanidea.~ |
+| E | “That'squiteanidea.~ |
+| F | “That'squiteanidea.~ |
++---+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------+
+| B | Religionisaremarkablyscarcearticleatourhouse.”~ |
+| C | Religionisaremarkablyscarcearticleatourhouse.”~ |
+| D | Religionisaremarkablyscarcearticleatourhouse.”~ |
+| E | Religionisaremarkablyscarcearticleatourhouse.”~ |
+| F | Religionisaremarkablyscarcearticleatourhouse.”~ |
++---+-------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------+--------+
+| B | “You'rejoking, | now.”~ |
+| C | “You'rjoking   | now.”~ |
+| D | “You'rejoking, | now.”~ |
+| E | “You'rejoking, | now.”~ |
+| F | “You'rejoking, | now.”~ |
++---+----------------+--------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------+
+| B | “HowdoyouknowIam?~ |
+| C | “HowdoyouknowIam?~ |
+| D | “HowdoyouknowIam?~ |
+| E | “HowdoyouknowIam?~ |
+| F | “HowdoyouknowIam?~ |
++---+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------+
+| B | Didn'tyoujustwarranthimforapreacher?~ |
+| C | Didn'tyoujustwarranthimforapreacher?~ |
+| D | Didn'tyoujustwarranthimforapreacher?~ |
+| E | Didn'tyoujustwarranthimforapreacher?~ |
+| F | Didn'tyoujustwarranthimforapreacher?~ |
++---+---------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------+
+| B | Hashebeenexaminedbyanysynodorcouncil?~ |
+| C | Hashebeenexaminedbyanysynodorcouncil?~ |
+| D | Hashebeenexaminedbyanysynodorcouncil?~ |
+| E | Hashebeenexaminedbyanysynodorcouncil?~ |
+| F | Hashebeenexaminedbyanysynodorcouncil?~ |
++---+----------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------+
+| B | Come,handoveryourpapers.”~ |
+| C | Come,handoveryourpapers.”~ |
+| D | Come,handoveryourpapers.”~ |
+| E | Come,handoveryourpapers.”~ |
+| F | Come,handoveryourpapers.”~ |
++---+----------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------+---------+-------------------------------------------------------------------------------------------------+-------------+-------+---------------+--------------------------------------------------------------------+-----+---------------------------------------------------+-------------+
+| B | Ifthetraderhadnotbeensure,byacertaingood-humoredtwinkleinthelargeblueeye,thatallthisbanterwas | sure,in | thelongrun,toturnoutacashconcern,hemighthavebeensomewhatoutofpatience;asitwas,helaiddownagreasy | pocket-book | onthe | cotton-bales, | andbegananxiouslystudyingovercertainpapersinit,theyoungmanstanding | by, | thewhile,lookingdownonhimwithanairofcareless,easy | drollery.~  |
+| C | Ifthetraderhadnotbeensure,byacertaingood-humoredtwinkleinthelargeblueeye,thatallthisbanterwas | sure,in | thelongrun,toturnoutacashconcern,hemighthavebeensomewhatoutofpatience;asitwas,helaiddownagreasy | pocket-book | onthe | cottonbales,  | andbegananxiouslystudyingovercertainpapersinit,theyoungmanstanding | by  | thewhile,lookingdownonhimwithanairofcareless,easy | drollery.”~ |
+| D | Ifthetraderhadnotbeensure,byacertaingood-humoredtwinkleinthelargeblueeye,thatallthisbanterwas | sure,in | thelongrun,toturnoutacashconcern,hemighthavebeensomewhatoutofpatience;asitwas,helaiddownagreasy | pocket-book | onthe | cotton-bales, | andbegananxiouslystudyingovercertainpapersinit,theyoungmanstanding | by, | thewhile,lookingdownonhimwithanairofcareless,easy | drollery.~  |
+| E | Ifthetraderhadnotbeensure,byacertaingood-humoredtwinkleinthelargeblueeye,thatallthisbanterwas | sure,in | thelongrun,toturnoutacashconcern,hemighthavebeensomewhatoutofpatience;asitwas,helaiddownagreasy | pocketbook  | onthe | cottonbales,  | andbegananxiouslystudyingovercertainpapersinit,theyoungmanstanding | by, | thewhile,lookingdownonhimwithanairofcareless,easy | drollery.~  |
+| F | Ifthetraderhadnotbeensure,byacertaingood-humoredtwinkleinthelargeblueeye,thatallthisbanterwas | sure,in | thelongrun,toturnoutacashconcern,hemighthavebeensomewhatoutofpatience;asitwas,helaiddownagreasy | pocket-book | onthe | cotton-bales, | andbegananxiouslystudyingovercertainpapersinit,theyoungmanstanding | by, | thewhile,lookingdownonhimwithanairofcareless,easy | drollery.~  |
++---+-----------------------------------------------------------------------------------------------+---------+-------------------------------------------------------------------------------------------------+-------------+-------+---------------+--------------------------------------------------------------------+-----+---------------------------------------------------+-------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------+------+----------------------------------------------------------------------------------+--------+-------------+-----------+-------------------------+
+| B | “Papa,dobuy | him! | it'snomatterwhatyoupay,”whisperedEva,softly,gettinguponapackage,andputtingherarm | around | herfather's | neck.“You | havemoneyenough,Iknow.~ |
+| C | “Papa,dobuy | him; | it'snomatterwhatyoupay,”whisperedEva,softly,gettinguponapackage,andputtingherarm | round  | herfather's | neck;“you | havemoneyenough,Iknow.~ |
+| D | “Papa,dobuy | him! | it'snomatterwhatyoupay,”whisperedEva,softly,gettinguponapackage,andputtingherarm | around | herfather's | neck.“You | havemoneyenough,Iknow.~ |
+| E | “Papa,dobuy | him! | it'snomatterwhatyoupay,”whisperedEva,softly,gettinguponapackage,andputtingherarm | around | herfather's | neck.“You | havemoneyenough,Iknow.~ |
+| F | “Papa,dobuy | him! | it'snomatterwhatyoupay,”whisperedEva,softly,gettinguponapackage,andputtingherarm | around | herfather's | neck.“You | havemoneyenough,Iknow.~ |
++---+-------------+------+----------------------------------------------------------------------------------+--------+-------------+-----------+-------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------+
+| B | Iwanthim.”~ |
+| C | Iwanthim.”~ |
+| D | Iwanthim.”~ |
+| E | Iwanthim.”~ |
+| F | Iwanthim.”~ |
++---+-------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------+---------+
+| B | “Whatfor, | pussy?~ |
+| C | “Whatfor, | pussy?~ |
+| D | “Whatfor, | pussy?~ |
+| E | “Whatfor, | Pussy?~ |
+| F | “Whatfor, | pussy?~ |
++---+-----------+---------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------+-------------+-----+----------------+-----------+
+| B | Areyougoingtousehimfora | rattle-box, | ora | rocking-horse, | orwhat?”~ |
+| C | Areyougoingtousehimfora | rattle-box, | ora | rocking-horse, | orwhat?”~ |
+| D | Areyougoingtousehimfora | rattle-box, | ora | rocking-horse, | orwhat?”~ |
+| E | Areyougoingtousehimfora | rattlebox,  | ora | rockinghorse,  | orwhat?”~ |
+| F | Areyougoingtousehimfora | rattle-box, | ora | rocking-horse, | orwhat?”~ |
++---+-------------------------+-------------+-----+----------------+-----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------+
+| B | “Iwanttomakehimhappy.”~ |
+| C | “Iwanttomakehimhappy.”~ |
+| D | “Iwanttomakehimhappy.”~ |
+| E | “Iwanttomakehimhappy.”~ |
+| F | “Iwanttomakehimhappy.”~ |
++---+-------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------+--------------+
+| B | “Anoriginalreason, | certainly.”~ |
+| C | “Anoriginalreason, | certainly!”~ |
+| D | “Anoriginalreason, | certainly.”~ |
+| E | “Anoriginalreason, | certainly.”~ |
+| F | “Anoriginalreason, | certainly.”~ |
++---+--------------------+--------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------------------+
+| B | Herethetraderhandedupacertificate,signedbyMr.Shelby,whichtheyoungmantookwiththetipsofhislongfingers,andglancedovercarelessly.~ |
+| C | Herethetraderhandedupacertificate,signedbyMr.Shelby,whichtheyoungmantookwiththetipsofhislongfingers,andglancedovercarelessly.~ |
+| D | Herethetraderhandedupacertificate,signedbyMr.Shelby,whichtheyoungmantookwiththetipsofhislongfingers,andglancedovercarelessly.~ |
+| E | Herethetraderhandedupacertificate,signedbyMr.Shelby,whichtheyoungmantookwiththetipsofhislongfingers,andglancedovercarelessly.~ |
+| F | Herethetraderhandedupacertificate,signedbyMr.Shelby,whichtheyoungmantookwiththetipsofhislongfingers,andglancedovercarelessly.~ |
++---+--------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------+
+| B | “Agentlemanlyhand,”hesaid,“andwellspelt,too.~ |
+| C | “Agentlemanlyhand,”hesaid,“andwellspelt,too.~ |
+| D | “Agentlemanlyhand,”hesaid,“andwellspelt,too.~ |
+| E | “Agentlemanlyhand,”hesaid,“andwellspelt,too.~ |
+| F | “Agentlemanlyhand,”hesaid,“andwellspelt,too.~ |
++---+-----------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------------------------------------------+-------------+------------------------------------+-----------------+------------------------------------------------------------------+------------+----------------+
+| B | Well,now,butI'mnotsure,afterall,aboutthisreligion,”saidhe,theoldwickedexpressionreturningtohiseye;“thecountryisalmostruinedwithpiouswhite | people:such | piouspoliticiansaswehavejustbefore | elections,—such | piousgoingsoninalldepartmentsofchurchandstate,thatafellowdoesnot | knowwho'll | cheathimnext.~ |
+| C | Well,now,butI'mnotsure,afterall,aboutthisreligion,”saidhe,theoldwickedexpressionreturningtohiseye;“thecountryisalmostruinedwithpiouswhite | people—such | piouspoliticiansaswehavejustbefore | elections—such  | piousgoingsoninalldepartmentsofchurchandstate,thatafellowdoesnot | knowwho'll | cheathimnext.~ |
+| D | Well,now,butI'mnotsure,afterall,aboutthisreligion,”saidhe,theoldwickedexpressionreturningtohiseye;“thecountryisalmostruinedwithpiouswhite | people:such | piouspoliticiansaswehavejustbefore | elections,—such | piousgoingsoninalldepartmentsofchurchandstate,thatafellowdoesnot | knowwho'll | cheathimnext.~ |
+| E | Well,now,butI'mnotsure,afterall,aboutthisreligion,”saidhe,theoldwickedexpressionreturningtohiseye;“thecountryisalmostruinedwithpiouswhite | people:such | piouspoliticiansaswehavejustbefore | elections,—such | piousgoingsoninalldepartmentsofchurchandstate,thatafellowdoesnot | knowwho'll | cheathimnext.~ |
+| F | Well,now,butI'mnotsure,afterall,aboutthisreligion,”saidhe,theoldwickedexpressionreturningtohiseye;“thecountryisalmostruinedwithpiouswhite | people:such | piouspoliticiansaswehavejustbefore | elections,—such | piousgoingsoninalldepartmentsofchurchandstate,thatafellowdoesnot | knowwho'll | cheathimnext.~ |
++---+-------------------------------------------------------------------------------------------------------------------------------------------+-------------+------------------------------------+-----------------+------------------------------------------------------------------+------------+----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------+
+| B | Idon'tknow,either,aboutreligion'sbeingupinthemarket,justnow.~ |
+| C | Idon'tknow,either,aboutreligion'sbeingupinthemarket,justnow.~ |
+| D | Idon'tknow,either,aboutreligion'sbeingupinthemarket,justnow.~ |
+| E | Idon'tknow,either,aboutreligion'sbeingupinthemarket,justnow.~ |
+| F | Idon'tknow,either,aboutreligion'sbeingupinthemarket,justnow.~ |
++---+---------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------+
+| B | Ihavenotlookedinthepaperslately,toseehowitsells.~ |
+| C | Ihavenotlookedinthepaperslately,toseehowitsells.~ |
+| D | Ihavenotlookedinthepaperslately,toseehowitsells.~ |
+| E | Ihavenotlookedinthepaperslately,toseehowitsells.~ |
+| F | Ihavenotlookedinthepaperslately,toseehowitsells.~ |
++---+---------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------+------+-------------+
+| B | Howmanyhundreddollars,now,doyouputonfor | this | religion?”~ |
+| C | Howmanyhundreddollars,now,doyouputonfor | his  | religion?”~ |
+| D | Howmanyhundreddollars,now,doyouputonfor | this | religion?”~ |
+| E | Howmanyhundreddollars,now,doyouputonfor | this | religion?”~ |
+| F | Howmanyhundreddollars,now,doyouputonfor | this | religion?”~ |
++---+-----------------------------------------+------+-------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------+---------+---------------------+------------+----------------------------------------------------------+
+| B | “Youliketobea | jokin,  | now,”saidthetrader; | “but,then, | there's<hi n="start"/>sense<hi n="end"/>underallthatar.~ |
+| C | “Youliketobea | jokin,  | now,”saidthetrader; | “butthen   | there's<hi n="start"/>sense<hi n="end"/>underallthatar.~ |
+| D | “Youliketobea | jokin,  | now,”saidthetrader; | “but,then, | there's<hi n="start"/>sense<hi n="end"/>underallthatar.~ |
+| E | “Youliketobea | jokin', | now,”saidthetrader; | “but,then, | there's<hi n="start"/>sense<hi n="end"/>underallthatar.~ |
+| F | “Youliketobea | jokin', | now,”saidthetrader; | “but,then, | there's<hi n="start"/>sense<hi n="end"/>underallthatar.~ |
++---+---------------+---------+---------------------+------------+----------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------+
+| B | Iknowthere'sdifferencesinreligion.~ |
+| C | Iknowthere'sdifferencesinreligion.~ |
+| D | Iknowthere'sdifferencesinreligion.~ |
+| E | Iknowthere'sdifferencesinreligion.~ |
+| F | Iknowthere'sdifferencesinreligion.~ |
++---+-------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------+------------+-------------+---------+---------------+------+-----------------+------------+----+------+---------------------+------------+-------+-------+--------+----------+------------------------------------------------------+---------+-------------------------------------+-----+----------------------------------------------------------------------------------------+
+| B | Somekindsis | mis'rable: | there'syour | meetin  | pious;there's | your | singin,roarin   | pious;them | ar | an't | noaccount,inblackor | white;—but | these | rayly | is;and | I'veseen | itinniggersasoftenasany,yourrailsoftly,quiet,stiddy, | honest, | pious,thatthehullworldcouldn'ttempt | 'em | todonothingthattheythinksiswrong;andyeseeinthisletterwhatTom'soldmastersaysabouthim.”~ |
+| C | Somekindsis | mis'rable; | there'syour | meetin  | pious—there's | your | singin,roarin   | pious—them | ar | aint | noaccount,inblackor | white,but  | these | rayly | is;and | I'veseen | itinniggersasoftenasany,yourrailsoftly,quiet,stiddy, | honest  | pious,thatthehullworldcouldn'ttempt | em  | todonothingthattheythinksiswrong;andyeseeinthisletterwhatTom'soldmastersaysabouthim.”~ |
+| D | Somekindsis | mis'rable: | there'syour | meetin  | pious;there's | your | singin,roarin   | pious;them | ar | an't | noaccount,inblackor | white;—but | these | rayly | is;and | I'veseen | itinniggersasoftenasany,yourrailsoftly,quiet,stiddy, | honest, | pious,thatthehullworldcouldn'ttempt | 'em | todonothingthattheythinksiswrong;andyeseeinthisletterwhatTom'soldmastersaysabouthim.”~ |
+| E | Somekindsis | mis'rable: | there'syour | meetin' | pious;there's | your | singin',roarin' | pious;them | ar | an't | noaccount,inblackor | white;—but | these | raily | is;and | I'veseen | itinniggersasoftenasany,yourrailsoftly,quiet,stiddy, | honest, | pious,thatthehullworldcouldn'ttempt | 'em | todonothingthattheythinksiswrong;andyeseeinthisletterwhatTom'soldmastersaysabouthim.”~ |
+| F | Somekindsis | mis'rable: | there'syour | meetin' | pious;there's | your | singin',roarin' | pious;them | ar | an't | noaccount,inblackor | white;—but | these | rayly | is;and | I'veseen | itinniggersasoftenasany,yourrailsoftly,quiet,stiddy, | honest  | pious,thatthehullworldcouldn'ttempt | 'em | todonothingthattheythinksiswrong;andyeseeinthisletterwhatTom'soldmastersaysabouthim.”~ |
++---+-------------+------------+-------------+---------+---------------+------+-----------------+------------+----+------+---------------------+------------+-------+-------+--------+----------+------------------------------------------------------+---------+-------------------------------------+-----+----------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | “Now,”saidtheyoungman,stoopinggravelyoverhisbookofbills,“ifyoucanassuremethatIreallycanbuy<hi n="start"/>this<hi n="end"/>kindofpious,andthatitwillbesetdowntomyaccountinthebookupabove,assomethingbelongingtome,Iwouldn'tcareifIdidgoalittleextraforit.~ |
+| C | “Now,”saidtheyoungman,stoopinggravelyoverhisbookofbills,“ifyoucanassuremethatIreallycanbuy<hi n="start"/>this<hi n="end"/>kindofpious,andthatitwillbesetdowntomyaccountinthebookupabove,assomethingbelongingtome,Iwouldn'tcareifIdidgoalittleextraforit.~ |
+| D | “Now,”saidtheyoungman,stoopinggravelyoverhisbookofbills,“ifyoucanassuremethatIreallycanbuy<hi n="start"/>this<hi n="end"/>kindofpious,andthatitwillbesetdowntomyaccountinthebookupabove,assomethingbelongingtome,Iwouldn'tcareifIdidgoalittleextraforit.~ |
+| E | “Now,”saidtheyoungman,stoopinggravelyoverhisbookofbills,“ifyoucanassuremethatIreallycanbuy<hi n="start"/>this<hi n="end"/>kindofpious,andthatitwillbesetdowntomyaccountinthebookupabove,assomethingbelongingtome,Iwouldn'tcareifIdidgoalittleextraforit.~ |
+| F | “Now,”saidtheyoungman,stoopinggravelyoverhisbookofbills,“ifyoucanassuremethatIreallycanbuy<hi n="start"/>this<hi n="end"/>kindofpious,andthatitwillbesetdowntomyaccountinthebookupabove,assomethingbelongingtome,Iwouldn'tcareifIdidgoalittleextraforit.~ |
++---+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----+------+--------+
+| B | How | d'ye | say?”~ |
+| C | How | d'ye | say?”~ |
+| D | How | d'ye | say?”~ |
+| E | How | d'ye | say?”~ |
+| F | How | d'ye | say?”~ |
++---+-----+------+--------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------+
+| B | “Wal,raily,Ican'tdothat,”saidthetrader.~ |
+| C | “Wal,raily,Ican'tdothat,”saidthetrader.~ |
+| D | “Wal,raily,Ican'tdothat,”saidthetrader.~ |
+| E | “Wal,raily,Ican'tdothat,”saidthetrader.~ |
+| F | “Wal,raily,Ican'tdothat,”saidthetrader.~ |
++---+------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------+----------+-----------------------------------+-------+---------------------+
+| B | “I'ma | thinkin  | thateveryman'llhavetohangonhisown | hook, | inthemarquarters.”~ |
+| C | “I'ma | thinkin  | thateveryman'llhavetohangonhisown | hook  | inthemarquarters.”~ |
+| D | “I'ma | thinkin  | thateveryman'llhavetohangonhisown | hook, | inthemarquarters.”~ |
+| E | “I'ma | thinkin' | thateveryman'llhavetohangonhisown | hook, | inthemarquarters.”~ |
+| F | “I'ma | thinkin' | thateveryman'llhavetohangonhisown | hook, | inthemarquarters.”~ |
++---+-------+----------+-----------------------------------+-------+---------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------+-----------+-----------------------------------------------------------------------------+
+| B | “Ratherhardonafellowthatpaysextraonreligion,andcan'ttradewithitinthestatewherehewantsit | most,an't | it,now?”saidtheyoungman,whohadbeenmakingoutarollofbillswhilehewasspeaking.~ |
+| C | “Ratherhardonafellowthatpaysextraonreligion,andcan'ttradewithitinthestatewherehewantsit | most—aint | it,now?”saidtheyoungman,whohadbeenmakingoutarollofbillswhilehewasspeaking.~ |
+| D | “Ratherhardonafellowthatpaysextraonreligion,andcan'ttradewithitinthestatewherehewantsit | most,an't | it,now?”saidtheyoungman,whohadbeenmakingoutarollofbillswhilehewasspeaking.~ |
+| E | “Ratherhardonafellowthatpaysextraonreligion,andcan'ttradewithitinthestatewherehewantsit | most,an't | it,now?”saidtheyoungman,whohadbeenmakingoutarollofbillswhilehewasspeaking.~ |
+| F | “Ratherhardonafellowthatpaysextraonreligion,andcan'ttradewithitinthestatewherehewantsit | most,an't | it,now?”saidtheyoungman,whohadbeenmakingoutarollofbillswhilehewasspeaking.~ |
++---+-----------------------------------------------------------------------------------------+-----------+-----------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------+---------------------------------------------------------------+
+| B | “There, | countyourmoney,oldboy!”headded,ashehandedtherolltothetrader.~ |
+| C | There,  | countyourmoney,oldboy!”headded,ashehandedtherolltothetrader.~ |
+| D | “There, | countyourmoney,oldboy!”headded,ashehandedtherolltothetrader.~ |
+| E | “There, | countyourmoney,oldboy!”headded,ashehandedtherolltothetrader.~ |
+| F | “There, | countyourmoney,oldboy!”headded,ashehandedtherolltothetrader.~ |
++---+---------+---------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------------------+--------+--------+----------+-------------------------+
+| B | “Allright,”saidHaley,hisfacebeamingwithdelight;andpullingoutanoldinkhorn,heproceededtofilloutabillofsale, | which, | inafew | moments, | hehandedtotheyoungman.~ |
+| C | “Allright,”saidHaley,hisfacebeamingwithdelight;andpullingoutanoldinkhorn,heproceededtofilloutabillofsale, | which  | inafew | moments  | hehandedtotheyoungman.~ |
+| D | “Allright,”saidHaley,hisfacebeamingwithdelight;andpullingoutanoldinkhorn,heproceededtofilloutabillofsale, | which, | inafew | moments, | hehandedtotheyoungman.~ |
+| E | “Allright,”saidHaley,hisfacebeamingwithdelight;andpullingoutanoldinkhorn,heproceededtofilloutabillofsale, | which, | inafew | moments, | hehandedtotheyoungman.~ |
+| F | “Allright,”saidHaley,hisfacebeamingwithdelight;andpullingoutanoldinkhorn,heproceededtofilloutabillofsale, | which, | inafew | moments, | hehandedtotheyoungman.~ |
++---+-----------------------------------------------------------------------------------------------------------+--------+--------+----------+-------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------------+
+| B | “Iwonder,now,ifIwasdividedupandinventoried,”saidthelatter,asheranoverthepaper,“howmuchImightbring.~ |
+| C | “Iwonder,now,ifIwasdividedupandinventoried,”saidthelatter,asheranoverthepaper,“howmuchImightbring.~ |
+| D | “Iwonder,now,ifIwasdividedupandinventoried,”saidthelatter,asheranoverthepaper,“howmuchImightbring.~ |
+| E | “Iwonder,now,ifIwasdividedupandinventoried,”saidthelatter,asheranoverthepaper,“howmuchImightbring.~ |
+| F | “Iwonder,now,ifIwasdividedupandinventoried,”saidthelatter,asheranoverthepaper,“howmuchImightbring.~ |
++---+-----------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------+-------+------------------------------------------------------------------------------------------------------+
+| B | Saysomuchfortheshapeofmyhead,somuchfor | ahigh | forehead,somuchforarms,andhands,andlegs,andthensomuchforeducation,learning,talent,honesty,religion!~ |
+| C | Saysomuchfortheshapeofmyhead,somuchfor | ahigh | forehead,somuchforarms,andhands,andlegs,andthensomuchforeducation,learning,talent,honesty,religion!~ |
+| D | Saysomuchfortheshapeofmyhead,somuchfor | ahigh | forehead,somuchforarms,andhands,andlegs,andthensomuchforeducation,learning,talent,honesty,religion!~ |
+| E | Saysomuchfortheshapeofmyhead,somuchfor | ahigh | forehead,somuchforarms,andhands,andlegs,andthensomuchforeducation,learning,talent,honesty,religion!~ |
+| F | Saysomuchfortheshapeofmyhead,somuchfor | ahigh | forehead,somuchforarms,andhands,andlegs,andthensomuchforeducation,learning,talent,honesty,religion!~ |
++---+----------------------------------------+-------+------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------+
+| B | Blessme!therewouldbesmallchargeonthatlast,I'mthinking.~ |
+| C | Blessme!therewouldbesmallchargeonthatlast,I'mthinking.~ |
+| D | Blessme!therewouldbesmallchargeonthatlast,I'mthinking.~ |
+| E | Blessme!therewouldbesmallchargeonthatlast,I'mthinking.~ |
+| F | Blessme!therewouldbesmallchargeonthatlast,I'mthinking.~ |
++---+---------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------------------------------+----------------------+-----------------+----------------------------------------------+
+| B | Butcome,Eva,”hesaid;andtakingthehandofhisdaughter,hesteppedacrosstheboat,andcarelesslyputtingthetipofhisfingerunderTom'schin, | said,good-humoredly, | -               | “Lookup,Tom,andseehowyoulikeyournewmaster.”~ |
+| C | Butcome,Eva,”hesaid;andtakingthehandofhisdaughter,hesteppedacrosstheboat,andcarelesslyputtingthetipofhisfingerunderTom'schin, | said                 | good-humoredly, | “Lookup,Tom,andseehowyoulikeyournewmaster.”~ |
+| D | Butcome,Eva,”hesaid;andtakingthehandofhisdaughter,hesteppedacrosstheboat,andcarelesslyputtingthetipofhisfingerunderTom'schin, | said,                | good-humoredly, | “Lookup,Tom,andseehowyoulikeyournewmaster.”~ |
+| E | Butcome,Eva,”hesaid;andtakingthehandofhisdaughter,hesteppedacrosstheboat,andcarelesslyputtingthetipofhisfingerunderTom'schin, | said,                | goodhumoredly,  | “Lookup,Tom,andseehowyoulikeyournewmaster.”~ |
+| F | Butcome,Eva,”hesaid;andtakingthehandofhisdaughter,hesteppedacrosstheboat,andcarelesslyputtingthetipofhisfingerunderTom'schin, | said,                | good-humoredly, | “Lookup,Tom,andseehowyoulikeyournewmaster.”~ |
++---+-------------------------------------------------------------------------------------------------------------------------------+----------------------+-----------------+----------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------+
+| B | Tomlookedup.~ |
+| C | Tomlookedup.~ |
+| D | Tomlookedup.~ |
+| E | Tomlookedup.~ |
+| F | Tomlookedup.~ |
++---+---------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------+-----------+-----------------------------------------------------------------+-----------+
+| B | Itwasnotinnaturetolookintothatgay,young,handsomeface,withoutafeelingof | pleasure; | andTomfeltthetearsstartinhiseyesashesaid,heartily,“Godblessyou, | Mas'r!”~  |
+| C | Itwasnotinnaturetolookintothatgay,young,handsomeface,withoutafeelingof | pleasure, | andTomfeltthetearsstartinhiseyesashesaid,heartily,“Godblessyou, | mass'r!”~ |
+| D | Itwasnotinnaturetolookintothatgay,young,handsomeface,withoutafeelingof | pleasure; | andTomfeltthetearsstartinhiseyesashesaid,heartily,“Godblessyou, | Mas'r!”~  |
+| E | Itwasnotinnaturetolookintothatgay,young,handsomeface,withoutafeelingof | pleasure; | andTomfeltthetearsstartinhiseyesashesaid,heartily,“Godblessyou, | mas'r!”~  |
+| F | Itwasnotinnaturetolookintothatgay,young,handsomeface,withoutafeelingof | pleasure; | andTomfeltthetearsstartinhiseyesashesaid,heartily,“Godblessyou, | Mas'r!”~  |
++---+------------------------------------------------------------------------+-----------+-----------------------------------------------------------------+-----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------+
+| B | “Well,Ihopehewill.~ |
+| C | “Well,Ihopehewill.~ |
+| D | “Well,Ihopehewill.~ |
+| E | “Well,Ihopehewill.~ |
+| F | “Well,Ihopehewill.~ |
++---+---------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------+
+| B | What'syourname?~ |
+| C | What'syourname?~ |
+| D | What'syourname?~ |
+| E | What'syourname?~ |
+| F | What'syourname?~ |
++---+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------+
+| B | Tom?~ |
+| C | Tom?~ |
+| D | Tom?~ |
+| E | Tom?~ |
+| F | Tom?~ |
++---+-------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------+---------+--------------------------+
+| B | Quiteaslikelytodoitforyour | asking  | asmine,fromallaccounts.~ |
+| C | Quiteaslikelytodoitforyour | asking, | asmine,fromallaccounts.~ |
+| D | Quiteaslikelytodoitforyour | asking  | asmine,fromallaccounts.~ |
+| E | Quiteaslikelytodoitforyour | asking  | asmine,fromallaccounts.~ |
+| F | Quiteaslikelytodoitforyour | asking  | asmine,fromallaccounts.~ |
++---+----------------------------+---------+--------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------+
+| B | Canyoudrivehorses,Tom?”~ |
+| C | Canyoudrivehorses,Tom?”~ |
+| D | Canyoudrivehorses,Tom?”~ |
+| E | Canyoudrivehorses,Tom?”~ |
+| F | Canyoudrivehorses,Tom?”~ |
++---+--------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------+
+| B | “I'vebeenallaysusedtohorses,”saidTom.~ |
+| C | “I'vebeenallaysusedtohorses,”saidTom.~ |
+| D | “I'vebeenallaysusedtohorses,”saidTom.~ |
+| E | “I'vebeenallaysusedtohorses,”saidTom.~ |
+| F | “I'vebeenallaysusedtohorses,”saidTom.~ |
++---+----------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------+---------------------+--------+
+| B | “Mas'r  | Shelbyraisedheapson | 'em.”~ |
+| C | “Mass'r | Shelbyraisedheapson | em.”~  |
+| D | “Mas'r  | Shelbyraisedheapson | 'em.”~ |
+| E | “Mas'r  | Shelbyraisedheapson | 'em.”~ |
+| F | “Mas'r  | Shelbyraisedheapson | 'em.”~ |
++---+---------+---------------------+--------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------------+
+| B | “Well,IthinkIshallputyouincoachy,onconditionthatyouwon'tbedrunkmorethanonceaweek,unlessincasesofemergency,Tom.”~ |
+| C | “Well,IthinkIshallputyouincoachy,onconditionthatyouwon'tbedrunkmorethanonceaweek,unlessincasesofemergency,Tom.”~ |
+| D | “Well,IthinkIshallputyouincoachy,onconditionthatyouwon'tbedrunkmorethanonceaweek,unlessincasesofemergency,Tom.”~ |
+| E | “Well,IthinkIshallputyouincoachy,onconditionthatyouwon'tbedrunkmorethanonceaweek,unlessincasesofemergency,Tom.”~ |
+| F | “Well,IthinkIshallputyouincoachy,onconditionthatyouwon'tbedrunkmorethanonceaweek,unlessincasesofemergency,Tom.”~ |
++---+------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------+-----------+
+| B | Tomlookedsurprised,andratherhurt,andsaid,“Ineverdrink, | Mas'r.”~  |
+| C | Tomlookedsurprised,andratherhurt,andsaid,“Ineverdrink, | mass'r.”~ |
+| D | Tomlookedsurprised,andratherhurt,andsaid,“Ineverdrink, | Mas'r.”~  |
+| E | Tomlookedsurprised,andratherhurt,andsaid,“Ineverdrink, | mas'r.”~  |
+| F | Tomlookedsurprised,andratherhurt,andsaid,“Ineverdrink, | Mas'r.”~  |
++---+--------------------------------------------------------+-----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------+---------+----------------+
+| B | “I'veheardthatstorybefore, | Tom;but | thenwe'llsee.~ |
+| C | “I'veheardthatstorybefore, | Tom—but | thenwe'llsee.~ |
+| D | “I'veheardthatstorybefore, | Tom;but | thenwe'llsee.~ |
+| E | “I'veheardthatstorybefore, | Tom;but | thenwe'llsee.~ |
+| F | “I'veheardthatstorybefore, | Tom;but | thenwe'llsee.~ |
++---+----------------------------+---------+----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------+
+| B | Itwillbeaspecialaccommodationtoallconcerned,ifyoudon't.~ |
+| C | Itwillbeaspecialaccommodationtoallconcerned,ifyoudon't.~ |
+| D | Itwillbeaspecialaccommodationtoallconcerned,ifyoudon't.~ |
+| E | Itwillbeaspecialaccommodationtoallconcerned,ifyoudon't.~ |
+| F | Itwillbeaspecialaccommodationtoallconcerned,ifyoudon't.~ |
++---+----------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------+-----------------+----------------------+--------+--------------------------------+
+| B | Nevermind,myboy,”headded, | good-humoredly, | seeingTomstilllooked | grave; | “Idon'tdoubtyoumeantodowell.”~ |
+| C | Nevermind,myboy,”headded, | good-humoredly, | seeingTomstilllooked | grave, | “Idon'tdoubtyoumeantodowell.”~ |
+| D | Nevermind,myboy,”headded, | good-humoredly, | seeingTomstilllooked | grave; | “Idon'tdoubtyoumeantodowell.”~ |
+| E | Nevermind,myboy,”headded, | goodhumoredly,  | seeingTomstilllooked | grave; | “Idon'tdoubtyoumeantodowell.”~ |
+| F | Nevermind,myboy,”headded, | good-humoredly, | seeingTomstilllooked | grave; | “Idon'tdoubtyoumeantodowell.”~ |
++---+---------------------------+-----------------+----------------------+--------+--------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------+----------+-----------+
+| B | “Isartindo, | Mas'r,”  | saidTom.~ |
+| C | “Isartindo, | mass'r,” | saidTom.~ |
+| D | “Isartindo, | Mas'r,”  | saidTom.~ |
+| E | “Isartindo, | mas'r,”  | saidTom.~ |
+| F | “Isartindo, | Mas'r,”  | saidTom.~ |
++---+-------------+----------+-----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------+
+| B | “Andyoushallhavegoodtimes,”saidEva.~ |
+| C | “Andyoushallhavegoodtimes,”saidEva.~ |
+| D | “Andyoushallhavegoodtimes,”saidEva.~ |
+| E | “Andyoushallhavegoodtimes,”saidEva.~ |
+| F | “Andyoushallhavegoodtimes,”saidEva.~ |
++---+--------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------+------------+--------------------------------+
+| B | “Papaisverygoodto | everybody, | onlyhealwayswilllaughatthem.”~ |
+| C | “Papaisverygoodto | everybody, | onlyhealwayswilllaughatthem.”~ |
+| D | “Papaisverygoodto | everybody, | onlyhealwayswilllaughatthem.”~ |
+| E | “Papaisverygoodto | everybody, | onlyhealwayswilllaughatthem.”~ |
+| F | “Papaisverygoodto | everybody, | onlyhealwayswilllaughatthem.”~ |
++---+-------------------+------------+--------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------+
+| B | “Papaismuchobligedtoyouforhisrecommendation,”saidSt.Clare,laughing,asheturnedonhisheelandwalkedaway.~ |
+| C | “Papaismuchobligedtoyouforhisrecommendation,”saidSt.Clare,laughing,asheturnedonhisheelandwalkedaway.~ |
+| D | “Papaismuchobligedtoyouforhisrecommendation,”saidSt.Clare,laughing,asheturnedonhisheelandwalkedaway.~ |
+| E | “Papaismuchobligedtoyouforhisrecommendation,”saidSt.Clare,laughing,asheturnedonhisheelandwalkedaway.~ |
+| F | “Papaismuchobligedtoyouforhisrecommendation,”saidSt.Clare,laughing,asheturnedonhisheelandwalkedaway.~ |
++---+-------------------------------------------------------------------------------------------------------+

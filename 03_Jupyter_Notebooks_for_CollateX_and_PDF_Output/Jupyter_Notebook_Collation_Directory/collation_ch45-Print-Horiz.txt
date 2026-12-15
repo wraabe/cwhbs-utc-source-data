@@ -1,0 +1,1581 @@
+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------+
+| B | CHAPTERXLV.<lb/><hi n="start"/>concludingremarks<hi n="end"/>.~                          |
+| C | <hi n="start"/>Chapter<hi n="end"/>XLIV.—<hi n="start"/>ConcludingRemarks<hi n="end"/>.~ |
+| D | CHAPTERXLV.<lb/><hi n="start"/>concludingremarks.<hi n="end"/>~                          |
+| E | CHAPTERXLV.<lb/><hi n="start"/>concludingremarks.<hi n="end"/>~                          |
+| F | CHAPTERXLV.<lb/><hi n="start"/>concludingremarks.<hi n="end"/>~                          |
++---+------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------+--------+-------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | <hi n="start"/>The<hi n="end"/>writer                                   | -      | hasoftenbeeninquiredof,bycorrespondentsfromdifferentpartsofthecountry,whetherthisnarrativeisatrueone;andtotheseinquiriesshewillgiveonegeneralanswer.~ |
+| C | The                                                                     | writer | hasoftenbeeninquiredof,bycorrespondentsfromdifferentpartsofthecountry,whetherthisnarrativeisatrueone;andtotheseinquiriesshewillgiveonegeneralanswer.~ |
+| D | <hi n="start"/>The<hi n="end"/>writer                                   | -      | hasoftenbeeninquiredof,bycorrespondentsfromdifferentpartsofthecountry,whetherthisnarrativeisatrueone;andtotheseinquiriesshewillgiveonegeneralanswer.~ |
+| E | [T][caption:REPENTANCEJUSTICEMERCY]<hi n="start"/>he<hi n="end"/>writer | -      | hasoftenbeeninquiredof,bycorrespondentsfromdifferentpartsofthecountry,whetherthisnarrativeisatrueone;andtotheseinquiriesshewillgiveonegeneralanswer.~ |
+| F | [T]HE                                                                   | writer | hasoftenbeeninquiredof,bycorrespondentsfromdifferentpartsofthecountry,whetherthisnarrativeisatrueone;andtotheseinquiriesshewillgiveonegeneralanswer.~ |
++---+-------------------------------------------------------------------------+--------+-------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------+---------------+-------------------------------+------------+--------+-------+-------------------+--------------+------------------------------+
+| B | Theseparateincidentsthatcomposethe | narrativeare, | toaverygreatextent,authentic, | occurring, | manyof | them, | eitherunderherown | observation, | orthatofherpersonalfriends.~ |
+| C | Theseparateincidentsthatcomposethe | narrativeare, | toaverygreatextent,authentic, | occurring  | manyof | them  | eitherunderherown | observation, | orthatofherpersonalfriends.~ |
+| D | Theseparateincidentsthatcomposethe | narrativeare, | toaverygreatextent,authentic, | occurring, | manyof | them, | eitherunderherown | observation, | orthatofherpersonalfriends.~ |
+| E | Theseparateincidentsthatcomposethe | narrativeare, | toaverygreatextent,authentic, | occurring, | manyof | them, | eitherunderherown | observation  | orthatofherpersonalfriends.~ |
+| F | Theseparateincidentsthatcomposethe | narrativeare, | toaverygreatextent,authentic, | occurring, | manyof | them, | eitherunderherown | observation  | orthatofherpersonalfriends.~ |
++---+------------------------------------+---------------+-------------------------------+------------+--------+-------+-------------------+--------------+------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Sheorherfriendshaveobservedcharactersthecounterpartofalmostallthatarehereintroduced;andmanyofthesayingsarewordforwordasheardherself,orreportedtoher.~ |
+| C | Sheorherfriendshaveobservedcharactersthecounterpartofalmostallthatarehereintroduced;andmanyofthesayingsarewordforwordasheardherself,orreportedtoher.~ |
+| D | Sheorherfriendshaveobservedcharactersthecounterpartofalmostallthatarehereintroduced;andmanyofthesayingsarewordforwordasheardherself,orreportedtoher.~ |
+| E | Sheorherfriendshaveobservedcharactersthecounterpartofalmostallthatarehereintroduced;andmanyofthesayingsarewordforwordasheardherself,orreportedtoher.~ |
+| F | Sheorherfriendshaveobservedcharactersthecounterpartofalmostallthatarehereintroduced;andmanyofthesayingsarewordforwordasheardherself,orreportedtoher.~ |
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------+
+| B | ThepersonalappearanceofEliza,thecharacterascribedtoher,aresketchesdrawnfromlife.~ |
+| C | ThepersonalappearanceofEliza,thecharacterascribedtoher,aresketchesdrawnfromlife.~ |
+| D | ThepersonalappearanceofEliza,thecharacterascribedtoher,aresketchesdrawnfromlife.~ |
+| E | ThepersonalappearanceofEliza,thecharacterascribedtoher,aresketchesdrawnfromlife.~ |
+| F | ThepersonalappearanceofEliza,thecharacterascribedtoher,aresketchesdrawnfromlife.~ |
++---+-----------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------+-----------------+--------+-----+----------+---------+------+----------------+--------------+--------------------------+
+| B | Theincorruptible | fidelity,       | piety  | and | honesty, | ofUncle | Tom, | hadmorethanone | development, | toherpersonalknowledge.~ |
+| C | Theincorruptible | fidelity,       | piety, | and | honesty, | ofUncle | Tom, | hadmorethanone | development  | toherpersonalknowledge.~ |
+| D | Theincorruptible | fidelity,       | piety  | and | honesty, | ofUncle | Tom, | hadmorethanone | development, | toherpersonalknowledge.~ |
+| E | Theincorruptible | fidelity,piety, | -      | and | honesty  | ofUncle | Tom  | hadmorethanone | development  | toherpersonalknowledge.~ |
+| F | Theincorruptible | fidelity,       | piety, | and | honesty  | ofUncle | Tom  | hadmorethanone | development, | toherpersonalknowledge.~ |
++---+------------------+-----------------+--------+-----+----------+---------+------+----------------+--------------+--------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------+
+| B | Someofthemostdeeplytragicandromantic,someofthemostterribleincidents,havealsotheirparallelinreality.~ |
+| C | Someofthemostdeeplytragicandromantic,someofthemostterribleincidents,havealsotheirparallelinreality.~ |
+| D | Someofthemostdeeplytragicandromantic,someofthemostterribleincidents,havealsotheirparallelinreality.~ |
+| E | Someofthemostdeeplytragicandromantic,someofthemostterribleincidents,havealsotheirparallelinreality.~ |
+| F | Someofthemostdeeplytragicandromantic,someofthemostterribleincidents,havealsotheirparallelinreality.~ |
++---+------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------+-------+-----------------------------+
+| B | Theincidentofthemother'scrossingtheOhio | river | ontheiceisawell-knownfact.~ |
+| C | Theincidentofthemother'scrossingtheOhio | river | ontheiceisawell-knownfact.~ |
+| D | Theincidentofthemother'scrossingtheOhio | river | ontheiceisawell-knownfact.~ |
+| E | Theincidentofthemother'scrossingtheOhio | River | ontheiceisawell-knownfact.~ |
+| F | Theincidentofthemother'scrossingtheOhio | river | ontheiceisawell-knownfact.~ |
++---+-----------------------------------------+-------+-----------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----+---------+------+--------------------------+---------------+----------------------------------------------------------------------------+------------------+--------------------+--------+----------------+
+| B | The | storyof | “old | Prue,”inthesecondvolume, | -             | wasanincidentthatfellunderthepersonalobservationofabrotherofthewriter,then | collecting-clerk | toalargemercantile | house, | inNewOrleans.~ |
+| C | The | storyof | “old | Prue,”inthesecondvolume, | -             | wasanincidentthatfellunderthepersonalobservationofabrotherofthewriter,then | collecting-clerk | toalargemercantile | house, | inNewOrleans.~ |
+| D | The | storyof | “old | Prue”                    | -             | wasanincidentthatfellunderthepersonalobservationofabrotherofthewriter,then | collecting-clerk | toalargemercantile | house  | inNewOrleans.~ |
+| E | The | storyof | “old | Prue”                    | -             | wasanincidentthatfellunderthepersonalobservationofabrotherofthewriter,then | collectingclerk  | toalargemercantile | house  | inNewOrleans.~ |
+| F | The | storyof | “old | Prue”                    | (ChapterXIX.) | wasanincidentthatfellunderthepersonalobservationofabrotherofthewriter,then | collecting-clerk | toalargemercantile | house  | inNewOrleans.~ |
++---+-----+---------+------+--------------------------+---------------+----------------------------------------------------------------------------+------------------+--------------------+--------+----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------+
+| B | FromthesamesourcewasderivedthecharacteroftheplanterLegree.~ |
+| C | FromthesamesourcewasderivedthecharacteroftheplanterLegree.~ |
+| D | FromthesamesourcewasderivedthecharacteroftheplanterLegree.~ |
+| E | FromthesamesourcewasderivedthecharacteroftheplanterLegree.~ |
+| F | FromthesamesourcewasderivedthecharacteroftheplanterLegree.~ |
++---+-------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------+-------------+--------------------+-----+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Ofhimherbrotherthuswrote,speakingofvisitinghis | plantation, | onacollectingtour: | “He | actuallymademefeelofhisfist,whichwaslikeablacksmith'shammer,oranoduleofiron,tellingmethatitwas‘callousedwithknockingdownniggers.‘WhenIlefttheplantation,Idrewalongbreath,andfeltasifIhadescapedfromanogre'sden.”~ |
+| C | Ofhimherbrotherthuswrote,speakingofvisitinghis | plantation, | onacollectingtour: | “He | actuallymademefeelofhisfist,whichwaslikeablacksmith'shammer,oranoduleofiron,tellingmethatitwas‘callousedwithknockingdownniggers.‘WhenIlefttheplantation,Idrewalongbreath,andfeltasifIhadescapedfromanogre'sden.”~ |
+| D | Ofhimherbrotherthuswrote,speakingofvisitinghis | plantation  | onacollectingtour: | “He | actuallymademefeelofhisfist,whichwaslikeablacksmith'shammer,oranoduleofiron,tellingmethatitwas‘callousedwithknockingdownniggers.‘WhenIlefttheplantation,Idrewalongbreath,andfeltasifIhadescapedfromanogre'sden.”~ |
+| E | Ofhimherbrotherthuswrote,speakingofvisitinghis | plantation, | onacollectingtour: | “He | actuallymademefeelofhisfist,whichwaslikeablacksmith'shammer,oranoduleofiron,tellingmethatitwas‘callousedwithknockingdownniggers.‘WhenIlefttheplantation,Idrewalongbreath,andfeltasifIhadescapedfromanogre'sden.”~ |
+| F | Ofhimherbrotherthuswrote,speakingofvisitinghis | plantation, | onacollectingtour: | He  | actuallymademefeelofhisfist,whichwaslikeablacksmith'shammer,oranoduleofiron,tellingmethatitwas‘callousedwithknockingdownniggers.‘WhenIlefttheplantation,Idrewalongbreath,andfeltasifIhadescapedfromanogre'sden.”~ |
++---+------------------------------------------------+-------------+--------------------+-----+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------------------------------+
+| B | ThatthetragicalfateofTom,also,hastoomanytimeshaditsparallel,therearelivingwitnesses,alloverourland,totestify.~ |
+| C | ThatthetragicalfateofTom,also,hastoomanytimeshaditsparallel,therearelivingwitnesses,alloverourland,totestify.~ |
+| D | ThatthetragicalfateofTom,also,hastoomanytimeshaditsparallel,therearelivingwitnesses,alloverourland,totestify.~ |
+| E | ThatthetragicalfateofTom,also,hastoomanytimeshaditsparallel,therearelivingwitnesses,alloverourland,totestify.~ |
+| F | ThatthetragicalfateofTom,also,hastoomanytimeshaditsparallel,therearelivingwitnesses,alloverourland,totestify.~ |
++---+----------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------+-------------+-----------+----------------+-----------------------------------------------------------------------------------------------------------+---------+---------------------------------------------------------------------------------------------------------------------------------+
+| B | Letitbe | remembered  | thatinall | southernstates | itisaprincipleofjurisprudencethatnopersonofcoloredlineagecantestifyinasuitagainstawhite,anditwillbeeasyto | seethat | suchacasemayoccur,whereverthereisamanwhosepassionsoutweighhisinterests,andaslavewhohasmanhoodorprincipleenoughtoresisthiswill.~ |
+| C | Letitbe | remembered, | thatinall | SouthernStates | itisaprincipleofjurisprudencethatnopersonofcoloredlineagecantestifyinasuitagainstawhite,anditwillbeeasyto | seethat | suchacasemayoccur,whereverthereisamanwhosepassionsoutweighhisinterests,andaslavewhohasmanhoodorprincipleenoughtoresisthiswill.~ |
+| D | Letitbe | remembered  | thatinall | SouthernStates | itisaprincipleofjurisprudencethatnopersonofcoloredlineagecantestifyinasuitagainstawhite,anditwillbeeasyto | seethat | suchacasemayoccur,whereverthereisamanwhosepassionsoutweighhisinterests,andaslavewhohasmanhoodorprincipleenoughtoresisthiswill.~ |
+| E | Letitbe | remembered  | thatinall | southernstates | itisaprincipleofjurisprudencethatnopersonofcoloredlineagecantestifyinasuitagainstawhite,anditwillbeeasyto | seethat | suchacasemayoccur,whereverthereisamanwhosepassionsoutweighhisinterests,andaslavewhohasmanhoodorprincipleenoughtoresisthiswill.~ |
+| F | Letitbe | remembered  | thatinall | southernstates | itisaprincipleofjurisprudencethatnopersonofcoloredlineagecantestifyinasuitagainstawhite,anditwillbeeasyto | seethat | suchacasemayoccur,whereverthereisamanwhosepassionsoutweighhisinterests,andaslavewhohasmanhoodorprincipleenoughtoresisthiswill.~ |
++---+---------+-------------+-----------+----------------+-----------------------------------------------------------------------------------------------------------+---------+---------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------------------------+
+| B | Thereis,actually,nothingtoprotecttheslave'slife,butthe<hi n="start"/>character<hi n="end"/>ofthemaster.~ |
+| C | Thereis,actually,nothingtoprotecttheslave'slife,butthe<hi n="start"/>character<hi n="end"/>ofthemaster.~ |
+| D | Thereis,actually,nothingtoprotecttheslave'slife,butthe<hi n="start"/>character<hi n="end"/>ofthemaster.~ |
+| E | Thereis,actually,nothingtoprotecttheslave'slife,butthe<hi n="start"/>character<hi n="end"/>ofthemaster.~ |
+| F | Thereis,actually,nothingtoprotecttheslave'slife,butthe<hi n="start"/>character<hi n="end"/>ofthemaster.~ |
++---+----------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Factstooshockingtobecontemplatedoccasionallyforcetheirwaytothepublicear,andthecommentthatoneoftenhearsmadeonthemismoreshockingthanthethingitself.~ |
+| C | Factstooshockingtobecontemplatedoccasionallyforcetheirwaytothepublicear,andthecommentthatoneoftenhearsmadeonthemismoreshockingthanthethingitself.~ |
+| D | Factstooshockingtobecontemplatedoccasionallyforcetheirwaytothepublicear,andthecommentthatoneoftenhearsmadeonthemismoreshockingthanthethingitself.~ |
+| E | Factstooshockingtobecontemplatedoccasionallyforcetheirwaytothepublicear,andthecommentthatoneoftenhearsmadeonthemismoreshockingthanthethingitself.~ |
+| F | Factstooshockingtobecontemplatedoccasionallyforcetheirwaytothepublicear,andthecommentthatoneoftenhearsmadeonthemismoreshockingthanthethingitself.~ |
++---+----------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------+
+| B | Itissaid,“Verylikelysuchcasesmaynowandthenoccur,buttheyarenosampleofgeneralpractice.”~ |
+| C | Itissaid,“Verylikelysuchcasesmaynowandthenoccur,buttheyarenosampleofgeneralpractice.”~ |
+| D | Itissaid,“Verylikelysuchcasesmaynowandthenoccur,buttheyarenosampleofgeneralpractice.”~ |
+| E | Itissaid,“Verylikelysuchcasesmaynowandthenoccur,buttheyarenosampleofgeneralpractice.”~ |
+| F | Itissaid,“Verylikelysuchcasesmaynowandthenoccur,buttheyarenosampleofgeneralpractice.”~ |
++---+----------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | IfthelawsofNewEnglandweresoarrangedthatamastercould<hi n="start"/>nowandthen<hi n="end"/>tortureanapprenticetodeath,withoutapossibilityofbeingbroughttojustice,woulditbereceivedwithequalcomposure?~ |
+| C | IfthelawsofNewEnglandweresoarrangedthatamastercould<hi n="start"/>nowandthen<hi n="end"/>tortureanapprenticetodeath,withoutapossibilityofbeingbroughttojustice,woulditbereceivedwithequalcomposure?~ |
+| D | IfthelawsofNewEnglandweresoarrangedthatamastercould<hi n="start"/>nowandthen<hi n="end"/>tortureanapprenticetodeath,withoutapossibilityofbeingbroughttojustice,woulditbereceivedwithequalcomposure?~ |
+| E | IfthelawsofNewEnglandweresoarrangedthatamastercould<hi n="start"/>nowandthen<hi n="end"/>tortureanapprenticetodeath,withoutapossibilityofbeingbroughttojustice,woulditbereceivedwithequalcomposure?~ |
+| F | IfthelawsofNewEnglandweresoarrangedthatamastercould<hi n="start"/>nowandthen<hi n="end"/>tortureanapprenticetodeath,withoutapossibilityofbeingbroughttojustice,woulditbereceivedwithequalcomposure?~ |
++---+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------+-------------+
+| B | Woulditbesaid,“Thesecasesarerare,andnosamplesofgeneral | practice"?~ |
+| C | Woulditbesaid,“Thesecasesarerare,andnosamplesofgeneral | practice?”~ |
+| D | Woulditbesaid,“Thesecasesarerare,andnosamplesofgeneral | practice"?~ |
+| E | Woulditbesaid,“Thesecasesarerare,andnosamplesofgeneral | practice"?~ |
+| F | Woulditbesaid,“Thesecasesarerare,andnosamplesofgeneral | practice"?~ |
++---+--------------------------------------------------------+-------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------+------------+------------------------+
+| B | Thisinjusticeisan<hi n="start"/>inherent<hi n="end"/>oneintheslave | system,—it | cannotexistwithoutit.~ |
+| C | Thisinjusticeisan<hi n="start"/>inherent<hi n="end"/>oneintheslave | system—it  | cannotexistwithoutit.~ |
+| D | Thisinjusticeisan<hi n="start"/>inherent<hi n="end"/>oneintheslave | system,—it | cannotexistwithoutit.~ |
+| E | Thisinjusticeisan<hi n="start"/>inherent<hi n="end"/>oneintheslave | system,—it | cannotexistwithoutit.~ |
+| F | Thisinjusticeisan<hi n="start"/>inherent<hi n="end"/>oneintheslave | system,—it | cannotexistwithoutit.~ |
++---+--------------------------------------------------------------------+------------+------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------+-------------+-------------------+------------+-------------------------------------------------+
+| B | Thepublicandshamelesssaleofbeautifulmulatto | andquadroon | girlshasacquireda | notoriety, | fromtheincidentsfollowingthecaptureofthePearl.~ |
+| C | Thepublicandshamelesssaleofbeautifulmulatto | andquadroon | girlshasacquireda | notoriety, | fromtheincidentsfollowingthecaptureofthePearl.~ |
+| D | Thepublicandshamelesssaleofbeautifulmulatto | andquadroon | girlshasacquireda | notoriety, | fromtheincidentsfollowingthecaptureofthePearl.~ |
+| E | Thepublicandshamelesssaleofbeautifulmulatto | andquadroon | girlshasacquireda | notoriety  | fromtheincidentsfollowingthecaptureofthePearl.~ |
+| F | Thepublicandshamelesssaleofbeautifulmulatto | andquadroon | girlshasacquireda | notoriety, | fromtheincidentsfollowingthecaptureofthePearl.~ |
++---+---------------------------------------------+-------------+-------------------+------------+-------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------+---------+-------------------------------------------------------------------------+
+| B | Weextractthefollowing | fromthe | speechofHon.HoraceMann,oneofthelegalcounselforthedefendantsinthatcase.~ |
+| C | Weextractthefollowing | fromthe | speechofHon.HoraceMann,oneofthelegalcounselforthedefendantsinthatcase.~ |
+| D | Weextractthefollowing | fromthe | speechofHon.HoraceMann,oneofthelegalcounselforthedefendantsinthatcase.~ |
+| E | Weextractthefollowing | fromthe | speechofHon.HoraceMann,oneofthelegalcounselforthedefendantsinthatcase.~ |
+| F | Weextractthefollowing | fromthe | speechofHon.HoraceMann,oneofthelegalcounselforthedefendantsinthatcase.~ |
++---+-----------------------+---------+-------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----+-------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | He | says: | “Inthatcompanyofseventy-sixpersons,whoattempted,in1848,toescapefromtheDistrictofColumbiaintheschoonerPearl,andwhoseofficersIassistedindefending,therewereseveralyoungandhealthygirls,whohadthosepeculiarattractionsofformandfeaturewhichconnoisseursprizesohighly.~ |
+| C | He | says: | “Inthatcompanyofseventy-sixpersons,whoattempted,in1848,toescapefromtheDistrictofColumbiaintheschoonerPearl,andwhoseofficersIassistedindefending,therewereseveralyoungandhealthygirls,whohadthosepeculiarattractionsofformandfeaturewhichconnoisseursprizesohighly.~ |
+| D | He | says: | “Inthatcompanyofseventy-sixpersons,whoattempted,in1848,toescapefromtheDistrictofColumbiaintheschoonerPearl,andwhoseofficersIassistedindefending,therewereseveralyoungandhealthygirls,whohadthosepeculiarattractionsofformandfeaturewhichconnoisseursprizesohighly.~ |
+| E | He | says, | “Inthatcompanyofseventy-sixpersons,whoattempted,in1848,toescapefromtheDistrictofColumbiaintheschoonerPearl,andwhoseofficersIassistedindefending,therewereseveralyoungandhealthygirls,whohadthosepeculiarattractionsofformandfeaturewhichconnoisseursprizesohighly.~ |
+| F | He | says: | “Inthatcompanyofseventy-sixpersons,whoattempted,in1848,toescapefromtheDistrictofColumbiaintheschoonerPearl,andwhoseofficersIassistedindefending,therewereseveralyoungandhealthygirls,whohadthosepeculiarattractionsofformandfeaturewhichconnoisseursprizesohighly.~ |
++---+----+-------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------+
+| B | ElizabethRusselwasoneofthem.~ |
+| C | ElizabethRusselwasoneofthem.~ |
+| D | ElizabethRusselwasoneofthem.~ |
+| E | ElizabethRusselwasoneofthem.~ |
+| F | ElizabethRusselwasoneofthem.~ |
++---+-------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------+----------------+--------------------------------------------+
+| B | Sheimmediatelyfellintothe | slave-trader's | fangs,andwasdoomedfortheNewOrleansmarket.~ |
+| C | Sheimmediatelyfellintothe | slave-trader's | fangs,andwasdoomedfortheNewOrleansmarket.~ |
+| D | Sheimmediatelyfellintothe | slave-trader's | fangs,andwasdoomedfortheNewOrleansmarket.~ |
+| E | Sheimmediatelyfellintothe | slavetrader's  | fangs,andwasdoomedfortheNewOrleansmarket.~ |
+| F | Sheimmediatelyfellintothe | slave-trader's | fangs,andwasdoomedfortheNewOrleansmarket.~ |
++---+---------------------------+----------------+--------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------+
+| B | Theheartsofthosethatsawherweretouchedwithpityforherfate.~ |
+| C | Theheartsofthosethatsawherweretouchedwithpityforherfate.~ |
+| D | Theheartsofthosethatsawherweretouchedwithpityforherfate.~ |
+| E | Theheartsofthosethatsawherweretouchedwithpityforherfate.~ |
+| F | Theheartsofthosethatsawherweretouchedwithpityforherfate.~ |
++---+-----------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------------------------------------------+--------------+-----------------+
+| B | Theyofferedeighteenhundreddollarstoredeemher;andsometherewerewhoofferedtogive,thatwouldnothavemuchleftafterthegift;butthefiendofa | slave-trader | wasinexorable.~ |
+| C | Theyofferedeighteenhundreddollarstoredeemher;andsometherewerewhoofferedtogive,thatwouldnothavemuchleftafterthegift;butthefiendofa | slave-trader | wasinexorable.~ |
+| D | Theyofferedeighteenhundreddollarstoredeemher;andsometherewerewhoofferedtogive,thatwouldnothavemuchleftafterthegift;butthefiendofa | slave-trader | wasinexorable.~ |
+| E | Theyofferedeighteenhundreddollarstoredeemher;andsometherewerewhoofferedtogive,thatwouldnothavemuchleftafterthegift;butthefiendofa | slavetrader  | wasinexorable.~ |
+| F | Theyofferedeighteenhundreddollarstoredeemher;andsometherewerewhoofferedtogive,thatwouldnothavemuchleftafterthegift;butthefiendofa | slave-trader | wasinexorable.~ |
++---+-----------------------------------------------------------------------------------------------------------------------------------+--------------+-----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------+----------+-----------------------------------------------+
+| B | ShewasdespatchedtoNewOrleans;but,whenabout | halfway  | there,Godhadmercyonher,andsmoteherwithdeath.~ |
+| C | ShewasdespatchedtoNewOrleans;but,whenabout | halfway  | there,Godhadmercyonher,andsmoteherwithdeath.~ |
+| D | ShewasdespatchedtoNewOrleans;but,whenabout | half-way | there,Godhadmercyonher,andsmoteherwithdeath.~ |
+| E | ShewasdespatchedtoNewOrleans;but,whenabout | halfway  | there,Godhadmercyonher,andsmoteherwithdeath.~ |
+| F | ShewasdespatchedtoNewOrleans;but,whenabout | half-way | there,Godhadmercyonher,andsmoteherwithdeath.~ |
++---+--------------------------------------------+----------+-----------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------+
+| B | ThereweretwogirlsnamedEdmundsoninthesamecompany.~ |
+| C | ThereweretwogirlsnamedEdmundsoninthesamecompany.~ |
+| D | ThereweretwogirlsnamedEdmundsoninthesamecompany.~ |
+| E | ThereweretwogirlsnamedEdmundsoninthesamecompany.~ |
+| F | ThereweretwogirlsnamedEdmundsoninthesamecompany.~ |
++---+---------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------------------------+
+| B | Whenabouttobesenttothesamemarket,anoldersisterwenttotheshambles,topleadwiththewretchwhoownedthem,fortheloveofGod,tosparehisvictims.~ |
+| C | Whenabouttobesenttothesamemarket,anoldersisterwenttotheshambles,topleadwiththewretchwhoownedthem,fortheloveofGod,tosparehisvictims.~ |
+| D | Whenabouttobesenttothesamemarket,anoldersisterwenttotheshambles,topleadwiththewretchwhoownedthem,fortheloveofGod,tosparehisvictims.~ |
+| E | Whenabouttobesenttothesamemarket,anoldersisterwenttotheshambles,topleadwiththewretchwhoownedthem,fortheloveofGod,tosparehisvictims.~ |
+| F | Whenabouttobesenttothesamemarket,anoldersisterwenttotheshambles,topleadwiththewretchwhoownedthem,fortheloveofGod,tosparehisvictims.~ |
++---+--------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------+
+| B | Hebanteredher,tellingwhatfinedressesandfinefurnituretheywouldhave.~ |
+| C | Hebanteredher,tellingwhatfinedressesandfinefurnituretheywouldhave.~ |
+| D | Hebanteredher,tellingwhatfinedressesandfinefurnituretheywouldhave.~ |
+| E | Hebanteredher,tellingwhatfinedressesandfinefurnituretheywouldhave.~ |
+| F | Hebanteredher,tellingwhatfinedressesandfinefurnituretheywouldhave.~ |
++---+---------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------+
+| B | ‘Yes,‘shesaid,‘thatmaydoverywellinthislife,butwhatwillbecomeoftheminthenext?‘~ |
+| C | ‘Yes,‘shesaid,‘thatmaydoverywellinthislife,butwhatwillbecomeoftheminthenext?‘~ |
+| D | ‘Yes,‘shesaid,‘thatmaydoverywellinthislife,butwhatwillbecomeoftheminthenext?‘~ |
+| E | ‘Yes,‘shesaid,‘thatmaydoverywellinthislife,butwhatwillbecomeoftheminthenext?‘~ |
+| F | ‘Yes,‘shesaid,‘thatmaydoverywellinthislife,butwhatwillbecomeoftheminthenext?‘~ |
++---+--------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+-----+---------------+----------+----------------------------------------------------------------+
+| B | They | too | weresenttoNew | Orleans; | butwereafterwardsredeemed,atanenormousransom,andbroughtback.”~ |
+| C | They | two | weresenttoNew | Orleans, | butwereafterwardsredeemed,atanenormousransom,andbroughtback.”~ |
+| D | They | too | weresenttoNew | Orleans; | butwereafterwardsredeemed,atanenormousransom,andbroughtback.”~ |
+| E | They | too | weresenttoNew | Orleans; | butwereafterwardsredeemed,atanenormousransom,andbroughtback.”~ |
+| F | They | too | weresenttoNew | Orleans; | butwereafterwardsredeemed,atanenormousransom,andbroughtback.”~ |
++---+------+-----+---------------+----------+----------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------+------------+------------------------------------------------------------------+
+| B | Isitnot | plain,from | this,thatthehistoriesofEmmelineandCassymayhavemanycounterparts?~ |
+| C | Isitnot | plain,from | this,thatthehistoriesofEmmelineandCassymayhavemanycounterparts?~ |
+| D | Isitnot | plain,from | this,thatthehistoriesofEmmelineandCassymayhavemanycounterparts?~ |
+| E | Isitnot | plain,from | this,thatthehistoriesofEmmelineandCassymayhavemanycounterparts?~ |
+| F | Isitnot | plain,from | this,thatthehistoriesofEmmelineandCassymayhavemanycounterparts?~ |
++---+---------+------------+------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------------------------------+--------+
+| B | Justice,too,obligestheauthortostatethatthefairnessofmindandgenerosityattributedtoSt.Clarearenotwithoutaparallel,asthefollowinganecdotewill | show.~ |
+| C | Justice,too,obligestheauthortostatethatthefairnessofmindandgenerosityattributedtoSt.Clarearenotwithoutaparallel,asthefollowinganecdotewill | show.~ |
+| D | Justice,too,obligestheauthortostatethatthefairnessofmindandgenerosityattributedtoSt.Clarearenotwithoutaparallel,asthefollowinganecdotewill | show.~ |
+| E | Justice,too,obligestheauthortostatethatthefairnessofmindandgenerosityattributedtoSt.Clarearenotwithoutaparallel,asthefollowinganecdotewill | show:~ |
+| F | Justice,too,obligestheauthortostatethatthefairnessofmindandgenerosityattributedtoSt.Clarearenotwithoutaparallel,asthefollowinganecdotewill | show.~ |
++---+--------------------------------------------------------------------------------------------------------------------------------------------+--------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------+----------+----------------------------------------------------------------------------------------+
+| B | Afewyearssince,ayoung | southern | gentlemanwasinCincinnati,withafavoriteservant,whohadbeenhispersonalattendantfromaboy.~ |
+| C | Afewyearssince,ayoung | Southern | gentlemanwasinCincinnati,withafavoriteservant,whohadbeenhispersonalattendantfromaboy.~ |
+| D | Afewyearssince,ayoung | southern | gentlemanwasinCincinnati,withafavoriteservant,whohadbeenhispersonalattendantfromaboy.~ |
+| E | Afewyearssince,ayoung | southern | gentlemanwasinCincinnati,withafavoriteservant,whohadbeenhispersonalattendantfromaboy.~ |
+| F | Afewyearssince,ayoung | Southern | gentlemanwasinCincinnati,withafavoriteservant,whohadbeenhispersonalattendantfromaboy.~ |
++---+-----------------------+----------+----------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------------------------+
+| B | Theyoungmantookadvantageofthisopportunitytosecurehisownfreedom,andfledtotheprotectionofaQuaker,whowasquitenotedinaffairsofthiskind.~ |
+| C | Theyoungmantookadvantageofthisopportunitytosecurehisownfreedom,andfledtotheprotectionofaQuaker,whowasquitenotedinaffairsofthiskind.~ |
+| D | Theyoungmantookadvantageofthisopportunitytosecurehisownfreedom,andfledtotheprotectionofaQuaker,whowasquitenotedinaffairsofthiskind.~ |
+| E | Theyoungmantookadvantageofthisopportunitytosecurehisownfreedom,andfledtotheprotectionofaQuaker,whowasquitenotedinaffairsofthiskind.~ |
+| F | Theyoungmantookadvantageofthisopportunitytosecurehisownfreedom,andfledtotheprotectionofaQuaker,whowasquitenotedinaffairsofthiskind.~ |
++---+--------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------+
+| B | Theownerwasexceedinglyindignant.~ |
+| C | Theownerwasexceedinglyindignant.~ |
+| D | Theownerwasexceedinglyindignant.~ |
+| E | Theownerwasexceedinglyindignant.~ |
+| F | Theownerwasexceedinglyindignant.~ |
++---+-----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------------------------+-----------+----------------------------------+
+| B | Hehadalwaystreatedtheslavewithsuchindulgence,andhisconfidenceinhisaffectionwassuch,thathebelievedhemusthavebeen | practised | upontoinducehimtorevoltfromhim.~ |
+| C | Hehadalwaystreatedtheslavewithsuchindulgence,andhisconfidenceinhisaffectionwassuch,thathebelievedhemusthavebeen | practiced | upontoinducehimtorevoltfromhim.~ |
+| D | Hehadalwaystreatedtheslavewithsuchindulgence,andhisconfidenceinhisaffectionwassuch,thathebelievedhemusthavebeen | practised | upontoinducehimtorevoltfromhim.~ |
+| E | Hehadalwaystreatedtheslavewithsuchindulgence,andhisconfidenceinhisaffectionwassuch,thathebelievedhemusthavebeen | practised | upontoinducehimtorevoltfromhim.~ |
+| F | Hehadalwaystreatedtheslavewithsuchindulgence,andhisconfidenceinhisaffectionwassuch,thathebelievedhemusthavebeen | practised | upontoinducehimtorevoltfromhim.~ |
++---+-----------------------------------------------------------------------------------------------------------------+-----------+----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------+---------+------------------------------------------------------------+---------+-------------------------------------------+
+| B | Hevisitedthe | Quaker, | inhighanger;but,beingpossessedofuncommoncandorandfairness, | wassoon | quietedbyhisargumentsandrepresentations.~ |
+| C | Hevisitedthe | Quaker, | inhighanger;but,beingpossessedofuncommoncandorandfairness, | wassoon | quietedbyhisargumentsandrepresentations.~ |
+| D | Hevisitedthe | Quaker  | inhighanger;but,beingpossessedofuncommoncandorandfairness, | wassoon | quietedbyhisargumentsandrepresentations.~ |
+| E | Hevisitedthe | Quaker  | inhighanger;but,beingpossessedofuncommoncandorandfairness, | wassoon | quietedbyhisargumentsandrepresentations.~ |
+| F | Hevisitedthe | Quaker, | inhighanger;but,beingpossessedofuncommoncandorandfairness, | wassoon | quietedbyhisargumentsandrepresentations.~ |
++---+--------------+---------+------------------------------------------------------------+---------+-------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------+--------------+--------------------------------------------------------------------------------------------------------------------------------+
+| B | Itwasasideofthesubjectwhichheneverhad | heard,—never | hadthoughton;andheimmediatelytoldtheQuakerthat,ifhisslavewould,tohisownface,saythatitwashisdesiretobefree,hewouldliberatehim.~ |
+| C | Itwasasideofthesubjectwhichheneverhad | heard—never  | hadthoughton;andheimmediatelytoldtheQuakerthat,ifhisslavewould,tohisownface,saythatitwashisdesiretobefree,hewouldliberatehim.~ |
+| D | Itwasasideofthesubjectwhichheneverhad | heard,—never | hadthoughton;andheimmediatelytoldtheQuakerthat,ifhisslavewould,tohisownface,saythatitwashisdesiretobefree,hewouldliberatehim.~ |
+| E | Itwasasideofthesubjectwhichheneverhad | heard,—never | hadthoughton;andheimmediatelytoldtheQuakerthat,ifhisslavewould,tohisownface,saythatitwashisdesiretobefree,hewouldliberatehim.~ |
+| F | Itwasasideofthesubjectwhichheneverhad | heard,—never | hadthoughton;andheimmediatelytoldtheQuakerthat,ifhisslavewould,tohisownface,saythatitwashisdesiretobefree,hewouldliberatehim.~ |
++---+---------------------------------------+--------------+--------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------------------------+
+| B | Aninterviewwasforthwithprocured,andNathanwasaskedbyhisyoungmasterwhetherhehadeverhadanyreasontocomplainofhistreatment,inanyrespect.~ |
+| C | Aninterviewwasforthwithprocured,andNathanwasaskedbyhisyoungmasterwhetherhehadeverhadanyreasontocomplainofhistreatment,inanyrespect.~ |
+| D | Aninterviewwasforthwithprocured,andNathanwasaskedbyhisyoungmasterwhetherhehadeverhadanyreasontocomplainofhistreatment,inanyrespect.~ |
+| E | Aninterviewwasforthwithprocured,andNathanwasaskedbyhisyoungmasterwhetherhehadeverhadanyreasontocomplainofhistreatment,inanyrespect.~ |
+| F | Aninterviewwasforthwithprocured,andNathanwasaskedbyhisyoungmasterwhetherhehadeverhadanyreasontocomplainofhistreatment,inanyrespect.~ |
++---+--------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+----------+-----------------------------------------+
+| B | “No, | Mas'r,”  | saidNathan;“you'vealwaysbeengoodtome.”~ |
+| C | “No, | mass'r,” | saidNathan;“you'vealwaysbeengoodtome.”~ |
+| D | “No, | Mas'r,”  | saidNathan;“you'vealwaysbeengoodtome.”~ |
+| E | “No, | mas'r,”  | saidNathan;“you'vealwaysbeengoodtome.”~ |
+| F | “No, | Mas'r,”  | saidNathan;“you'vealwaysbeengoodtome.”~ |
++---+------+----------+-----------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------+
+| B | “Well,then,whydoyouwanttoleaveme?”~ |
+| C | “Well,then,whydoyouwanttoleaveme?”~ |
+| D | “Well,then,whydoyouwanttoleaveme?”~ |
+| E | “Well,then,whydoyouwanttoleaveme?”~ |
+| F | “Well,then,whydoyouwanttoleaveme?”~ |
++---+-------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------+-------------------+-------+-----+---------+--------+------------------+-------------+
+| B | “Mas'r  | maydie,andthenwho | -     | get | me?—I'd | rather | be               | afreeman.”~ |
+| C | “Mass'r | maydie,andthenwho | would | get | me?I'd  | rather | be               | afreeman.”~ |
+| D | “Mas'r  | maydie,andthenwho | -     | get | me?—I'd | rather | he[err:[b]e/err] | afreeman.”~ |
+| E | “Mas'r  | maydie,andthenwho | -     | get | me?—I'd | rather | be               | afreeman.”~ |
+| F | “Mas'r  | maydie,andthenwho | -     | get | me?—I'd | rather | be               | afreeman.”~ |
++---+---------+-------------------+-------+-----+---------+--------+------------------+-------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------+----------------+-----------------------------------------------+-----+----------+
+| B | Aftersomedeliberation,theyoung | masterreplied, | “Nathan,inyourplace,IthinkIshouldfeelverymuch | so, | myself.~ |
+| C | Aftersomedeliberation,theyoung | masterreplied, | “Nathan,inyourplace,IthinkIshouldfeelverymuch | so, | myself.~ |
+| D | Aftersomedeliberation,theyoung | masterreplied, | “Nathan,inyourplace,IthinkIshouldfeelverymuch | so, | myself.~ |
+| E | Aftersomedeliberation,theyoung | masterreplied, | “Nathan,inyourplace,IthinkIshouldfeelverymuch | so  | myself.~ |
+| F | Aftersomedeliberation,theyoung | masterreplied, | “Nathan,inyourplace,IthinkIshouldfeelverymuch | so, | myself.~ |
++---+--------------------------------+----------------+-----------------------------------------------+-----+----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------+
+| B | Youarefree.”~ |
+| C | Youarefree.”~ |
+| D | Youarefree.”~ |
+| E | Youarefree.”~ |
+| F | Youarefree.”~ |
++---+---------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Heimmediatelymadehimoutfreepapers;depositedasumofmoneyinthehandsoftheQuaker,tobejudiciouslyusedinassistinghimtostartinlife,andleftaverysensibleandkindletterofadvicetotheyoungman.~ |
+| C | Heimmediatelymadehimoutfreepapers;depositedasumofmoneyinthehandsoftheQuaker,tobejudiciouslyusedinassistinghimtostartinlife,andleftaverysensibleandkindletterofadvicetotheyoungman.~ |
+| D | Heimmediatelymadehimoutfreepapers;depositedasumofmoneyinthehandsoftheQuaker,tobejudiciouslyusedinassistinghimtostartinlife,andleftaverysensibleandkindletterofadvicetotheyoungman.~ |
+| E | Heimmediatelymadehimoutfreepapers;depositedasumofmoneyinthehandsoftheQuaker,tobejudiciouslyusedinassistinghimtostartinlife,andleftaverysensibleandkindletterofadvicetotheyoungman.~ |
+| F | Heimmediatelymadehimoutfreepapers;depositedasumofmoneyinthehandsoftheQuaker,tobejudiciouslyusedinassistinghimtostartinlife,andleftaverysensibleandkindletterofadvicetotheyoungman.~ |
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------+
+| B | Thatletterwasforsometimeinthewriter'shands.~ |
+| C | Thatletterwasforsometimeinthewriter'shands.~ |
+| D | Thatletterwasforsometimeinthewriter'shands.~ |
+| E | Thatletterwasforsometimeinthewriter'shands.~ |
+| F | Thatletterwasforsometimeinthewriter'shands.~ |
++---+----------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------+----------------------+-------------+----------------------------------------------------------+---------+
+| B | Theauthorhopesshehasdonejusticetothat | nobility,generosity, | -           | andhumanity,whichinmanycasescharacterizeindividualsatthe | South.~ |
+| C | Theauthorhopesshehasdonejusticetothat | nobility,            | generosity, | andhumanity,whichinmanycasescharacterizeindividualsatthe | South.~ |
+| D | Theauthorhopesshehasdonejusticetothat | nobility,            | generosity  | andhumanity,whichinmanycasescharacterizeindividualsatthe | South.~ |
+| E | Theauthorhopesshehasdonejusticetothat | nobility,            | generosity, | andhumanity,whichinmanycasescharacterizeindividualsatthe | south.~ |
+| F | Theauthorhopesshehasdonejusticetothat | nobility,            | generosity, | andhumanity,whichinmanycasescharacterizeindividualsatthe | South.~ |
++---+---------------------------------------+----------------------+-------------+----------------------------------------------------------+---------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------+
+| B | Suchinstancessaveusfromutterdespairofourkind.~ |
+| C | Suchinstancessaveusfromutterdespairofourkind.~ |
+| D | Suchinstancessaveusfromutterdespairofourkind.~ |
+| E | Suchinstancessaveusfromutterdespairofourkind.~ |
+| F | Suchinstancessaveusfromutterdespairofourkind.~ |
++---+------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+------------+---------+-------------------+-----+---------------------------------------------------+------------+
+| B | But, | sheasksany | person, | whoknowstheworld, | are | suchcharacters<hi n="start"/>common<hi n="end"/>, | anywhere?~ |
+| C | But, | sheasksany | person, | whoknowstheworld, | are | suchcharacters<hi n="start"/>common<hi n="end"/>, | anywhere?~ |
+| D | But, | sheasksany | person, | whoknowstheworld, | are | suchcharacters<hi n="start"/>common<hi n="end"/>, | anywhere?~ |
+| E | But  | sheasksany | person  | whoknowstheworld, | Are | suchcharacters<hi n="start"/>common<hi n="end"/>, | anywhere?~ |
+| F | But, | sheasksany | person, | whoknowstheworld, | are | suchcharacters<hi n="start"/>common<hi n="end"/>, | anywhere?~ |
++---+------+------------+---------+-------------------+-----+---------------------------------------------------+------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------+-------------+--------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Formanyyearsofherlife,theauthoravoidedall | readingupon | orallusiontothesubjectofslavery,consideringitastoopainfultobeinquiredinto,andonewhichadvancinglightandcivilizationwouldcertainlylivedown.~ |
+| C | Formanyyearsofherlife,theauthoravoidedall | readingupon | orallusiontothesubjectofslavery,consideringitastoopainfultobeinquiredinto,andonewhichadvancinglightandcivilizationwouldcertainlylivedown.~ |
+| D | Formanyyearsofherlife,theauthoravoidedall | readingupon | orallusiontothesubjectofslavery,consideringitastoopainfultobeinquiredinto,andonewhichadvancinglightandcivilizationwouldcertainlylivedown.~ |
+| E | Formanyyearsofherlife,theauthoravoidedall | readingupon | orallusiontothesubjectofslavery,consideringitastoopainfultobeinquiredinto,andonewhichadvancinglightandcivilizationwouldcertainlylivedown.~ |
+| F | Formanyyearsofherlife,theauthoravoidedall | readingupon | orallusiontothesubjectofslavery,consideringitastoopainfultobeinquiredinto,andonewhichadvancinglightandcivilizationwouldcertainlylivedown.~ |
++---+-------------------------------------------+-------------+--------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+--------------------------+-------+-----------------------------------------------------------------------------------+-----------------+-----------------------------------------------------------+----------------+-------------------------------+----------------+------------------------------+--------+-------+--------+---------------------------------------------------------------+-----------+--------------------------------------------------------------------------------------------------------------------+
+| B | But, | sincethelegislativeactof | 1850, | whensheheard,withperfectsurpriseandconsternation,Christianandhumanepeopleactually | recommendingthe | remandingescapedfugitivesintoslavery,asadutybindingongood | citizens,—when | sheheard,onallhands,fromkind, | compassionate  | andestimablepeople,inthefree | states | ofthe | North, | deliberationsanddiscussionsastowhatChristiandutycouldbeonthis | head,—she | couldonlythink,ThesemenandChristianscannotknowwhatslaveryis;iftheydid,suchaquestioncouldneverbeopenfordiscussion.~ |
+| C | But  | sincethelegislativeactof | 1851, | whensheheard,withperfectsurpriseandconsternation,Christianandhumanepeopleactually | recommendingthe | remandingescapedfugitivesintoslavery,asadutybindingongood | citizens—when  | sheheard,onallhands,fromkind, | compassionate, | andestimablepeople,inthefree | States | ofthe | North, | deliberationsanddiscussionsastowhatChristiandutycouldbeonthis | head—she  | couldonlythink,ThesemenandChristianscannotknowwhatslaveryis;iftheydid,suchaquestioncouldneverbeopenfordiscussion.~ |
+| D | But, | sincethelegislativeactof | 1850, | whensheheard,withperfectsurpriseandconsternation,Christianandhumanepeopleactually | recommendingthe | remandingescapedfugitivesintoslavery,asadutybindingongood | citizens,—when | sheheard,onallhands,fromkind, | compassionate  | andestimablepeople,inthefree | states | ofthe | North, | deliberationsanddiscussionsastowhatChristiandutycouldbeonthis | head,—she | couldonlythink,ThesemenandChristianscannotknowwhatslaveryis;iftheydid,suchaquestioncouldneverbeopenfordiscussion.~ |
+| E | But, | sincethelegislativeactof | 1850, | whensheheard,withperfectsurpriseandconsternation,Christianandhumanepeopleactually | recommendingthe | remandingescapedfugitivesintoslavery,asadutybindingongood | citizens,—when | sheheard,onallhands,fromkind, | compassionate, | andestimablepeople,inthefree | states | ofthe | north, | deliberationsanddiscussionsastowhatChristiandutycouldbeonthis | head,—she | couldonlythink,ThesemenandChristianscannotknowwhatslaveryis;iftheydid,suchaquestioncouldneverbeopenfordiscussion.~ |
+| F | But, | sincethelegislativeactof | 1850, | whensheheard,withperfectsurpriseandconsternation,Christianandhumanepeopleactually | recommendingthe | remandingescapedfugitivesintoslavery,asadutybindingongood | citizens,—when | sheheard,onallhands,fromkind, | compassionate, | andestimablepeople,inthefree | states | ofthe | North, | deliberationsanddiscussionsastowhatChristiandutycouldbeonthis | head,—she | couldonlythink,ThesemenandChristianscannotknowwhatslaveryis;iftheydid,suchaquestioncouldneverbeopenfordiscussion.~ |
++---+------+--------------------------+-------+-----------------------------------------------------------------------------------+-----------------+-----------------------------------------------------------+----------------+-------------------------------+----------------+------------------------------+--------+-------+--------+---------------------------------------------------------------+-----------+--------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------+
+| B | Andfromthisaroseadesiretoexhibititina<hi n="start"/>livingdramaticreality<hi n="end"/>.~ |
+| C | Andfromthisaroseadesiretoexhibititina<hi n="start"/>livingdramaticreality<hi n="end"/>.~ |
+| D | Andfromthisaroseadesiretoexhibititina<hi n="start"/>livingdramaticreality<hi n="end"/>.~ |
+| E | Andfromthisaroseadesiretoexhibititina<hi n="start"/>livingdramaticreality<hi n="end"/>.~ |
+| F | Andfromthisaroseadesiretoexhibititina<hi n="start"/>livingdramaticreality<hi n="end"/>.~ |
++---+------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------+
+| B | Shehasendeavoredtoshowitfairly,initsbestanditsworstphases.~ |
+| C | Shehasendeavoredtoshowitfairly,initsbestanditsworstphases.~ |
+| D | Shehasendeavoredtoshowitfairly,initsbestanditsworstphases.~ |
+| E | Shehasendeavoredtoshowitfairly,initsbestanditsworstphases.~ |
+| F | Shehasendeavoredtoshowitfairly,initsbestanditsworstphases.~ |
++---+-------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------+-----+--------------------------------------------------------+--------+------------------------+
+| B | Inits<hi n="start"/>best<hi n="end"/>aspect,shehas,perhaps,beensuccessful;but, | oh! | whoshallsaywhatyetremainsuntoldinthatvalleyandshadowof | death, | thatliestheotherside?~ |
+| C | Inits<hi n="start"/>best<hi n="end"/>aspect,shehas,perhaps,beensuccessful;but, | oh! | whoshallsaywhatyetremainsuntoldinthatvalleyandshadowof | death  | thatliestheotherside?~ |
+| D | Inits<hi n="start"/>best<hi n="end"/>aspect,shehas,perhaps,beensuccessful;but, | O!  | whoshallsaywhatyetremainsuntoldinthatvalleyandshadowof | death  | thatliestheotherside?~ |
+| E | Inits<hi n="start"/>best<hi n="end"/>aspect,shehas,perhaps,beensuccessful;but, | O,  | whoshallsaywhatyetremainsuntoldinthatvalleyandshadowof | death, | thatliestheotherside?~ |
+| F | Inits<hi n="start"/>best<hi n="end"/>aspect,shehas,perhaps,beensuccessful;but, | oh! | whoshallsaywhatyetremainsuntoldinthatvalleyandshadowof | death, | thatliestheotherside?~ |
++---+--------------------------------------------------------------------------------+-----+--------------------------------------------------------+--------+------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------+--------+-------+-------------+-----------------+--------------+-------------+------------+--------------------------------------+-----------------+------------------+
+| B | Toyou,generous,noble-mindedmenand | women, | ofthe | South,—you, | whosevirtue,and | magnanimity, | andpurityof | character, | arethegreaterfortheseverertrialithas | encountered,—to | youisherappeal.~ |
+| C | Toyou,generous,noble-mindedmenand | women  | ofthe | South—you,  | whosevirtue,and | magnanmity,  | andpurityof | character, | arethegreaterfortheseverertrialithas | encountered—to  | youisherappeal.~ |
+| D | Toyou,generous,noble-mindedmenand | women  | ofthe | South,—you, | whosevirtue,and | magnanimity, | andpurityof | character, | arethegreaterfortheseverertrialithas | encountered,—to | youisherappeal.~ |
+| E | Toyou,generous,noble-mindedmenand | women  | ofthe | south,—you, | whosevirtue,and | magnanimity, | andpurityof | character  | arethegreaterfortheseverertrialithas | encountered,—to | youisherappeal.~ |
+| F | Toyou,generous,noble-mindedmenand | women, | ofthe | South,—you, | whosevirtue,and | magnanimity, | andpurityof | character, | arethegreaterfortheseverertrialithas | encountered,—to | youisherappeal.~ |
++---+-----------------------------------+--------+-------+-------------+-----------------+--------------+-------------+------------+--------------------------------------+-----------------+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------+--------+---------------------------------------------------------------------+
+| B | Haveyounot,inyourownsecretsouls,inyourownprivateconversings,feltthattherearewoesand | evils, | inthisaccursedsystem,farbeyondwhatarehereshadowed,orcanbeshadowed?~ |
+| C | Haveyounot,inyourownsecretsouls,inyourownprivateconversings,feltthattherearewoesand | evils  | inthisaccursedsystem,farbeyondwhatarehereshadowed,orcanbeshadowed?~ |
+| D | Haveyounot,inyourownsecretsouls,inyourownprivateconversings,feltthattherearewoesand | evils, | inthisaccursedsystem,farbeyondwhatarehereshadowed,orcanbeshadowed?~ |
+| E | Haveyounot,inyourownsecretsouls,inyourownprivateconversings,feltthattherearewoesand | evils, | inthisaccursedsystem,farbeyondwhatarehereshadowed,orcanbeshadowed?~ |
+| F | Haveyounot,inyourownsecretsouls,inyourownprivateconversings,feltthattherearewoesand | evils, | inthisaccursedsystem,farbeyondwhatarehereshadowed,orcanbeshadowed?~ |
++---+-------------------------------------------------------------------------------------+--------+---------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------+
+| B | Canitbeotherwise?~ |
+| C | Canitbeotherwise?~ |
+| D | Canitbeotherwise?~ |
+| E | Canitbeotherwise?~ |
+| F | Canitbeotherwise?~ |
++---+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------+
+| B | Is<hi n="start"/>man<hi n="end"/>everacreaturetobetrustedwithwhollyirresponsiblepower?~ |
+| C | Is<hi n="start"/>man<hi n="end"/>everacreaturetobetrustedwithwhollyirresponsiblepower?~ |
+| D | Is<hi n="start"/>man<hi n="end"/>everacreaturetobetrustedwithwhollyirresponsiblepower?~ |
+| E | Is<hi n="start"/>man<hi n="end"/>everacreaturetobetrustedwithwhollyirresponsiblepower?~ |
+| F | Is<hi n="start"/>man<hi n="end"/>everacreaturetobetrustedwithwhollyirresponsiblepower?~ |
++---+-----------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------+-----------+-----------------------+--------+-------------------------------+-------+-------------------------+
+| B | Anddoesnottheslavesystem, | bydenying | theslavealllegalright | of     | testimony,makeeveryindividual | owner | anirresponsibledespot?~ |
+| C | Anddoesnottheslavesystem, | bydenying | theslavealllegalright | togive | testimony,makeeveryindividual | -     | anirresponsibledespot?~ |
+| D | Anddoesnottheslavesystem, | bydenying | theslavealllegalright | of     | testimony,makeeveryindividual | owner | anirresponsibledespot?~ |
+| E | Anddoesnottheslavesystem, | bydenying | theslavealllegalright | of     | testimony,makeeveryindividual | owner | anirresponsibledespot?~ |
+| F | Anddoesnottheslavesystem, | bydenying | theslavealllegalright | of     | testimony,makeeveryindividual | owner | anirresponsibledespot?~ |
++---+---------------------------+-----------+-----------------------+--------+-------------------------------+-------+-------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----+---------+------------------------------------------------------+
+| B | Can | anybody | failtomaketheinferencewhatthepracticalresultwillbe?~ |
+| C | Can | anybody | failtomaketheinferencewhatthepracticalresultwillbe?~ |
+| D | Can | anybody | failtomaketheinferencewhatthepracticalresultwillbe?~ |
+| E | Can | anybody | failtomaketheinferencewhatthepracticalresultwillbe?~ |
+| F | Can | anybody | failtomaketheinferencewhatthepracticalresultwillbe?~ |
++---+-----+---------+------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------+------+-------------+----------+---------------------------------------------------------------------------+---------+--------------+
+| B | Ifthereis,asweadmit,apublicsentimentamong | you, | menofhonor, | justice  | andhumanity,istherenotalsoanotherkindofpublicsentimentamongtheruffian,the | brutal  | anddebased?~ |
+| C | Ifthereis,asweadmit,apublicsentimentamong | your | menofhonor, | justice  | andhumanity,istherenotalsoanotherkindofpublicsentimentamongtheruffian,the | brutal  | anddebased?~ |
+| D | Ifthereis,asweadmit,apublicsentimentamong | you, | menofhonor, | justice  | andhumanity,istherenotalsoanotherkindofpublicsentimentamongtheruffian,the | brutal  | anddebased?~ |
+| E | Ifthereis,asweadmit,apublicsentimentamong | you, | menofhonor, | justice, | andhumanity,istherenotalsoanotherkindofpublicsentimentamongtheruffian,the | brutal, | anddebased?~ |
+| F | Ifthereis,asweadmit,apublicsentimentamong | you, | menofhonor, | justice, | andhumanity,istherenotalsoanotherkindofpublicsentimentamongtheruffian,the | brutal, | anddebased?~ |
++---+-------------------------------------------+------+-------------+----------+---------------------------------------------------------------------------+---------+--------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------+------------+-----------------------------------------+
+| B | Andcannottheruffian,thebrutal,thedebased,by | slavelaw,  | ownjustasmanyslavesasthebestandpurest?~ |
+| C | Andcannottheruffian,thebrutal,thedebased,by | slave-law, | ownjustasmanyslavesasthebestandpurest?~ |
+| D | Andcannottheruffian,thebrutal,thedebased,by | slavelaw,  | ownjustasmanyslavesasthebestandpurest?~ |
+| E | Andcannottheruffian,thebrutal,thedebased,by | slavelaw,  | ownjustasmanyslavesasthebestandpurest?~ |
+| F | Andcannottheruffian,thebrutal,thedebased,by | slavelaw,  | ownjustasmanyslavesasthebestandpurest?~ |
++---+---------------------------------------------+------------+-----------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------+--------------+------------------------------+----------+---------------+
+| B | Arethehonorable,thejust,the | high-minded  | andcompassionate,themajority | anywhere | inthisworld?~ |
+| C | Arethehonorable,thejust,the | high-minded  | andcompassionate,themajority | anywhere | inthisworld?~ |
+| D | Arethehonorable,thejust,the | high-minded  | andcompassionate,themajority | anywhere | inthisworld?~ |
+| E | Arethehonorable,thejust,the | high-minded, | andcompassionate,themajority | anywhere | inthisworld?~ |
+| F | Arethehonorable,thejust,the | high-minded  | andcompassionate,themajority | anywhere | inthisworld?~ |
++---+-----------------------------+--------------+------------------------------+----------+---------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----+-------------+------------------------------------------+
+| B | The | slave-trade | isnow,byAmericanlaw,consideredaspiracy.~ |
+| C | The | slavetrade  | isnow,byAmericanlaw,consideredaspiracy.~ |
+| D | The | slave-trade | isnow,byAmericanlaw,consideredaspiracy.~ |
+| E | The | slavetrade  | isnow,byAmericanlaw,consideredaspiracy.~ |
+| F | The | slave-trade | isnow,byAmericanlaw,consideredaspiracy.~ |
++---+-----+-------------+------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+--------------+------------------------------------------------------------------------------------------------------+
+| B | Buta | slave-trade, | assystematicaseverwascarriedononthecoastofAfrica,isaninevitableattendantandresultofAmericanslavery.~ |
+| C | Buta | slavetrade,  | assystematicaseverwascarriedononthecoastofAfrica,isaninevitableattendantandresultofAmericanslavery.~ |
+| D | Buta | slave-trade, | assystematicaseverwascarriedononthecoastofAfrica,isaninevitableattendantandresultofAmericanslavery.~ |
+| E | Buta | slavetrade,  | assystematicaseverwascarriedononthecoastofAfrica,isaninevitableattendantandresultofAmericanslavery.~ |
+| F | Buta | slave-trade, | assystematicaseverwascarriedononthecoastofAfrica,isaninevitableattendantandresultofAmericanslavery.~ |
++---+------+--------------+------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------+
+| B | Anditsheart-breakanditshorrors,<hi n="start"/>can<hi n="end"/>theybetold?~ |
+| C | Anditsheart-breakanditshorrors,<hi n="start"/>can<hi n="end"/>theybetold?~ |
+| D | Anditsheart-breakanditshorrors,<hi n="start"/>can<hi n="end"/>theybetold?~ |
+| E | Anditsheart-breakanditshorrors,<hi n="start"/>can<hi n="end"/>theybetold?~ |
+| F | Anditsheart-breakanditshorrors,<hi n="start"/>can<hi n="end"/>theybetold?~ |
++---+----------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------+-------+---------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Thewriterhasgivenonlyafaintshadow,adimpicture, | ofthe | anguishanddespairthatare,atthisverymoment,rivingthousandsofhearts,shatteringthousandsoffamilies,anddrivingahelplessandsensitiveracetofrenzyanddespair.~ |
+| C | Thewriterhasgivenonlyafaintshadow,adimpicture, | ofthe | anguishanddespairthatare,atthisverymoment,rivingthousandsofhearts,shatteringthousandsoffamilies,anddrivingahelplessandsensitiveracetofrenzyanddespair.~ |
+| D | Thewriterhasgivenonlyafaintshadow,adimpicture, | ofthe | anguishanddespairthatare,atthisverymoment,rivingthousandsofhearts,shatteringthousandsoffamilies,anddrivingahelplessandsensitiveracetofrenzyanddespair.~ |
+| E | Thewriterhasgivenonlyafaintshadow,adimpicture, | ofthe | anguishanddespairthatare,atthisverymoment,rivingthousandsofhearts,shatteringthousandsoffamilies,anddrivingahelplessandsensitiveracetofrenzyanddespair.~ |
+| F | Thewriterhasgivenonlyafaintshadow,adimpicture, | ofthe | anguishanddespairthatare,atthisverymoment,rivingthousandsofhearts,shatteringthousandsoffamilies,anddrivingahelplessandsensitiveracetofrenzyanddespair.~ |
++---+------------------------------------------------+-------+---------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------+-----------+-------------------------------------------------------------------+
+| B | Therearethoselivingwhoknowthemotherswhomthisaccursedtraffichasdriventothemurderoftheir | children; | andthemselvesseekingindeathashelterfromwoesmoredreadedthandeath.~ |
+| C | Therearethoselivingwhoknowthemotherswhomthisaccursedtraffichasdriventothemurderoftheir | children, | andthemselvesseekingindeathashelterfromwoesmoredreadedthandeath.~ |
+| D | Therearethoselivingwhoknowthemotherswhomthisaccursedtraffichasdriventothemurderoftheir | children; | andthemselvesseekingindeathashelterfromwoesmoredreadedthandeath.~ |
+| E | Therearethoselivingwhoknowthemotherswhomthisaccursedtraffichasdriventothemurderoftheir | children; | andthemselvesseekingindeathashelterfromwoesmoredreadedthandeath.~ |
+| F | Therearethoselivingwhoknowthemotherswhomthisaccursedtraffichasdriventothemurderoftheir | children; | andthemselvesseekingindeathashelterfromwoesmoredreadedthandeath.~ |
++---+----------------------------------------------------------------------------------------+-----------+-------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------+----------+---------------------------------------------------------------------------------------------------+----+------------+------------+------------------------------------------------------+
+| B | Nothingof | tragedy  | canbewritten,canbespoken,canbeconceived,thatequalsthefrightfulrealityofscenesdailyandhourlyacting | on | ourshores, | beneaththe | shadowofAmericanlaw,andtheshadowofthecrossofChrist.~ |
+| C | Nothingof | tradgedy | canbewritten,canbespoken,canbeconceived,thatequalsthefrightfulrealityofscenesdailyandhourlyacting | an | ourshores, | beneaththe | shadowofAmericanlaw,andtheshadowofthecrossofChrist.~ |
+| D | Nothingof | tragedy  | canbewritten,canbespoken,canbeconceived,thatequalsthefrightfulrealityofscenesdailyandhourlyacting | on | ourshores, | beneaththe | shadowofAmericanlaw,andtheshadowofthecrossofChrist.~ |
+| E | Nothingof | tragedy  | canbewritten,canbespoken,canbeconceived,thatequalsthefrightfulrealityofscenesdailyandhourlyacting | on | ourshores, | beneaththe | shadowofAmericanlaw,andtheshadowofthecrossofChrist.~ |
+| F | Nothingof | tragedy  | canbewritten,canbespoken,canbeconceived,thatequalsthefrightfulrealityofscenesdailyandhourlyacting | on | ourshores, | beneaththe | shadowofAmericanlaw,andtheshadowofthecrossofChrist.~ |
++---+-----------+----------+---------------------------------------------------------------------------------------------------+----+------------+------------+------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------+
+| B | Andnow,menandwomenofAmerica,isthisathingtobetrifledwith,apologizedfor,andpassedoverinsilence?~ |
+| C | Andnow,menandwomenofAmerica,isthisathingtobetrifledwith,apologizedfor,andpassedoverinsilence?~ |
+| D | Andnow,menandwomenofAmerica,isthisathingtobetrifledwith,apologizedfor,andpassedoverinsilence?~ |
+| E | Andnow,menandwomenofAmerica,isthisathingtobetrifledwith,apologizedfor,andpassedoverinsilence?~ |
+| F | Andnow,menandwomenofAmerica,isthisathingtobetrifledwith,apologizedfor,andpassedoverinsilence?~ |
++---+------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------+----------------+-----------------------+--------------------+-------------+----+-----------+---------------------------------------------+
+| B | FarmersofMassachusetts,ofNewHampshire,ofVermont,ofConnecticut,whoreadthisbookbytheblazeofyour | winter-evening | fire,—strong-hearted, | generoussailorsand | ship-owners | of | Maine,—is | thisathingforyoutocountenanceandencourage?~ |
+| C | FarmersofMassachusetts,ofNewHampshire,ofVermont,ofConnecticut,whoreadthisbookbytheblazeofyour | winter-evening | fire—strong-hearted,  | generoussailorsand | ship-owners | of | Maine—is  | thisathingforyoutocountenanceandencourage?~ |
+| D | FarmersofMassachusetts,ofNewHampshire,ofVermont,ofConnecticut,whoreadthisbookbytheblazeofyour | winter-evening | fire,—strong-hearted, | generoussailorsand | ship-owners | of | Maine,—is | thisathingforyoutocountenanceandencourage?~ |
+| E | FarmersofMassachusetts,ofNewHampshire,ofVermont,ofConnecticut,whoreadthisbookbytheblazeofyour | winterevening  | fire,—strong-hearted, | generoussailorsand | shipowners  | of | Maine,—is | thisathingforyoutocountenanceandencourage?~ |
+| F | FarmersofMassachusetts,ofNewHampshire,ofVermont,ofConnecticut,whoreadthisbookbytheblazeofyour | winter-evening | fire,—strong-hearted, | generoussailorsand | ship-owners | of | Maine,—is | thisathingforyoutocountenanceandencourage?~ |
++---+-----------------------------------------------------------------------------------------------+----------------+-----------------------+--------------------+-------------+----+-----------+---------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------+-----------------+---------------------------------------------+
+| B | BraveandgenerousmenofNewYork,farmersofrichandjoyousOhio,andyeofthewideprairie | states,—answer, | isthisathingforyoutoprotectandcountenance?~ |
+| C | BraveandgenerousmenofNewYork,farmersofrichandjoyousOhio,andyeofthewideprairie | States—answer,  | isthisathingforyoutoprotectandcountenance?~ |
+| D | BraveandgenerousmenofNewYork,farmersofrichandjoyousOhio,andyeofthewideprairie | states,—answer, | isthisathingforyoutoprotectandcountenance?~ |
+| E | BraveandgenerousmenofNewYork,farmersofrichandjoyousOhio,andyeofthewideprairie | states,—answer, | isthisathingforyoutoprotectandcountenance?~ |
+| F | BraveandgenerousmenofNewYork,farmersofrichandjoyousOhio,andyeofthewideprairie | states,—answer, | isthisathingforyoutoprotectandcountenance?~ |
++---+-------------------------------------------------------------------------------+-----------------+---------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------+---------------+---------+----------+-----------------------+-----------+---------------------+--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+-------------------------------------------------------------------------------+--------+----+----------+----------------------+
+| B | Andyou,mothersof | America,—you, | whohave | learned, | bythecradlesofyourown | children, | toloveandfeelforall | man=kind,—by | thesacredloveyoubearyourchild;byyourjoyinhisbeautiful,spotlessinfancy;bythemotherlypityandtendernesswithwhichyouguidehisgrowingyears;bytheanxietiesofhiseducation;bytheprayersyoubreatheforhissoul'seternal | good;—I | beseechyou,pitythemotherwhohasallyouraffections,andnotonelegalrighttoprotect, | guide, | or | educate, | thechildofherbosom!~ |
+| C | Andyou,mothersof | America—you,  | whohave | learned, | bythecradlesofyourown | children, | toloveandfeelforall | mankind—by   | thesacredloveyoubearyourchild;byyourjoyinhisbeautiful,spotlessinfancy;bythemotherlypityandtendernesswithwhichyouguidehisgrowingyears;bytheanxietiesofhiseducation;bytheprayersyoubreatheforhissoul'seternal | good—I  | beseechyou,pitythemotherwhohasallyouraffections,andnotonelegalrighttoprotect, | guide, | or | educate, | thechildofherbosom!~ |
+| D | Andyou,mothersof | America,—you, | whohave | learned  | bythecradlesofyourown | children  | toloveandfeelforall | man=kind,—by | thesacredloveyoubearyourchild;byyourjoyinhisbeautiful,spotlessinfancy;bythemotherlypityandtendernesswithwhichyouguidehisgrowingyears;bytheanxietiesofhiseducation;bytheprayersyoubreatheforhissoul'seternal | good,—I | beseechyou,pitythemotherwhohasallyouraffections,andnotonelegalrighttoprotect, | guide  | or | educate, | thechildofherbosom!~ |
+| E | Andyou,mothersof | America,—you, | whohave | learned, | bythecradlesofyourown | children, | toloveandfeelforall | mankind,—by  | thesacredloveyoubearyourchild;byyourjoyinhisbeautiful,spotlessinfancy;bythemotherlypityandtendernesswithwhichyouguidehisgrowingyears;bytheanxietiesofhiseducation;bytheprayersyoubreatheforhissoul'seternal | good;—I | beseechyou,pitythemotherwhohasallyouraffections,andnotonelegalrighttoprotect, | guide, | or | educate  | thechildofherbosom!~ |
+| F | Andyou,mothersof | America,—you, | whohave | learned, | bythecradlesofyourown | children, | toloveandfeelforall | mankind,—by  | thesacredloveyoubearyourchild;byyourjoyinhisbeautiful,spotlessinfancy;bythemotherlypityandtendernesswithwhichyouguidehisgrowingyears;bytheanxietiesofhiseducation;bytheprayersyoubreatheforhissoul'seternal | good;—I | beseechyou,pitythemotherwhohasallyouraffections,andnotonelegalrighttoprotect, | guide, | or | educate  | thechildofherbosom!~ |
++---+------------------+---------------+---------+----------+-----------------------+-----------+---------------------+--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+-------------------------------------------------------------------------------+--------+----+----------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------+------------------------------------------------------------------------+---------------+
+| B | Bythesickhourofyourchild;bythosedyingeyes,whichyoucanneverforget;bythoselastcries,thatwrungyourheartwhenyoucouldneitherhelpnorsave;bythedesolationofthatemptycradle,thatsilent | nursery,—I | beseechyou,pitythosemothersthatareconstantlymadechildlessbytheAmerican | slave-trade!~ |
+| C | Bythesickhourofyourchild;bythosedyingeyes,whichyoucanneverforget;bythoselastcries,thatwrungyourheartwhenyoucouldneitherhelpnorsave;bythedesolationofthatemptycradle,thatsilent | nursery—I  | beseechyou,pitythosemothersthatareconstantlymadechildlessbytheAmerican | slavetrade!~  |
+| D | Bythesickhourofyourchild;bythosedyingeyes,whichyoucanneverforget;bythoselastcries,thatwrungyourheartwhenyoucouldneitherhelpnorsave;bythedesolationofthatemptycradle,thatsilent | nursery,—I | beseechyou,pitythosemothersthatareconstantlymadechildlessbytheAmerican | slave-trade!~ |
+| E | Bythesickhourofyourchild;bythosedyingeyes,whichyoucanneverforget;bythoselastcries,thatwrungyourheartwhenyoucouldneitherhelpnorsave;bythedesolationofthatemptycradle,thatsilent | nursery,—I | beseechyou,pitythosemothersthatareconstantlymadechildlessbytheAmerican | slavetrade!~  |
+| F | Bythesickhourofyourchild;bythosedyingeyes,whichyoucanneverforget;bythoselastcries,thatwrungyourheartwhenyoucouldneitherhelpnorsave;bythedesolationofthatemptycradle,thatsilent | nursery,—I | beseechyou,pitythosemothersthatareconstantlymadechildlessbytheAmerican | slave-trade!~ |
++---+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------+------------------------------------------------------------------------+---------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------+
+| B | Andsay,mothersofAmerica,isthisathingtobedefended,sympathizedwith,passedoverinsilence?~ |
+| C | Andsay,mothersofAmerica,isthisathingtobedefended,sympathizedwith,passedoverinsilence?~ |
+| D | Andsay,mothersofAmerica,isthisathingtobedefended,sympathizedwith,passedoverinsilence?~ |
+| E | Andsay,mothersofAmerica,isthisathingtobedefended,sympathizedwith,passedoverinsilence?~ |
+| F | Andsay,mothersofAmerica,isthisathingtobedefended,sympathizedwith,passedoverinsilence?~ |
++---+----------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------+--------+------------------------------+----+-----------+
+| B | Doyousaythatthepeopleofthefree | states | havenothingtodowithit,andcan | do | nothing?~ |
+| C | Doyousaythatthepeopleofthefree | States | havenothingtodowithit,andcan | no | nothing?~ |
+| D | Doyousaythatthepeopleofthefree | states | havenothingtodowithit,andcan | do | nothing?~ |
+| E | Doyousaythatthepeopleofthefree | states | havenothingtodowithit,andcan | do | nothing?~ |
+| F | Doyousaythatthepeopleofthefree | states | havenothingtodowithit,andcan | do | nothing?~ |
++---+--------------------------------+--------+------------------------------+----+-----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------+
+| B | WouldtoGodthisweretrue!~ |
+| C | WouldtoGodthisweretrue!~ |
+| D | WouldtoGodthisweretrue!~ |
+| E | WouldtoGodthisweretrue!~ |
+| F | WouldtoGodthisweretrue!~ |
++---+--------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------+
+| B | Butitisnottrue.~ |
+| C | Butitisnottrue.~ |
+| D | Butitisnottrue.~ |
+| E | Butitisnottrue.~ |
+| F | Butitisnottrue.~ |
++---+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------+--------+----------------------------------------------------+--------+-------------------------+--------+------------------------------------------------------------------------------+
+| B | Thepeopleofthefree | states | havedefended,encouraged,andparticipated;andaremore | guilty | forit,beforeGod,thanthe | South, | inthattheyhave<hi n="start"/>not<hi n="end"/>theapologyofeducationorcustom.~ |
+| C | Thepeopleofthefree | States | havedefended,encouraged,andparticipated;andaremore | gnilty | forit,beforeGod,thanthe | South, | inthattheyhave<hi n="start"/>not<hi n="end"/>theapologyofeducationorcustom.~ |
+| D | Thepeopleofthefree | states | havedefended,encouraged,andparticipated;andaremore | guilty | forit,beforeGod,thanthe | South, | inthattheyhave<hi n="start"/>not<hi n="end"/>theapologyofeducationorcustom.~ |
+| E | Thepeopleofthefree | states | havedefended,encouraged,andparticipated;andaremore | guilty | forit,beforeGod,thanthe | south, | inthattheyhave<hi n="start"/>not<hi n="end"/>theapologyofeducationorcustom.~ |
+| F | Thepeopleofthefree | states | havedefended,encouraged,andparticipated;andaremore | guilty | forit,beforeGod,thanthe | South, | inthattheyhave<hi n="start"/>not<hi n="end"/>theapologyofeducationorcustom.~ |
++---+--------------------+--------+----------------------------------------------------+--------+-------------------------+--------+------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------+--------+------------------+-----------+----------------------------+--------+------------------------------------------------------------------------+--------------------------------------------------------------------------------------+------------------+--------+--------------------------------------------+-------+-------------------------------------------------+
+| B | Ifthemothersofthefree | states | hadallfeltasthey | should,in | timespast,thesonsofthefree | states | wouldnothavebeentheholders,and,proverbially,thehardestmastersofslaves; | thesonsofthefreestateswouldnothaveconnivedattheextensionofslavery,inournationalbody; | thesonsofthefree | states | wouldnot,astheydo,tradethesoulsandbodiesof | menas | anequivalenttomoney,intheirmercantiledealings.~ |
+| C | Ifthemothersofthefree | States | hadallfeltasthey | should,in | timespast,thesonsofthefree | States | wouldnothavebeentheholders,and,proverbially,thehardestmastersofslaves; | -                                                                                    | thesonsofthefree | States | wouldnot,astheydo,tradethesoulsandbodiesof | menas | anequivalenttomoney,intheirmercantiledealings.~ |
+| D | Ifthemothersofthefree | states | hadallfeltasthey | should,in | timespast,thesonsofthefree | states | wouldnothavebeentheholders,and,proverbially,thehardestmastersofslaves; | thesonsofthefreestateswouldnothaveconnivedattheextensionofslavery,inournationalbody; | thesonsofthefree | states | wouldnot,astheydo,tradethesoulsandbodiesof | menas | anequivalenttomoney,intheirmercantiledealings.~ |
+| E | Ifthemothersofthefree | states | hadallfeltasthey | should,in | timespast,thesonsofthefree | states | wouldnothavebeentheholders,and,proverbially,thehardestmastersofslaves; | thesonsofthefreestateswouldnothaveconnivedattheextensionofslavery,inournationalbody; | thesonsofthefree | states | wouldnot,astheydo,tradethesoulsandbodiesof | menas | anequivalenttomoney,intheirmercantiledealings.~ |
+| F | Ifthemothersofthefree | states | hadallfeltasthey | should,in | timespast,thesonsofthefree | states | wouldnothavebeentheholders,and,proverbially,thehardestmastersofslaves; | thesonsofthefreestateswouldnothaveconnivedattheextensionofslavery,inournationalbody; | thesonsofthefree | states | wouldnot,astheydo,tradethesoulsandbodiesof | menas | anequivalenttomoney,intheirmercantiledealings.~ |
++---+-----------------------+--------+------------------+-----------+----------------------------+--------+------------------------------------------------------------------------+--------------------------------------------------------------------------------------+------------------+--------+--------------------------------------------+-------+-------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------+----------+-------------------------------------------------------------+---------+
+| B | Therearemultitudesofslavestemporarilyowned,andsoldagain,bymerchantsin | northern | cities;andshallthewholeguiltorobloquyofslaveryfallonlyonthe | South?~ |
+| C | Therearemultitudesofslavestemporarilyowned,andsoldagain,bymerchantsin | Northern | cities;andshallthewholeguiltorobloquyofslaveryfallonlyonthe | South?~ |
+| D | Therearemultitudesofslavestemporarilyowned,andsoldagain,bymerchantsin | northern | cities;andshallthewholeguiltorobloquyofslaveryfallonlyonthe | South?~ |
+| E | Therearemultitudesofslavestemporarilyowned,andsoldagain,bymerchantsin | northern | cities;andshallthewholeguiltorobloquyofslaveryfallonlyonthe | south?~ |
+| F | Therearemultitudesofslavestemporarilyowned,andsoldagain,bymerchantsin | Northern | cities;andshallthewholeguiltorobloquyofslaveryfallonlyonthe | South?~ |
++---+-----------------------------------------------------------------------+----------+-------------------------------------------------------------+---------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------+----------+----------+----------+-------------+-----------------------------------------------------+--------+------------------------------------------+
+| B | Northernmen, | northern | mothers, | northern | Christians, | havesomethingmoretodothandenouncetheirbrethrenatthe | South; | theyhavetolooktotheevilamongthemselves.~ |
+| C | Northernmen, | Northern | mothers, | Northern | Christians, | havesomethingmoretodothandenouncetheirbrethrenatthe | South; | theyhavetolooktotheevilamongthemselves.~ |
+| D | Northernmen, | northern | mothers, | northern | Christians, | havesomethingmoretodothandenouncetheirbrethrenatthe | South; | theyhavetolooktotheevilamongthemselves.~ |
+| E | Northernmen, | northern | mothers, | northern | Christians  | havesomethingmoretodothandenouncetheirbrethrenatthe | south; | theyhavetolooktotheevilamongthemselves.~ |
+| F | Northernmen, | Northern | mothers, | Northern | Christians, | havesomethingmoretodothandenouncetheirbrethrenatthe | South; | theyhavetolooktotheevilamongthemselves.~ |
++---+--------------+----------+----------+----------+-------------+-----------------------------------------------------+--------+------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+--------------------------+
+| B | But, | whatcananyindividualdo?~ |
+| C | But, | whatcananyindividualdo?~ |
+| D | But, | whatcananyindividualdo?~ |
+| E | But  | whatcananyindividualdo?~ |
+| F | But, | whatcananyindividualdo?~ |
++---+------+--------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----+-------+---------------------------+
+| B | Of | that, | everyindividualcanjudge.~ |
+| C | Of | that  | everyindividualcanjudge.~ |
+| D | Of | that  | everyindividualcanjudge.~ |
+| E | Of | that, | everyindividualcanjudge.~ |
+| F | Of | that, | everyindividualcanjudge.~ |
++---+----+-------+---------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------+----------+-----------------------------------------------------------+
+| B | Thereisonethingthateveryindividualcan | do,—they | canseetoitthat<hi n="start"/>theyfeelright<hi n="end"/>.~ |
+| C | Thereisonethingthateveryindividualcan | do—they  | canseetoitthat<hi n="start"/>theyfeelright<hi n="end"/>.~ |
+| D | Thereisonethingthateveryindividualcan | do,—they | canseetoitthat<hi n="start"/>theyfeelright<hi n="end"/>.~ |
+| E | Thereisonethingthateveryindividualcan | do,—they | canseetoitthat<hi n="start"/>theyfeelright<hi n="end"/>.~ |
+| F | Thereisonethingthateveryindividualcan | do,—they | canseetoitthat<hi n="start"/>theyfeelright<hi n="end"/>.~ |
++---+---------------------------------------+----------+-----------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------------+------------+-----+---------+---------------------------------------------------------------------+
+| B | Anatmosphereofsympatheticinfluenceencircleseveryhumanbeing;andthemanorwomanwho<hi n="start"/>feels<hi n="end"/>strongly, | healthily  | and | justly, | onthegreatinterestsofhumanity,isaconstantbenefactortothehumanrace.~ |
+| C | Anatmosphereofsympatheticinfluenceencircleseveryhumanbeing;andthemanorwomanwho<hi n="start"/>feels<hi n="end"/>strongly, | healthily, | and | justly, | onthegreatinterestsofhumanity,isaconstantbenefactortothehumanrace.~ |
+| D | Anatmosphereofsympatheticinfluenceencircleseveryhumanbeing;andthemanorwomanwho<hi n="start"/>feels<hi n="end"/>strongly, | healthily  | and | justly, | onthegreatinterestsofhumanity,isaconstantbenefactortothehumanrace.~ |
+| E | Anatmosphereofsympatheticinfluenceencircleseveryhumanbeing;andthemanorwomanwho<hi n="start"/>feels<hi n="end"/>strongly, | healthily, | and | justly, | onthegreatinterestsofhumanity,isaconstantbenefactortothehumanrace.~ |
+| F | Anatmosphereofsympatheticinfluenceencircleseveryhumanbeing;andthemanorwomanwho<hi n="start"/>feels<hi n="end"/>strongly, | healthily, | and | justly  | onthegreatinterestsofhumanity,isaconstantbenefactortothehumanrace.~ |
++---+--------------------------------------------------------------------------------------------------------------------------+------------+-----+---------+---------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------+
+| B | See,then,toyoursympathiesinthismatter!~ |
+| C | See,then,toyoursympathiesinthismatter!~ |
+| D | See,then,toyoursympathiesinthismatter!~ |
+| E | See,then,toyoursympathiesinthismatter!~ |
+| F | See,then,toyoursympathiesinthismatter!~ |
++---+-----------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------+
+| B | AretheyinharmonywiththesympathiesofChrist?oraretheyswayedandpervertedbythesophistriesofworldlypolicy?~ |
+| C | AretheyinharmonywiththesympathiesofChrist?oraretheyswayedandpervertedbythesophistriesofworldlypolicy?~ |
+| D | AretheyinharmonywiththesympathiesofChrist?oraretheyswayedandpervertedbythesophistriesofworldlypolicy?~ |
+| E | AretheyinharmonywiththesympathiesofChrist?oraretheyswayedandpervertedbythesophistriesofworldlypolicy?~ |
+| F | AretheyinharmonywiththesympathiesofChrist?oraretheyswayedandpervertedbythesophistriesofworldlypolicy?~ |
++---+--------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------+--------+-------+--------------+----------------------------------------------------------------------------------------------------------------------------+
+| B | Christianmenandwomenofthe | North! | still | further,—you | haveanotherpower;youcan<hi n="start"/>pray!<hi n="end"/>Doyoubelieveinprayer?orhasitbecomeanindistinctapostolictradition?~ |
+| C | Christianmenandwomenofthe | North! | still | further—you  | haveanotherpower;youcan<hi n="start"/>pray!<hi n="end"/>Doyoubelieveinprayer?orhasitbecomeanindistinctapostolictradition?~ |
+| D | Christianmenandwomenofthe | North! | still | further,—you | haveanotherpower;youcan<hi n="start"/>pray!<hi n="end"/>Doyoubelieveinprayer?orhasitbecomeanindistinctapostolictradition?~ |
+| E | Christianmenandwomenofthe | north! | still | further,—you | haveanotherpower;youcan<hi n="start"/>pray!<hi n="end"/>Doyoubelieveinprayer?orhasitbecomeanindistinctapostolictradition?~ |
+| F | Christianmenandwomenofthe | North! | still | further,—you | haveanotherpower;youcan<hi n="start"/>pray!<hi n="end"/>Doyoubelieveinprayer?orhasitbecomeanindistinctapostolictradition?~ |
++---+---------------------------+--------+-------+--------------+----------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------+
+| B | Youprayfortheheathenabroad;prayalsofortheheathenathome.~ |
+| C | Youprayfortheheathenabroad;prayalsofortheheathenathome.~ |
+| D | Youprayfortheheathenabroad;prayalsofortheheathenathome.~ |
+| E | Youprayfortheheathenabroad;prayalsofortheheathenathome.~ |
+| F | Youprayfortheheathenabroad;prayalsofortheheathenathome.~ |
++---+----------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | AndprayforthosedistressedChristianswhosewholechanceofreligiousimprovementisanaccidentoftradeandsale;fromwhomanyadherencetothemoralsofChristianityis,inmanycases,animpossibility,unlesstheyhavegiventhem,fromabove,thecourageandgraceofmartyrdom.~ |
+| C | AndprayforthosedistressedChristianswhosewholechanceofreligiousimprovementisanaccidentoftradeandsale;fromwhomanyadherencetothemoralsofChristianityis,inmanycases,animpossibility,unlesstheyhavegiventhem,fromabove,thecourageandgraceofmartyrdom.~ |
+| D | AndprayforthosedistressedChristianswhosewholechanceofreligiousimprovementisanaccidentoftradeandsale;fromwhomanyadherencetothemoralsofChristianityis,inmanycases,animpossibility,unlesstheyhavegiventhem,fromabove,thecourageandgraceofmartyrdom.~ |
+| E | AndprayforthosedistressedChristianswhosewholechanceofreligiousimprovementisanaccidentoftradeandsale;fromwhomanyadherencetothemoralsofChristianityis,inmanycases,animpossibility,unlesstheyhavegiventhem,fromabove,thecourageandgraceofmartyrdom.~ |
+| F | AndprayforthosedistressedChristianswhosewholechanceofreligiousimprovementisanaccidentoftradeandsale;fromwhomanyadherencetothemoralsofChristianityis,inmanycases,animpossibility,unlesstheyhavegiventhem,fromabove,thecourageandgraceofmartyrdom.~ |
++---+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+-------------+
+| B | But, | stillmore.~ |
+| C | But, | stillmore.~ |
+| D | But, | stillmore.~ |
+| E | But  | stillmore.~ |
+| F | But, | stillmore.~ |
++---+------+-------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------+--------+---------------------------------------------+-------------+----+---------------+----------------------------------------------------------+-----------------+-------------------------------------------------------------+-------------+---------------------------------------------------------------+
+| B | Ontheshoresofourfree | states | areemergingthepoor,shattered,brokenremnants | -           | of | families,—men | andwomen,escaped,bymiraculousprovidences,fromthesurgesof | slavery,—feeble | inknowledge,and,inmanycases,infirminmoralconstitution,froma | systemwhich | confoundsandconfuseseveryprincipleofChristianityandmorality.~ |
+| C | Ontheshoresofourfree | States | areemergingthepoor,shattered,brokenremnants | offamilies, | of | men           | andwomen,escaped,bymiraculousprovidences,fromthesurgesof | slavery—feeble  | inknowledge,and,inmanycases,infirminmoralconstitution,froma | systemwhich | confoundsandconfuseseveryprincipleofChristianityandmorality.~ |
+| D | Ontheshoresofourfree | states | areemergingthepoor,shattered,brokenremnants | -           | of | families,—men | andwomen,escaped,bymiraculousprovidences,fromthesurgesof | slavery,—feeble | inknowledge,and,inmanycases,infirminmoralconstitution,froma | systemwhich | confoundsandconfuseseveryprincipleofChristianityandmorality.~ |
+| E | Ontheshoresofourfree | states | areemergingthepoor,shattered,brokenremnants | -           | of | families,—men | andwomen,escaped,bymiraculousprovidences,fromthesurgesof | slavery,—feeble | inknowledge,and,inmanycases,infirminmoralconstitution,froma | systemwhich | confoundsandconfuseseveryprincipleofChristianityandmorality.~ |
+| F | Ontheshoresofourfree | states | areemergingthepoor,shattered,brokenremnants | -           | of | families,—men | andwomen,escaped,bymiraculousprovidences,fromthesurgesof | slavery,—feeble | inknowledge,and,inmanycases,infirminmoralconstitution,froma | systemwhich | confoundsandconfuseseveryprincipleofChristianityandmorality.~ |
++---+----------------------+--------+---------------------------------------------+-------------+----+---------------+----------------------------------------------------------+-----------------+-------------------------------------------------------------+-------------+---------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------+------+--------------------------------------------------+
+| B | Theycometoseekarefugeamong | you; | theycometoseekeducation,knowledge,Christianity.~ |
+| C | Theycometoseekarefugeamong | us;  | theycometoseekeducation,knowledge,Christianity.~ |
+| D | Theycometoseekarefugeamong | you; | theycometoseekeducation,knowledge,Christianity.~ |
+| E | Theycometoseekarefugeamong | you; | theycometoseekeducation,knowledge,Christianity.~ |
+| F | Theycometoseekarefugeamong | you; | theycometoseekeducation,knowledge,Christianity.~ |
++---+----------------------------+------+--------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------+----+--------------+
+| B | Whatdoyouowetothesepoorunfortunates, | oh | Christians?~ |
+| C | Whatdoyouowetothesepoorunfortunates, | oh | Christians?~ |
+| D | Whatdoyouowetothesepoorunfortunates, | O  | Christians?~ |
+| E | Whatdoyouowetothesepoorunfortunates, | O  | Christians?~ |
+| F | Whatdoyouowetothesepoorunfortunates, | O  | Christians?~ |
++---+--------------------------------------+----+--------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------------------------------------+
+| B | DoesnoteveryAmericanChristianowetotheAfricanracesomeeffortatreparationforthewrongsthattheAmericannationhasbroughtuponthem?~ |
+| C | DoesnoteveryAmericanChristianowetotheAfricanracesomeeffortatreparationforthewrongsthattheAmericannationhasbroughtuponthem?~ |
+| D | DoesnoteveryAmericanChristianowetotheAfricanracesomeeffortatreparationforthewrongsthattheAmericannationhasbroughtuponthem?~ |
+| E | DoesnoteveryAmericanChristianowetotheAfricanracesomeeffortatreparationforthewrongsthattheAmericannationhasbroughtuponthem?~ |
+| F | DoesnoteveryAmericanChristianowetotheAfricanracesomeeffortatreparationforthewrongsthattheAmericannationhasbroughtuponthem?~ |
++---+-----------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------+------------------+---------------+------------------+
+| B | Shallthedoorsofchurches | and              | school-houses | beshutuponthem?~ |
+| C | Shallthedoorsofchurches | and              | school-houses | beshutuponthem?~ |
+| D | Shallthedoorsofchurches | and              | school-houses | beshutuponthem?~ |
+| E | Shallthedoorsofchurches | and              | schoolhouses  | beshutuponthem?~ |
+| F | Shallthedoorsofchurches | andschool-houses | -             | beshutuponthem?~ |
++---+-------------------------+------------------+---------------+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------+--------+------------------------+
+| B | Shall | states | ariseandshakethemout?~ |
+| C | Shall | States | ariseandshakethemout?~ |
+| D | Shall | states | ariseandshakethemout?~ |
+| E | Shall | states | ariseandshakethemout?~ |
+| F | Shall | states | ariseandshakethemout?~ |
++---+-------+--------+------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------+--------+----------------+------------+--------------------------------------------------------------+-------------+----------------------------------------------------------------------------+
+| B | Shallthe | church | ofChristhearin | silencethe | tauntthatisthrownatthem,andshrinkawayfromthehelplesshandthat | theystretch | out;and,byhersilence,encouragethecrueltythatwouldchasethemfromourborders?~ |
+| C | Shallthe | church | ofChristhearin | silencethe | tauntthatisthrownatthem,andshrinkawayfromthehelplesshandthat | theystretch | out;and,byhersilence,encouragethecrueltythatwouldchasethemfromourborders?~ |
+| D | Shallthe | church | ofChristhearin | silencethe | tauntthatisthrownatthem,andshrinkawayfromthehelplesshandthat | theystretch | out;and,byhersilence,encouragethecrueltythatwouldchasethemfromourborders?~ |
+| E | Shallthe | church | ofChristhearin | silencethe | tauntthatisthrownatthem,andshrinkawayfromthehelplesshandthat | theystretch | out;and,byhersilence,encouragethecrueltythatwouldchasethemfromourborders?~ |
+| F | Shallthe | Church | ofChristhearin | silencethe | tauntthatisthrownatthem,andshrinkawayfromthehelplesshandthat | theystretch | out;and,byhersilence,encouragethecrueltythatwouldchasethemfromourborders?~ |
++---+----------+--------+----------------+------------+--------------------------------------------------------------+-------------+----------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------+
+| B | Ifitmustbeso,itwillbeamournfulspectacle.~ |
+| C | Ifitmustbeso,itwillbeamournfulspectacle.~ |
+| D | Ifitmustbeso,itwillbeamournfulspectacle.~ |
+| E | Ifitmustbeso,itwillbeamournfulspectacle.~ |
+| F | Ifitmustbeso,itwillbeamournfulspectacle.~ |
++---+-------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Ifitmustbeso,thecountrywillhavereasontotremble,whenitremembersthatthefateofnationsisinthehandsofOnewhoisverypitiful,andoftendercompassion.~ |
+| C | Ifitmustbeso,thecountrywillhavereasontotremble,whenitremembersthatthefateofnationsisinthehandsofOnewhoisverypitiful,andoftendercompassion.~ |
+| D | Ifitmustbeso,thecountrywillhavereasontotremble,whenitremembersthatthefateofnationsisinthehandsofOnewhoisverypitiful,andoftendercompassion.~ |
+| E | Ifitmustbeso,thecountrywillhavereasontotremble,whenitremembersthatthefateofnationsisinthehandsofOnewhoisverypitiful,andoftendercompassion.~ |
+| F | Ifitmustbeso,thecountrywillhavereasontotremble,whenitremembersthatthefateofnationsisinthehandsofOnewhoisverypitiful,andoftendercompassion.~ |
++---+---------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------+-----------+
+| B | Doyousay,“Wedon'twantthemhere;letthemgoto | Africa"?~ |
+| C | Doyousay,“Wedon'twantthemhere;letthemgoto | Africa?”~ |
+| D | Doyousay,“Wedon'twantthemhere;letthemgoto | Africa"?~ |
+| E | Doyousay,“Wedon'twantthemhere;letthemgoto | Africa"?~ |
+| F | Doyousay,“Wedon'twantthemhere;letthemgoto | Africa"?~ |
++---+-------------------------------------------+-----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------+--------+-------------------------------------------------------------------------------------------+
+| B | ThattheprovidenceofGodhasprovidedarefugeinAfrica,is,indeed,agreatandnoticeablefact;butthatisnoreasonwhythe | church | ofChristshouldthrowoffthatresponsibilitytothisoutcastracewhichherprofessiondemandsofher.~ |
+| C | ThattheprovidenceofGodhasprovidedarefugeinAfrica,is,indeed,agreatandnoticeablefact;butthatisnoreasonwhythe | church | ofChristshouldthrowoffthatresponsibilitytothisoutcastracewhichherprofessiondemandsofher.~ |
+| D | ThattheprovidenceofGodhasprovidedarefugeinAfrica,is,indeed,agreatandnoticeablefact;butthatisnoreasonwhythe | church | ofChristshouldthrowoffthatresponsibilitytothisoutcastracewhichherprofessiondemandsofher.~ |
+| E | ThattheprovidenceofGodhasprovidedarefugeinAfrica,is,indeed,agreatandnoticeablefact;butthatisnoreasonwhythe | church | ofChristshouldthrowoffthatresponsibilitytothisoutcastracewhichherprofessiondemandsofher.~ |
+| F | ThattheprovidenceofGodhasprovidedarefugeinAfrica,is,indeed,agreatandnoticeablefact;butthatisnoreasonwhythe | Church | ofChristshouldthrowoffthatresponsibilitytothisoutcastracewhichherprofessiondemandsofher.~ |
++---+------------------------------------------------------------------------------------------------------------+--------+-------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------+-----------------+----------------------------------------------------------------------------------------------------------------------------------------------+
+| B | TofillupLiberiawithanignorant,inexperienced, | half-barbarized | race,justescapedfromthechainsofslavery,wouldbeonlytoprolong,forages,theperiodofstruggleandconflictwhichattendstheinceptionofnewenterprises.~ |
+| C | TofillupLiberiawithanignorant,inexperienced, | half-barbarized | race,justescapedfromthechainsofslavery,wouldbeonlytoprolong,forages,theperiodofstruggleandconflictwhichattendstheinceptionofnewenterprises.~ |
+| D | TofillupLiberiawithanignorant,inexperienced, | half-barbarized | race,justescapedfromthechainsofslavery,wouldbeonlytoprolong,forages,theperiodofstruggleandconflictwhichattendstheinceptionofnewenterprises.~ |
+| E | TofillupLiberiawithanignorant,inexperienced, | halfbarbarized  | race,justescapedfromthechainsofslavery,wouldbeonlytoprolong,forages,theperiodofstruggleandconflictwhichattendstheinceptionofnewenterprises.~ |
+| F | TofillupLiberiawithanignorant,inexperienced, | half-barbarized | race,justescapedfromthechainsofslavery,wouldbeonlytoprolong,forages,theperiodofstruggleandconflictwhichattendstheinceptionofnewenterprises.~ |
++---+----------------------------------------------+-----------------+----------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------+--------+-------+-------+---------+-------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------+----+-------+----------------------------------------------------------------------+
+| B | Letthe | church | ofthe | north | receive | these | poorsufferersinthespiritofChrist;receivethemtotheeducatingadvantagesofChristianrepublicansocietyandschools,untiltheyhaveattainedtosomewhatofamoralandintellectualmaturity,andthenassistthemintheir | passage  | to | those | shores,wheretheymayputinpracticethelessonstheyhavelearnedinAmerica.~ |
+| C | Letthe | church | ofthe | North | receive | these | poorsufferersinthespiritofChrist;receivethemtotheeducatingadvantagesofChristianrepublicansocietyandschools,untiltheyhaveattainedtosomewhatofamoralandintellectualmaturity,andthenassistthemintheir | passage  | to | those | shores,wheretheymayputinpracticethelessonstheyhavelearnedinAmerica.~ |
+| D | Letthe | church | ofthe | north | receive | those | poorsufferersinthespiritofChrist;receivethemtotheeducatingadvantagesofChristianrepublicansocietyandschools,untiltheyhaveattainedtosomewhatofamoralandintellectualmaturity,andthenassistthemintheir | passages | to | these | shores,wheretheymayputinpracticethelessonstheyhavelearnedinAmerica.~ |
+| E | Letthe | church | ofthe | north | receive | these | poorsufferersinthespiritofChrist;receivethemtotheeducatingadvantagesofChristianrepublicansocietyandschools,untiltheyhaveattainedtosomewhatofamoralandintellectualmaturity,andthenassistthemintheir | passage  | to | those | shores,wheretheymayputinpracticethelessonstheyhavelearnedinAmerica.~ |
+| F | Letthe | Church | ofthe | North | receive | these | poorsufferersinthespiritofChrist;receivethemtotheeducatingadvantagesofChristianrepublicansocietyandschools,untiltheyhaveattainedtosomewhatofamoralandintellectualmaturity,andthenassistthemintheir | passage  | to | those | shores,wheretheymayputinpracticethelessonstheyhavelearnedinAmerica.~ |
++---+--------+--------+-------+-------+---------+-------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------+----+-------+----------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------+--------+---------------+-----------+---------------------------------------------------------+------+---------------------------------------------------------------------------------------+
+| B | Thereisabodyofmenatthe | north, | comparatively | small,who | havebeendoingthis;and,astheresult,thiscountryhasalready | seen | examplesofmen,formerlyslaves,whohaverapidlyacquiredproperty,reputation,andeducation.~ |
+| C | Thereisabodyofmenatthe | North, | comparatively | small,who | havebeendoingthis;and,astheresult,thiscountryhasalready | -    | examplesofmen,formerlyslaves,whohaverapidlyacquiredproperty,reputation,andeducation.~ |
+| D | Thereisabodyofmenatthe | north, | comparatively | small,who | havebeendoingthis;and,astheresult,thiscountryhasalready | seen | examplesofmen,formerlyslaves,whohaverapidlyacquiredproperty,reputation,andeducation.~ |
+| E | Thereisabodyofmenatthe | north, | comparatively | small,who | havebeendoingthis;and,astheresult,thiscountryhasalready | seen | examplesofmen,formerlyslaves,whohaverapidlyacquiredproperty,reputation,andeducation.~ |
+| F | Thereisabodyofmenatthe | North, | comparatively | small,who | havebeendoingthis;and,astheresult,thiscountryhasalready | seen | examplesofmen,formerlyslaves,whohaverapidlyacquiredproperty,reputation,andeducation.~ |
++---+------------------------+--------+---------------+-----------+---------------------------------------------------------+------+---------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------------------------------------------------+--------------+-----------------------------------------+-----------------+---------------------------------+---------------+----------------------------------------------------------------------------------------------+
+| B | Talenthasbeendeveloped,which,consideringthecircumstances,iscertainlyremarkable;and,formoraltraitsofhonesty,kindness,tendernessof | feeling,—for | heroiceffortsandself-denials,enduredfor | the             | ransomofbrethrenandfriendsyetin | slavery,—they | havebeenremarkabletoadegreethat,consideringtheinfluenceunderwhichtheywereborn,issurprising.~ |
+| C | Talenthasbeendeveloped,which,consideringthecircumstances,iscertainlyremarkable;and,formoraltraitsofhonesty,kindness,tendernessof | feeling—for  | heroiceffortsandself-denials,enduredfor | the             | ransomofbrethrenandfriendsyetin | slavery—they  | havebeenremarkabletoadegreethat,consideringtheinfluenceunderwhichtheywereborn,issurprising.~ |
+| D | Talenthasbeendeveloped,which,consideringthecircumstances,iscertainlyremarkable;and,formoraltraitsofhonesty,kindness,tendernessof | feeling,—for | heroiceffortsandself-denials,enduredfor | the             | ransomofbrethrenandfriendsyetin | slavery,—they | havebeenremarkabletoadegreethat,consideringtheinfluenceunderwhichtheywereborn,issurprising.~ |
+| E | Talenthasbeendeveloped,which,consideringthecircumstances,iscertainlyremarkable;and,formoraltraitsofhonesty,kindness,tendernessof | feeling,—for | heroiceffortsandself-denials,enduredfor | the             | ransomofbrethrenandfriendsyetin | slavery,—they | havebeenremarkabletoadegreethat,consideringtheinfluenceunderwhichtheywereborn,issurprising.~ |
+| F | Talenthasbeendeveloped,which,consideringthecircumstances,iscertainlyremarkable;and,formoraltraitsofhonesty,kindness,tendernessof | feeling,—for | heroiceffortsandself-denials,enduredfor | the[pdth[é]/pd] | ransomofbrethrenandfriendsyetin | slavery,—they | havebeenremarkabletoadegreethat,consideringtheinfluenceunderwhichtheywereborn,issurprising.~ |
++---+----------------------------------------------------------------------------------------------------------------------------------+--------------+-----------------------------------------+-----------------+---------------------------------+---------------+----------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------+---------------+----+-------+----------------------------------------------------------------------------------+
+| B | Thewriterhaslived,formanyyears,onthe | frontier-line | of | slave | states,andhashadgreatopportunitiesofobservationamongthosewhoformerlywereslaves.~ |
+| C | Thewriterhaslived,formanyyears,onthe | frontier-line | of | Slave | states,andhashadgreatopportunitiesofobservationamongthosewhoformerlywereslaves.~ |
+| D | Thewriterhaslived,formanyyears,onthe | frontier-line | of | slave | states,andhashadgreatopportunitiesofobservationamongthosewhoformerlywereslaves.~ |
+| E | Thewriterhaslived,formanyyears,onthe | frontierline  | of | slave | states,andhashadgreatopportunitiesofobservationamongthosewhoformerlywereslaves.~ |
+| F | Thewriterhaslived,formanyyears,onthe | frontier-line | of | slave | states,andhashadgreatopportunitiesofobservationamongthosewhoformerlywereslaves.~ |
++---+--------------------------------------+---------------+----+-------+----------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Theyhavebeeninherfamilyasservants;and,indefaultofanyotherschooltoreceivethem,shehas,inmanycases,hadtheminstructedinafamilyschool,withherownchildren.~ |
+| C | Theyhavebeeninherfamilyasservants;and,indefaultofanyotherschooltoreceivethem,shehas,inmanycases,hadtheminstructedinafamilyschool,withherownchildren.~ |
+| D | Theyhavebeeninherfamilyasservants;and,indefaultofanyotherschooltoreceivethem,shehas,inmanycases,hadtheminstructedinafamilyschool,withherownchildren.~ |
+| E | Theyhavebeeninherfamilyasservants;and,indefaultofanyotherschooltoreceivethem,shehas,inmanycases,hadtheminstructedinafamilyschool,withherownchildren.~ |
+| F | Theyhavebeeninherfamilyasservants;and,indefaultofanyotherschooltoreceivethem,shehas,inmanycases,hadtheminstructedinafamilyschool,withherownchildren.~ |
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------+-----------------+-----------------------------------------------------------------------------------------------------------+
+| B | Shehasalsothetestimonyofmissionaries,amongthefugitivesinCanada,in | coincidencewith | herownexperience;andherdeductions,withregardtothecapabilitiesoftherace,areencouraginginthehighestdegree.~ |
+| C | Shehasalsothetestimonyofmissionaries,amongthefugitivesinCanada,in | coincidencewith | herownexperience;andherdeductions,withregardtothecapabilitiesoftherace,areencouraginginthehighestdegree.~ |
+| D | Shehasalsothetestimonyofmissionaries,amongthefugitivesinCanada,in | coincidencewith | herownexperience;andherdeductions,withregardtothecapabilitiesoftherace,areencouraginginthehighestdegree.~ |
+| E | Shehasalsothetestimonyofmissionaries,amongthefugitivesinCanada,in | coincidencewith | herownexperience;andherdeductions,withregardtothecapabilitiesoftherace,areencouraginginthehighestdegree.~ |
+| F | Shehasalsothetestimonyofmissionaries,amongthefugitivesinCanada,in | coincidencewith | herownexperience;andherdeductions,withregardtothecapabilitiesoftherace,areencouraginginthehighestdegree.~ |
++---+-------------------------------------------------------------------+-----------------+-----------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------+
+| B | Thefirstdesireoftheemancipatedslave,generally,isfor<hi n="start"/>education<hi n="end"/>.~ |
+| C | Thefirstdesireoftheemancipatedslave,generally,isfor<hi n="start"/>education<hi n="end"/>.~ |
+| D | Thefirstdesireoftheemancipatedslave,generally,isfor<hi n="start"/>education<hi n="end"/>.~ |
+| E | Thefirstdesireoftheemancipatedslave,generally,isfor<hi n="start"/>education<hi n="end"/>.~ |
+| F | Thefirstdesireoftheemancipatedslave,generally,isfor<hi n="start"/>education<hi n="end"/>.~ |
++---+--------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Thereisnothingthattheyarenotwillingtogiveordotohavetheirchildreninstructed;and,sofarasthewriterhasobservedherself,ortakenthetestimonyofteachersamongthem,theyareremarkablyintelligentandquicktolearn.~ |
+| C | Thereisnothingthattheyarenotwillingtogiveordotohavetheirchildreninstructed;and,sofarasthewriterhasobservedherself,ortakenthetestimonyofteachersamongthem,theyareremarkablyintelligentandquicktolearn.~ |
+| D | Thereisnothingthattheyarenotwillingtogiveordotohavetheirchildreninstructed;and,sofarasthewriterhasobservedherself,ortakenthetestimonyofteachersamongthem,theyareremarkablyintelligentandquicktolearn.~ |
+| E | Thereisnothingthattheyarenotwillingtogiveordotohavetheirchildreninstructed;and,sofarasthewriterhasobservedherself,ortakenthetestimonyofteachersamongthem,theyareremarkablyintelligentandquicktolearn.~ |
+| F | Thereisnothingthattheyarenotwillingtogiveordotohavetheirchildreninstructed;and,sofarasthewriterhasobservedherself,ortakenthetestimonyofteachersamongthem,theyareremarkablyintelligentandquicktolearn.~ |
++---+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------+
+| B | Theresultsofschools,foundedforthembybenevolentindividualsinCincinnati,fullyestablishthis.~ |
+| C | Theresultsofschools,foundedforthembybenevolentindividualsinCincinnati,fullyestablishthis.~ |
+| D | Theresultsofschools,foundedforthembybenevolentindividualsinCincinnati,fullyestablishthis.~ |
+| E | Theresultsofschools,foundedforthembybenevolentindividualsinCincinnati,fullyestablishthis.~ |
+| F | Theresultsofschools,foundedforthembybenevolentindividualsinCincinnati,fullyestablishthis.~ |
++---+--------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------------------------------------------------------------------------+------------------+--------------------------------------------------------------------------------------+
+| B | Theauthorgivesthefollowingstatementoffacts,ontheauthorityofProfessorC.E.Stowe,thenofLaneSeminary,Ohio,withregardtoemancipatedslaves,nowresidentin | Cincinnati;given | toshowthecapabilityoftherace,evenwithoutanyveryparticularassistanceorencouragement.~ |
+| C | Theauthorgivesthefollowingstatementoffacts,ontheauthorityofProfessorC.E.Stowe,thenofLaneSeminary,Ohio,withregardtoemancipatedslaves,nowresidentin | Cincinnati—given | toshowthecapabilityoftherace,evenwithoutanyveryparticularassistanceorencouragement.~ |
+| D | Theauthorgivesthefollowingstatementoffacts,ontheauthorityofProfessorC.E.Stowe,thenofLaneSeminary,Ohio,withregardtoemancipatedslaves,nowresidentin | Cincinnati;given | toshowthecapabilityoftherace,evenwithoutanyveryparticularassistanceorencouragement.~ |
+| E | Theauthorgivesthefollowingstatementoffacts,ontheauthorityofProfessorC.E.Stowe,thenofLaneSeminary,Ohio,withregardtoemancipatedslaves,nowresidentin | Cincinnati;given | toshowthecapabilityoftherace,evenwithoutanyveryparticularassistanceorencouragement.~ |
+| F | Theauthorgivesthefollowingstatementoffacts,ontheauthorityofProfessorC.E.Stowe,thenofLaneSeminary,Ohio,withregardtoemancipatedslaves,nowresidentin | Cincinnati;given | toshowthecapabilityoftherace,evenwithoutanyveryparticularassistanceorencouragement.~ |
++---+---------------------------------------------------------------------------------------------------------------------------------------------------+------------------+--------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------+
+| B | Theinitiallettersalonearegiven.~ |
+| C | Theinitiallettersalonearegiven.~ |
+| D | Theinitiallettersalonearegiven.~ |
+| E | Theinitiallettersalonearegiven.~ |
+| F | Theinitiallettersalonearegiven.~ |
++---+----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------+
+| B | TheyareallresidentsofCincinnati.~ |
+| C | TheyareallresidentsofCincinnati.~ |
+| D | TheyareallresidentsofCincinnati.~ |
+| E | TheyareallresidentsofCincinnati.~ |
+| F | TheyareallresidentsofCincinnati.~ |
++---+-----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------+------------------+------------------+-------+------------------------------------------------------+
+| B | “B——.               | Furnituremaker;  | twentyyearsinthe | city; | worthtenthousanddollars,allhisownearnings;aBaptist.~ |
+| C | “B———,fromCarolina. | Furnituremaker;  | twentyyearsinthe | city: | worthtenthousanddollars,allhisownearnings;aBaptist.~ |
+| D | “B——.               | Furnituremaker;  | twentyyearsinthe | city; | worthtenthousanddollars,allhisownearnings;aBaptist.~ |
+| E | “B——.               | Furnituremaker;  | twentyyearsinthe | city; | worthtenthousanddollars,allhisownearnings;aBaptist.~ |
+| F | “B——.               | Furniture-maker; | twentyyearsinthe | city; | worthtenthousanddollars,allhisownearnings;aBaptist.~ |
++---+---------------------+------------------+------------------+-------+------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------+--------------------------------------------------------------------------+----------+-----------------------------------------------------------------------------------------------------------------------------------+
+| B | “C——.  | Fullblack;stolenfromAfrica;soldinNewOrleans;beenfreefifteenyears;paidfor | himself  | sixhundreddollars;afarmer;ownsseveralfarmsinIndiana;Presbyterian;probablyworthfifteenortwentythousanddollars,allearnedbyhimself.~ |
+| C | “C———. | Fullblack;stolenfromAfrica;soldinNewOrleans;beenfreefifteenyears;paidfor | himself, | sixhundreddollars;afarmer;ownsseveralfarmsinIndiana;Presbyterian;probablyworthfifteenortwentythousanddollars,allearnedbyhimself.~ |
+| D | “C——.  | Fullblack;stolenfromAfrica;soldinNewOrleans;beenfreefifteenyears;paidfor | himself  | sixhundreddollars;afarmer;ownsseveralfarmsinIndiana;Presbyterian;probablyworthfifteenortwentythousanddollars,allearnedbyhimself.~ |
+| E | “C——.  | Fullblack;stolenfromAfrica;soldinNewOrleans;beenfreefifteenyears;paidfor | himself  | sixhundreddollars;afarmer;ownsseveralfarmsinIndiana;Presbyterian;probablyworthfifteenortwentythousanddollars,allearnedbyhimself.~ |
+| F | “C——.  | Fullblack;stolenfromAfrica;soldinNewOrleans;beenfreefifteenyears;paidfor | himself  | sixhundreddollars;afarmer;ownsseveralfarmsinIndiana;Presbyterian;probablyworthfifteenortwentythousanddollars,allearnedbyhimself.~ |
++---+--------+--------------------------------------------------------------------------+----------+-----------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------+------------+--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | “K——.  | Fullblack; | -            | dealerinrealestate;worththirtythousanddollars;aboutfortyyearsold;freesixyears;paideighteenhundreddollarsforhisfamily;memberoftheBaptistchurch;receivedalegacyfromhismaster,whichhehastakengoodcareof,andincreased.~ |
+| C | “K———. | Fullblack; | fromGeorgia; | dealerinrealestate;worththirtythousanddollars;aboutfortyyearsold;freesixyears;paideighteenhundreddollarsforhisfamily;memberoftheBaptistchurch;receivedalegacyfromhismaster,whichhehastakengoodcareof,andincreased.~ |
+| D | “K——.  | Fullblack; | -            | dealerinrealestate;worththirtythousanddollars;aboutfortyyearsold;freesixyears;paideighteenhundreddollarsforhisfamily;memberoftheBaptistchurch;receivedalegacyfromhismaster,whichhehastakengoodcareof,andincreased.~ |
+| E | “K——.  | Fullblack; | -            | dealerinrealestate;worththirtythousanddollars;aboutfortyyearsold;freesixyears;paideighteenhundreddollarsforhisfamily;memberoftheBaptistchurch;receivedalegacyfromhismaster,whichhehastakengoodcareof,andincreased.~ |
+| F | “K——.  | Fullblack; | -            | dealerinrealestate;worththirtythousanddollars;aboutfortyyearsold;freesixyears;paideighteenhundreddollarsforhisfamily;memberoftheBaptistchurch;receivedalegacyfromhismaster,whichhehastakengoodcareof,andincreased.~ |
++---+--------+------------+--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------+------+-------------------+--------------+---------------------------------------------------------------------------------------------------------------------------------------------------+---------------+-----------------------------------------------------------------------------------------------+
+| B | “G——.  | Full | black;            | coaldealer;  | aboutthirtyyearsold;wortheighteenthousanddollars;paidforhimselftwice,beingoncedefraudedtotheamountofsixteenhundreddollars;madeallhismoneybyhisown | efforts—much  | ofitwhileaslave,hiringhistimeofhismaster,anddoingbusinessforhimself;afine,gentlemanlyfellow.~ |
+| C | “G———. | Full | black,ofVirginia; | coaldealer;  | aboutthirtyyearsold;wortheighteenthousanddollars;paidforhimselftwice,beingoncedefraudedtotheamountofsixteenhundreddollars;madeallhismoneybyhisown | efforts—much  | ofitwhileaslave,hiringhistimeofhismaster,anddoingbusinessforhimself;afine,gentlemanlyfellow.~ |
+| D | “G——.  | Full | black;            | coaldealer;  | aboutthirtyyearsold;wortheighteenthousanddollars;paidforhimselftwice,beingoncedefraudedtotheamountofsixteenhundreddollars;madeallhismoneybyhisown | efforts—much  | ofitwhileaslave,hiringhistimeofhismaster,anddoingbusinessforhimself;afine,gentlemanlyfellow.~ |
+| E | “G——.  | Full | black;            | coaldealer;  | aboutthirtyyearsold;wortheighteenthousanddollars;paidforhimselftwice,beingoncedefraudedtotheamountofsixteenhundreddollars;madeallhismoneybyhisown | efforts—much  | ofitwhileaslave,hiringhistimeofhismaster,anddoingbusinessforhimself;afine,gentlemanlyfellow.~ |
+| F | “G——.  | Full | black;            | coal-dealer; | aboutthirtyyearsold;wortheighteenthousanddollars;paidforhimselftwice,beingoncedefraudedtotheamountofsixteenhundreddollars;madeallhismoneybyhisown | efforts,—much | ofitwhileaslave,hiringhistimeofhismaster,anddoingbusinessforhimself;afine,gentlemanlyfellow.~ |
++---+--------+------+-------------------+--------------+---------------------------------------------------------------------------------------------------------------------------------------------------+---------------+-----------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------+---------------+----------------------------------------------------------------------------------------------------+-----------------------------------------------+----------------------------+
+| B | “W——.  | Three-fourths | black;barberandwaiter;fromKentucky;nineteenyearsfree;paidforselfandfamilyoverthreethousanddollars; | worthtwentythousanddollars,allhisownearnings; | deaconintheBaptistchurch.~ |
+| C | “W———. | Three-fourths | black;barberandwaiter;fromKentucky;nineteenyearsfree;paidforselfandfamilyoverthreethousanddollars; | -                                             | deaconintheBaptistchurch.~ |
+| D | “W——.  | Three-fourths | black;barberandwaiter;fromKentucky;nineteenyearsfree;paidforselfandfamilyoverthreethousanddollars; | worthtwentythousanddollars,allhisownearnings; | deaconintheBaptistchurch.~ |
+| E | “W——.  | Threefourths  | black;barberandwaiter;fromKentucky;nineteenyearsfree;paidforselfandfamilyoverthreethousanddollars; | worthtwentythousanddollars,allhisownearnings; | deaconintheBaptistchurch.~ |
+| F | “W——.  | Threefourths  | black;barberandwaiter;fromKentucky;nineteenyearsfree;paidforselfandfamilyoverthreethousanddollars; | worthtwentythousanddollars,allhisownearnings; | deaconintheBaptistchurch.~ |
++---+--------+---------------+----------------------------------------------------------------------------------------------------+-----------------------------------------------+----------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----+-------+---------------+--------+---------------+------------------------------------------------------------------------------------------------------------------------+
+| B | “G. | D——.  | Three-fourths | black; | white-washer; | fromKentucky;nineyearsfree;paidfifteenhundreddollarsforselfandfamily;recentlydied,agedsixty;worthsixthousanddollars.”~ |
+| C | “G. | D———. | Three-fourths | black; | white-washer; | fromKentucky;nineyearsfree;paidfifteenhundreddollarsforselfandfamily;recentlydied,agedsixty;worthsixthousanddollars.”~ |
+| D | “G. | D——.  | Three-fourths | black; | white-washer; | fromKentucky;nineyearsfree;paidfifteenhundreddollarsforselfandfamily;recentlydied,agedsixty;worthsixthousanddollars.”~ |
+| E | “G. | D——.  | Threefourths  | black; | whitewasher;  | fromKentucky;nineyearsfree;paidfifteenhundreddollarsforselfandfamily;recentlydied,agedsixty;worthsixthousanddollars.”~ |
+| F | “G. | D——.  | Threefourths  | black; | whitewasher;  | fromKentucky;nineyearsfree;paidfifteenhundreddollarsforselfandfamily;recentlydied,agedsixty;worthsixthousanddollars.”~ |
++---+-----+-------+---------------+--------+---------------+------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------+-------+--------------------------------------------------------------------------------------+
+| B | ProfessorStowesays,“Withallthese,except | G——,  | Ihavebeen,forsomeyears,personallyacquainted,andmakemystatementsfrommyownknowledge.”~ |
+| C | ProfessorStowesays,“Withallthese,except | G———, | Ihavebeen,forsomeyears,personallyacquainted,andmakemystatementsfrommyownknowledge.”~ |
+| D | ProfessorStowesays,“Withallthese,except | G——,  | Ihavebeen,forsomeyears,personallyacquainted,andmakemystatementsfrommyownknowledge.”~ |
+| E | ProfessorStowesays,“Withallthese,except | G——,  | Ihavebeen,forsomeyears,personallyacquainted,andmakemystatementsfrommyownknowledge.”~ |
+| F | ProfessorStowesays,“Withallthese,except | G——,  | Ihavebeen,forsomeyears,personallyacquainted,andmakemystatementsfrommyownknowledge.”~ |
++---+-----------------------------------------+-------+--------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------+--------+---------------------------------------------+
+| B | Thewriterwellremembersanagedcoloredwoman, | whowas | employedasawasherwomaninherfather'sfamily.~ |
+| C | Thewriterwellremembersanagedcoloredwoman, | whowas | employedasawasherwomaninherfather'sfamily.~ |
+| D | Thewriterwellremembersanagedcoloredwoman, | whowas | employedasawasherwomaninherfather'sfamily.~ |
+| E | Thewriterwellremembersanagedcoloredwoman, | whowas | employedasawasherwomaninherfather'sfamily.~ |
+| F | Thewriterwellremembersanagedcoloredwoman, | whowas | employedasawasherwomaninherfather'sfamily.~ |
++---+-------------------------------------------+--------+---------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------+
+| B | Thedaughterofthiswomanmarriedaslave.~ |
+| C | Thedaughterofthiswomanmarriedaslave.~ |
+| D | Thedaughterofthiswomanmarriedaslave.~ |
+| E | Thedaughterofthiswomanmarriedaslave.~ |
+| F | Thedaughterofthiswomanmarriedaslave.~ |
++---+---------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------+------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | Shewasaremarkablyactiveandcapableyoungwoman, | and, | byherindustryandthrift,andthemostperseveringself-denial,raisedninehundreddollarsforherhusband'sfreedom,whichshepaid,assheraisedit,intothehandsofhismaster.~ |
+| C | Shewasaremarkablyactiveandcapableyoungwoman, | and, | byherindustryandthrift,andthemostperseveringself-denial,raisedninehundreddollarsforherhusband'sfreedom,whichshepaid,assheraisedit,intothehandsofhismaster.~ |
+| D | Shewasaremarkablyactiveandcapableyoungwoman, | and  | byherindustryandthrift,andthemostperseveringself-denial,raisedninehundreddollarsforherhusband'sfreedom,whichshepaid,assheraisedit,intothehandsofhismaster.~ |
+| E | Shewasaremarkablyactiveandcapableyoungwoman, | and, | byherindustryandthrift,andthemostperseveringself-denial,raisedninehundreddollarsforherhusband'sfreedom,whichshepaid,assheraisedit,intothehandsofhismaster.~ |
+| F | Shewasaremarkablyactiveandcapableyoungwoman, | and, | byherindustryandthrift,andthemostperseveringself-denial,raisedninehundreddollarsforherhusband'sfreedom,whichshepaid,assheraisedit,intothehandsofhismaster.~ |
++---+----------------------------------------------+------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------+
+| B | Sheyetwantedahundreddollarsoftheprice,whenhedied.~ |
+| C | Sheyetwantedahundreddollarsoftheprice,whenhedied.~ |
+| D | Sheyetwantedahundreddollarsoftheprice,whenhedied.~ |
+| E | Sheyetwantedahundreddollarsoftheprice,whenhedied.~ |
+| F | Sheyetwantedahundreddollarsoftheprice,whenhedied.~ |
++---+----------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------+
+| B | Sheneverrecoveredanyofthemoney.~ |
+| C | Sheneverrecoveredanyofthemoney.~ |
+| D | Sheneverrecoveredanyofthemoney.~ |
+| E | Sheneverrecoveredanyofthemoney.~ |
+| F | Sheneverrecoveredanyofthemoney.~ |
++---+----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------+-----------+---------------------------------------------------------+
+| B | Thesearebutfewfacts,amongmultitudeswhichmightbeadduced,toshowtheself-denial,energy, | patience, | andhonesty,whichtheslavehasexhibitedinastateoffreedom.~ |
+| C | Thesearebutfewfacts,amongmultitudeswhichmightbeadduced,toshowtheself-denial,energy, | patience, | andhonesty,whichtheslavehasexhibitedinastateoffreedom.~ |
+| D | Thesearebutfewfacts,amongmultitudeswhichmightbeadduced,toshowtheself-denial,energy, | patience  | andhonesty,whichtheslavehasexhibitedinastateoffreedom.~ |
+| E | Thesearebutfewfacts,amongmultitudeswhichmightbeadduced,toshowtheself-denial,energy, | patience, | andhonesty,whichtheslavehasexhibitedinastateoffreedom.~ |
+| F | Thesearebutfewfacts,amongmultitudeswhichmightbeadduced,toshowtheself-denial,energy, | patience, | andhonesty,whichtheslavehasexhibitedinastateoffreedom.~ |
++---+-------------------------------------------------------------------------------------+-----------+---------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------------------------------------------+-----------+-------------------------------------------------+
+| B | Andletitberememberedthattheseindividualshavethusbravelysucceededinconqueringforthemselvescomparativewealthandsocial | position, | inthefaceofeverydisadvantageanddiscouragement.~ |
+| C | Andletitberememberedthattheseindividualshavethusbravelysucceededinconqueringforthemselvescomparativewealthandsocial | position, | inthefaceofeverydisadvantageanddiscouragement.~ |
+| D | Andletitberememberedthattheseindividualshavethusbravelysucceededinconqueringforthemselvescomparativewealthandsocial | position  | inthefaceofeverydisadvantageanddiscouragement.~ |
+| E | Andletitberememberedthattheseindividualshavethusbravelysucceededinconqueringforthemselvescomparativewealthandsocial | position, | inthefaceofeverydisadvantageanddiscouragement.~ |
+| F | Andletitberememberedthattheseindividualshavethusbravelysucceededinconqueringforthemselvescomparativewealthandsocial | position, | inthefaceofeverydisadvantageanddiscouragement.~ |
++---+---------------------------------------------------------------------------------------------------------------------+-----------+-------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------------------+
+| B | Thecoloredman,bythelawofOhio,cannotbeavoter,and,tillwithinafewyears,wasevendeniedtherightoftestimonyinlegalsuitswiththewhite.~ |
+| C | Thecoloredman,bythelawofOhio,cannotbeavoter,and,tillwithinafewyears,wasevendeniedtherightoftestimonyinlegalsuitswiththewhite.~ |
+| D | Thecoloredman,bythelawofOhio,cannotbeavoter,and,tillwithinafewyears,wasevendeniedtherightoftestimonyinlegalsuitswiththewhite.~ |
+| E | Thecoloredman,bythelawofOhio,cannotbeavoter,and,tillwithinafewyears,wasevendeniedtherightoftestimonyinlegalsuitswiththewhite.~ |
+| F | Thecoloredman,bythelawofOhio,cannotbeavoter,and,tillwithinafewyears,wasevendeniedtherightoftestimonyinlegalsuitswiththewhite.~ |
++---+--------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------+
+| B | NoraretheseinstancesconfinedtotheStateofOhio.~ |
+| C | NoraretheseinstancesconfinedtotheStateofOhio.~ |
+| D | NoraretheseinstancesconfinedtotheStateofOhio.~ |
+| E | NoraretheseinstancesconfinedtotheStateofOhio.~ |
+| F | NoraretheseinstancesconfinedtotheStateofOhio.~ |
++---+------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------+--------+----------------------------------------------------------------------------------------------------------+--------------+-------------------------------------------------+
+| B | Inall | states | oftheUnionweseemen,butyesterdayburstfromtheshacklesofslavery,who,byaself-educatingforce,whichcannotbetoo | muchadmired, | haverisentohighlyrespectablestationsinsociety.~ |
+| C | Inall | States | oftheUnionweseemen,butyesterdayburstfromtheshacklesofslavery,who,byaself-educatingforce,whichcannotbetoo | muchadmired, | haverisentohighlyrespectablestationsinsociety.~ |
+| D | Inall | states | oftheUnionweseemen,butyesterdayburstfromtheshacklesofslavery,who,byaself-educatingforce,whichcannotbetoo | muchadmired, | haverisentohighlyrespectablestationsinsociety.~ |
+| E | Inall | states | oftheUnionweseemen,butyesterdayburstfromtheshacklesofslavery,who,byaself-educatingforce,whichcannotbetoo | muchadmired, | haverisentohighlyrespectablestationsinsociety.~ |
+| F | Inall | states | oftheUnionweseemen,butyesterdayburstfromtheshacklesofslavery,who,byaself-educatingforce,whichcannotbetoo | muchadmired, | haverisentohighlyrespectablestationsinsociety.~ |
++---+-------+--------+----------------------------------------------------------------------------------------------------------+--------------+-------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------+-------+------------+------------+-------+------------------+------------+-------+-------------+
+| B | Pennington, | among | clergymen, | Douglasand | Ward, | amongeditors,are | well       | known | instances.~ |
+| C | Pennington  | among | clerygmen, | Douglasand | Ward  | amongeditors,are | will       | known | instances.~ |
+| D | Pennington, | among | clergymen, | Douglasand | Ward, | amongeditors,are | well-known | -     | instances.~ |
+| E | Pennington  | among | clergymen, | Douglasand | Ward  | amongeditors,are | well-known | -     | instances.~ |
+| F | Pennington, | among | clergymen, | Douglasand | Ward, | amongeditors,are | well-known | -     | instances.~ |
++---+-------------+-------+------------+------------+-------+------------------+------------+-------+-------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------------------------+--------+-------------------------------------------+
+| B | Ifthispersecutedrace,witheverydiscouragementanddisadvantage,havedonethusmuch,howmuchmoretheymightdo,iftheChristian | church | wouldacttowardstheminthespiritofherLord!~ |
+| C | Ifthispersecutedrace,witheverydiscouragementanddisadvantage,havedonethusmuch,howmuchmoretheymightdo,iftheChristian | church | wouldacttowardstheminthespiritofherLord!~ |
+| D | Ifthispersecutedrace,witheverydiscouragementanddisadvantage,havedonethusmuch,howmuchmoretheymightdo,iftheChristian | church | wouldacttowardstheminthespiritofherLord!~ |
+| E | Ifthispersecutedrace,witheverydiscouragementanddisadvantage,havedonethusmuch,howmuchmoretheymightdo,iftheChristian | church | wouldacttowardstheminthespiritofherLord!~ |
+| F | Ifthispersecutedrace,witheverydiscouragementanddisadvantage,havedonethusmuch,howmuchmoretheymightdo,iftheChristian | Church | wouldacttowardstheminthespiritofherLord!~ |
++---+--------------------------------------------------------------------------------------------------------------------+--------+-------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------+----------------+
+| B | Thisisanageoftheworldwhennationsaretrembling | andconvulsed.~ |
+| C | Thisisanageoftheworldwhennationsaretrembling | andconvulsed.~ |
+| D | Thisisanageoftheworldwhennationsaretrembling | andconvulsed.~ |
+| E | Thisisanageoftheworldwhennationsaretrembling | andconvulsed.~ |
+| F | Thisisanageoftheworldwhennationsaretrembling | andconvulsed.~ |
++---+----------------------------------------------+----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------+
+| B | Amightyinfluenceisabroad,surgingandheavingtheworld,aswithanearthquake.~ |
+| C | Amightyinfluenceisabroad,surgingandheavingtheworld,aswithanearthquake.~ |
+| D | Amightyinfluenceisabroad,surgingandheavingtheworld,aswithanearthquake.~ |
+| E | Amightyinfluenceisabroad,surgingandheavingtheworld,aswithanearthquake.~ |
+| F | Amightyinfluenceisabroad,surgingandheavingtheworld,aswithanearthquake.~ |
++---+-------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------+
+| B | AndisAmericasafe?~ |
+| C | AndisAmericasafe?~ |
+| D | AndisAmericasafe?~ |
+| E | AndisAmericasafe?~ |
+| F | AndisAmericasafe?~ |
++---+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------+
+| B | Everynationthatcarriesinitsbosomgreatandunredressedinjusticehasinittheelementsofthislastconvulsion.~ |
+| C | Everynationthatcarriesinitsbosomgreatandunredressedinjusticehasinittheelementsofthislastconvulsion.~ |
+| D | Everynationthatcarriesinitsbosomgreatandunredressedinjusticehasinittheelementsofthislastconvulsion.~ |
+| E | Everynationthatcarriesinitsbosomgreatandunredressedinjusticehasinittheelementsofthislastconvulsion.~ |
+| F | Everynationthatcarriesinitsbosomgreatandunredressedinjusticehasinittheelementsofthislastconvulsion.~ |
++---+------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------+------------+---------------------------------------------------------------------------------------------------+
+| B | Forwhatisthismighty | influence  | thusrousinginallnationsandlanguagesthosegroaningsthatcannotbeuttered,forman'sfreedomandequality?~ |
+| C | Forwhatisthismighty | influence  | thusrousinginallnationsandlanguagesthosegroaningsthatcannotbeuttered,forman'sfreedomandequality?~ |
+| D | Forwhatisthismighty | influence  | thusrousinginallnationsandlanguagesthosegroaningsthatcannotbeuttered,forman'sfreedomandequality?~ |
+| E | Forwhatisthismighty | influence, | thusrousinginallnationsandlanguagesthosegroaningsthatcannotbeuttered,forman'sfreedomandequality?~ |
+| F | Forwhatisthismighty | influence  | thusrousinginallnationsandlanguagesthosegroaningsthatcannotbeuttered,forman'sfreedomandequality?~ |
++---+---------------------+------------+---------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----+--------+-----------------------------------+
+| B | O, | Church | ofChrist,readthesignsofthetimes!~ |
+| C | O, | Church | ofChrist,readthesignsofthetimes!~ |
+| D | O, | Church | ofChrist,readthesignsofthetimes!~ |
+| E | O, | church | ofChrist,readthesignsofthetimes!~ |
+| F | O, | Church | ofChrist,readthesignsofthetimes!~ |
++---+----+--------+-----------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------------------------------------------------------------+
+| B | Isnotthispowerthespiritof<hi n="start"/>Him<hi n="end"/>whosekingdomisyettocome,andwhosewilltobedoneonearthasitisinheaven?~ |
+| C | Isnotthispowerthespiritof<hi n="start"/>Him<hi n="end"/>whosekingdomisyettocome,andwhosewilltobedoneonearthasitisinheaven?~ |
+| D | Isnotthispowerthespiritof<hi n="start"/>Him<hi n="end"/>whosekingdomisyettocome,andwhosewilltobedoneonearthasitisinheaven?~ |
+| E | Isnotthispowerthespiritof<hi n="start"/>Him<hi n="end"/>whosekingdomisyettocome,andwhosewilltobedoneonearthasitisinheaven?~ |
+| F | Isnotthispowerthespiritof<hi n="start"/>Him<hi n="end"/>whosekingdomisyettocome,andwhosewilltobedoneonearthasitisinheaven?~ |
++---+-----------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------+
+| B | Butwhomayabidethedayofhisappearing?~ |
+| C | Butwhomayabidethedayofhisappearing?~ |
+| D | Butwhomayabidethedayofhisappearing?~ |
+| E | Butwhomayabidethedayofhisappearing?~ |
+| F | Butwhomayabidethedayofhisappearing?~ |
++---+--------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+----------------------+-------+------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+-------------------------------------+
+| B | “for | thatdayshallburnasan | oven: | andheshallappearasaswiftwitnessagainstthosethatoppressthehirelinginhiswages,thewidowandthefatherless,andthat<hi n="start"/>turnasidethestrangerinhis | right:<hi n="end"/>and | heshallbreakinpiecestheoppressor.”~ |
+| C | “for | thatdayshallburnasan | oven; | andheshallappearasaswiftwitnessagainstthosethatoppressthehirelinginhiswages,thewidowandthefatherless,andthat<hi n="start"/>turnasidethestrangerinhis | right:<hi n="end"/>and | heshallbreakinpiecestheoppressor.”~ |
+| D | “for | thatdayshallburnasan | oven; | andheshallappearasaswiftwitnessagainstthosethatoppressthehirelinginhiswages,thewidowandthefatherless,andthat<hi n="start"/>turnasidethestrangerinhis | right;<hi n="end"/>and | heshallbreakinpiecestheoppressor.”~ |
+| E | “For | thatdayshallburnasan | oven; | andheshallappearasaswiftwitnessagainstthosethatoppressthehirelinginhiswages,thewidowandthefatherless,andthat<hi n="start"/>turnasidethestrangerinhis | right;<hi n="end"/>and | heshallbreakinpiecestheoppressor.”~ |
+| F | “For | thatdayshallburnasan | oven: | andheshallappearasaswiftwitnessagainstthosethatoppressthehirelinginhiswages,thewidowandthefatherless,andthat<hi n="start"/>turnasidethestrangerinhis | right:<hi n="end"/>and | heshallbreakinpiecestheoppressor.”~ |
++---+------+----------------------+-------+------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+-------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------------------------------------+
+| B | Arenotthesedreadwordsforanationbearinginherbosomsomightyaninjustice?~ |
+| C | Arenotthesedreadwordsforanationbearinginherbosomsomightyaninjustice?~ |
+| D | Arenotthesedreadwordsforanationbearinginherbosomsomightyaninjustice?~ |
+| E | Arenotthesedreadwordsforanationbearinginherbosomsomightyaninjustice?~ |
+| F | Arenotthesedreadwordsforanationbearinginherbosomsomightyaninjustice?~ |
++---+-----------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+---------------------------------------------------------------------------------------------------------+-------------+-------------------------------------------------------------------------+
+| B | Christians!everytimethatyoupraythatthekingdomofChristmaycome,canyouforgetthatprophecyassociates,indread | fellowship, | the<hi n="start"/>dayofvengeance<hi n="end"/>withtheyearofhisredeemed?~ |
+| C | Christians!everytimethatyoupraythatthekingdomofChristmaycome,canyouforgetthatprophecyassociates,indread | followship, | the<hi n="start"/>dayofvengeance<hi n="end"/>withtheyearofhisredeemed?~ |
+| D | Christians!everytimethatyoupraythatthekingdomofChristmaycome,canyouforgetthatprophecyassociates,indread | fellowship, | the<hi n="start"/>dayofvengeance<hi n="end"/>withtheyearofhisredeemed?~ |
+| E | Christians!everytimethatyoupraythatthekingdomofChristmaycome,canyouforgetthatprophecyassociates,indread | fellowship, | the<hi n="start"/>dayofvengeance<hi n="end"/>withtheyearofhisredeemed?~ |
+| F | Christians!everytimethatyoupraythatthekingdomofChristmaycome,canyouforgetthatprophecyassociates,indread | fellowship, | the<hi n="start"/>dayofvengeance<hi n="end"/>withtheyearofhisredeemed?~ |
++---+---------------------------------------------------------------------------------------------------------+-------------+-------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------+
+| B | Adayofgraceisyetheldouttous.~ |
+| C | Adayofgraceisyetheldouttous.~ |
+| D | Adayofgraceisyetheldouttous.~ |
+| E | Adayofgraceisyetheldouttous.~ |
+| F | Adayofgraceisyetheldouttous.~ |
++---+-------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------+-------+-----+-------+--------------------------------------------------------+------------------------+-------------------------+
+| B | Both | North | and | South | havebeenguiltybeforeGod;andthe<hi n="start"/>Christian | church<hi n="end"/>has | aheavyaccounttoanswer.~ |
+| C | Both | North | and | South | havebeenguiltybeforeGod;andthe<hi n="start"/>Christian | church<hi n="end"/>has | aheavyaccounttoanswer.~ |
+| D | Both | North | and | South | havebeenguiltybeforeGod;andthe<hi n="start"/>Christian | church<hi n="end"/>has | aheavyaccounttoanswer.~ |
+| E | Both | north | and | south | havebeenguiltybeforeGod;andthe<hi n="start"/>Christian | church<hi n="end"/>has | aheavyaccounttoanswer.~ |
+| F | Both | North | and | South | havebeenguiltybeforeGod;andthe<hi n="start"/>Christian | Church<hi n="end"/>has | aheavyaccounttoanswer.~ |
++---+------+-------+-----+-------+--------------------------------------------------------+------------------------+-------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+--------------------------------------------------------------------------------------------------+------------+---------------+----------+-----------+------+-----------------------------------+------------+--------------------------------------+---------+---------------------------------------------------------------+
+| B | Notbycombiningtogether,toprotectinjusticeandcruelty,andmakingacommoncapitalofsin,isthisUniontobe | saved,—but | byrepentance, | justice  | andmercy; | for, | notsureristheeternallawbywhichthe | millstone  | sinksintheocean,thanthatstrongerlaw, | bywhich | injusticeandcrueltyshallbringonnationsthewrathofAlmightyGod!~ |
+| C | Notbycombiningtogether,toprotectinjusticeandcruelty,andmakingacommoncapitalofsin,isthisUniontobe | saved—but  | byrepentance, | justice, | andmercy; | for, | notsureristheeternallawbywhichthe | millstone  | sinksintheocean,thanthatstrongerlaw, | bywhich | injusticeandcrueltyshallbringonnationsthewrathofAlmightyGod!~ |
+| D | Notbycombiningtogether,toprotectinjusticeandcruelty,andmakingacommoncapitalofsin,isthisUniontobe | saved,—but | byrepentance, | justice  | andmercy; | for, | notsureristheeternallawbywhichthe | millstone  | sinksintheocean,thanthatstrongerlaw, | bywhich | injusticeandcrueltyshallbringonnationsthewrathofAlmightyGod!~ |
+| E | Notbycombiningtogether,toprotectinjusticeandcruelty,andmakingacommoncapitalofsin,isthisUniontobe | saved,—but | byrepentance, | justice, | andmercy; | for  | notsureristheeternallawbywhichthe | millstone  | sinksintheocean,thanthatstrongerlaw, | bywhich | injusticeandcrueltyshallbringonnationsthewrathofAlmightyGod!~ |
+| F | Notbycombiningtogether,toprotectinjusticeandcruelty,andmakingacommoncapitalofsin,isthisUniontobe | saved,—but | byrepentance, | justice, | andmercy; | for, | notsureristheeternallawbywhichthe | mill=stone | sinksintheocean,thanthatstrongerlaw, | bywhich | injusticeandcrueltyshallbringonnationsthewrathofAlmightyGod!~ |
++---+--------------------------------------------------------------------------------------------------+------------+---------------+----------+-----------+------+-----------------------------------+------------+--------------------------------------+---------+---------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | [note:Serialsentenceomitted./note]                                                                                                                                         |
+| C | The“AuthorofUncleTom'sCabin”mustnowtakeleaveofawidecircleoffriends,whosefacesshehasneverseen,butwhosesympathies,comingtoherfromafar,havestimulatedandcheeredherinherwork.~ |
+| D | [note:Serialsentenceomitted./note]                                                                                                                                         |
+| E | [note:Serialsentenceomitted./note]                                                                                                                                         |
+| F | <hi n="start"/>theend<hi n="end"/>.~                                                                                                                                       |
++---+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | [note:Serialsentenceomitted./note]                                                                                                              |
+| C | Thethoughtofthepleasantfamilycirclesthatshehasbeenmeetinginspiritweeklyhasbeenaconstantrefreshmenttoher,andshecannotleavethemwithoutafarewell.~ |
+| D | [note:Serialsentenceomitted./note]                                                                                                              |
+| E | [note:Serialsentenceomitted./note]                                                                                                              |
+| F | [note:Serialsentenceomitted./note]                                                                                                              |
++---+-------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------+
+| B | [note:Serialsentenceomitted./note]                                            |
+| C | Inparticular,thedearlittlechildrenwhohavefollowedherstoryhaveherwarmestlove.~ |
+| D | [note:Serialsentenceomitted./note]                                            |
+| E | [note:Serialsentenceomitted./note]                                            |
+| F | [note:Serialsentenceomitted./note]                                            |
++---+-------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | [note:Serialsentenceomitted./note]                                                                                                                                                 |
+| C | Dearchildren,youwillonedaybemenandwomen;andshehopesthatyouwilllearnfromthisstoryalwaystorememberandpitythepoorandoppressed,and,whenyougrowup,showyourpitybydoingallyoucanforthem.~ |
+| D | [note:Serialsentenceomitted./note]                                                                                                                                                 |
+| E | [note:Serialsentenceomitted./note]                                                                                                                                                 |
+| F | [note:Serialsentenceomitted./note]                                                                                                                                                 |
++---+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+------------------------------------------------------------------------------------------------------------+
+| B | [note:Serialsentenceomitted./note]                                                                         |
+| C | Never,ifyoucanhelpit,letacoloredchildbeshutoutofschool,ortreatedwithneglectandcontempt,becauseofhiscolor.~ |
+| D | [note:Serialsentenceomitted./note]                                                                         |
+| E | [note:Serialsentenceomitted./note]                                                                         |
+| F | [note:Serialsentenceomitted./note]                                                                         |
++---+------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| B | [note:Serialsentenceomitted./note]                                                                                                                                                                                |
+| C | RememberthesweetexampleoflittleEva,andtrytofeelthesameregardforallthatshedid;andthen,whenyougrowup,wehopethatthefoolishandunchristianprejudiceagainstpeople,merelyonaccountoftheircomplexion,willbedoneawaywith.~ |
+| D | [note:Serialsentenceomitted./note]                                                                                                                                                                                |
+| E | [note:Serialsentenceomitted./note]                                                                                                                                                                                |
+| F | [note:Serialsentenceomitted./note]                                                                                                                                                                                |
++---+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
++---+-----------------------------------------+
+| B | [note:Serialsentenceomitted./note]      |
+| C | Farewell,dearchildren,tillwemeetagain.~ |
+| D | [note:Serialsentenceomitted./note]      |
+| E | [note:Serialsentenceomitted./note]      |
+| F | [note:Serialsentenceomitted./note]      |
++---+-----------------------------------------+

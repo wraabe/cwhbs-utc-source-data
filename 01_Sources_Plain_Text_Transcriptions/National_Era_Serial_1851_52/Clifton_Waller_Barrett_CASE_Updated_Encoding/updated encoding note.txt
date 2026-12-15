@@ -1,0 +1,11 @@
+
+Updated encoding sought to bring Era encoding into conformity with evolving encoding standards for transcription after J2V and Million transcribed. 
+
+During conversion discovered that Era lacked the following conventions for line-end em dash:
+
+ - Add percent sign after EOL em dash
+ - Add percent sign to previous line if em dash starts line
+
+Why needed? Because, when removing line breaks, no space between em dash and previous word. 
+
+Also, removed Era header to separate file, so may be omitted during collation against book editions.

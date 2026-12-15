@@ -1,0 +1,1480 @@
+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| CHAPTERXLIV.<lb/><hi | <hi n="start"/>Chapt | CHAPTERXLIV.<lb/><hi | CHAPTERXLIV.<lb/><hi | CHAPTERXLIV.<lb/><hi |
+| n="start"/>thelibera |        er<hi         | n="start"/>thelibera | n="start"/>thelibera | n="start"/>thelibera |
+|  tor<hi n="end"/>.~  | n="end"/>XLIII.—<hi  |  tor.<hi n="end"/>~  |  tor.<hi n="end"/>~  |  tor.<hi n="end"/>~  |
+|                      | n="start"/>TheLibera |                      |                      |                      |
+|                      |  tor<hi n="end"/>.~  |                      |                      |                      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         <hi          |        George        |         <hi          |        [G]<hi        |    [G]EORGESHELBY    |
+|  n="start"/>George   |                      |  n="start"/>George   |   n="start"/>eorge   |                      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      Shelby<hi       |        Shelby        |      Shelby<hi       |      Shelby<hi       |          -           |
+|     n="end"/>had     |                      |     n="end"/>had     |     n="end"/>had     |                      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          -           |         had          |          -           |          -           |         had          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| writtentohismotherme | writtentohismotherme | writtentohismotherme | writtentohismotherme | writtentohismotherme |
+| relyaline,statingthe | relyaline,statingthe | relyaline,statingthe | relyaline,statingthe | relyaline,statingthe |
+| daythatshemightexpec | daythatshemightexpec | daythatshemightexpec | daythatshemightexpec | daythatshemightexpec |
+|      thimhome.~      |      thimhome.~      |      thimhome.~      |      thimhome.~      |      thimhome.~      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Ofthedeathsceneofhis | Ofthedeathsceneofhis | Ofthedeathsceneofhis | Ofthedeathsceneofhis | Ofthedeathsceneofhis |
+| oldfriendhehadnotthe | oldfriendhehadnotthe | oldfriendhehadnotthe | oldfriendhehadnotthe | oldfriendhehadnotthe |
+|    hearttowrite.~    |    hearttowrite.~    |    hearttowrite.~    |    hearttowrite.~    |    hearttowrite.~    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Hehadtriedseveraltim | Hehadtriedseveraltim | Hehadtriedseveraltim | Hehadtriedseveraltim | Hehadtriedseveraltim |
+| es,andonlysucceededi | es,andonlysucceededi | es,andonlysucceededi | es,andonlysucceededi | es,andonlysucceededi |
+|     nhalfchoking     |     nhalfchoking     |     nhalfchoking     |     nhalfchoking     |     nhalfchoking     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       himself;       |       himself,       |       himself;       |       himself;       |       himself;       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| andinvariablyfinishe | andinvariablyfinishe | andinvariablyfinishe | andinvariablyfinishe | andinvariablyfinishe |
+| dbytearingupthepaper | dbytearingupthepaper | dbytearingupthepaper | dbytearingupthepaper | dbytearingupthepaper |
+| ,wipinghiseyes,andru | ,wipinghiseyes,andru | ,wipinghiseyes,andru | ,wipinghiseyes,andru | ,wipinghiseyes,andru |
+| shingsomewheretogetq | shingsomewheretogetq | shingsomewheretogetq | shingsomewheretogetq | shingsomewheretogetq |
+|        uiet.~        |        uiet.~        |        uiet.~        |        uiet.~        |        uiet.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Therewasapleasedbust | Therewasapleasedbust | Therewasapleasedbust | Therewasapleasedbust | Therewasapleasedbust |
+| leallthroughtheShelb | leallthroughtheShelb | leallthroughtheShelb | leallthroughtheShelb | leallthroughtheShelb |
+|          y           |          y           |          y           |          y           |          y           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       mansion,       |       mansion        |       mansion,       |       mansion,       |       mansion,       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| thatday,inexpectatio | thatday,inexpectatio | thatday,inexpectatio | thatday,inexpectatio | thatday,inexpectatio |
+| nofthearrivalofyoung | nofthearrivalofyoung | nofthearrivalofyoung | nofthearrivalofyoung | nofthearrivalofyoung |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        Mas'r         |        mass'r        |        Mas'r         |        Mas'r         |        Mas'r         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       George.~       |       George.~       |       George.~       |       George.~       |       George.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Mrs.Shelbywasseatedi | Mrs.Shelbywasseatedi | Mrs.Shelbywasseatedi | Mrs.Shelbywasseatedi | Mrs.Shelbywasseatedi |
+| nhercomfortableparlo | nhercomfortableparlo | nhercomfortableparlo | nhercomfortableparlo | nhercomfortableparlo |
+| r,whereacheerfulhick | r,whereacheerfulhick | r,whereacheerfulhick | r,whereacheerfulhick | r,whereacheerfulhick |
+| oryfirewasdispelling | oryfirewasdispelling | oryfirewasdispelling | oryfirewasdispelling | oryfirewasdispelling |
+| thechillofthelateaut | thechillofthelateaut | thechillofthelateaut | thechillofthelateaut | thechillofthelateaut |
+|     umnevening.~     |     umnevening.~     |     umnevening.~     |     umnevening.~     |     umnevening.~     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          A           |          A           |          A           |          A           |          A           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|    supper-table,     |    supper-table,     |    supper-table,     |     suppertable,     |    supper-table,     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| glitteringwithplatea | glitteringwithplatea | glitteringwithplatea | glitteringwithplatea | glitteringwithplatea |
+|        ndcut         |        ndcut         |        ndcut         |        ndcut         |        ndcut         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      glass,was       |      glass,was       |      glass,was       |      glass,was       |      glass,was       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       setout,        |       setout,        |       setout,        |       setout,        |       setout,        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          on          |         over         |          on          |          on          |          on          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| whosearrangementsour | whosearrangementsour | whosearrangementsour | whosearrangementsour | whosearrangementsour |
+| formerfriend,oldChlo | formerfriend,oldChlo | formerfriend,oldChlo | formerfriend,oldChlo | formerfriend,oldChlo |
+|   e,waspresiding.~   |   e,waspresiding.~   |   e,waspresiding.~   |   e,waspresiding.~   |   e,waspresiding.~   |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Arrayedinanewcalicod | Arrayedinanewcalicod | Arrayedinanewcalicod | Arrayedinanewcalicod | Arrayedinanewcalicod |
+| ress,withclean,white | ress,withclean,white | ress,withclean,white | ress,withclean,white | ress,withclean,white |
+| apron,andhigh,well-s | apron,andhigh,well-s | apron,andhigh,well-s | apron,andhigh,well-s | apron,andhigh,well-s |
+| tarchedturban,herbla | tarchedturban,herbla | tarchedturban,herbla | tarchedturban,herbla | tarchedturban,herbla |
+| ckpolishedfaceglowin | ckpolishedfaceglowin | ckpolishedfaceglowin | ckpolishedfaceglowin | ckpolishedfaceglowin |
+| gwithsatisfaction,sh | gwithsatisfaction,sh | gwithsatisfaction,sh | gwithsatisfaction,sh | gwithsatisfaction,sh |
+| elingered,withneedle | elingered,withneedle | elingered,withneedle | elingered,withneedle | elingered,withneedle |
+| sspunctiliousness,ar | sspunctiliousness,ar | sspunctiliousness,ar | sspunctiliousness,ar | sspunctiliousness,ar |
+| oundthearrangementso | oundthearrangementso | oundthearrangementso | oundthearrangementso | oundthearrangementso |
+| fthetable,merelyasan | fthetable,merelyasan | fthetable,merelyasan | fthetable,merelyasan | fthetable,merelyasan |
+| excusefortalkingalit | excusefortalkingalit | excusefortalkingalit | excusefortalkingalit | excusefortalkingalit |
+|  tletohermistress.~  |  tletohermistress.~  |  tletohermistress.~  |  tletohermistress.~  |  tletohermistress.~  |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “Laws,now!won'titloo | “Laws,now!won'titloo | “Laws,now!won'titloo | “Laws,now!won'titloo | “Laws,now!won'titloo |
+| knaturaltohim?”shesa | knaturaltohim?”shesa | knaturaltohim?”shesa | knaturaltohim?”shesa | knaturaltohim?”shesa |
+|         id.~         |         id.~         |         id.~         |         id.~         |         id.~         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       “Thar,—I       |       “Thar—I        |       “Thar,—I       |       “Thar,—I       |       “Thar,—I       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| sethisplatejustwharh | sethisplatejustwharh | sethisplatejustwharh | sethisplatejustwharh | sethisplatejustwharh |
+|          e           |          e           |          e           |          e           |          e           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        likes         |        likes         |     likes,—round     |        likes         |        likes         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      it,—round       |       it—round       |          -           |      it,—round       |      it,—round       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     bythefire.~      |     bythefire.~      |     bythefire.~      |     bythefire.~      |     bythefire.~      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        Mas'r         |        Mass'r        |        Mas'r         |        Mas'r         |        Mas'r         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Georgeallerswantsdew | Georgeallerswantsdew | Georgeallerswantsdew | Georgeallerswantsdew | Georgeallerswantsdew |
+|      armseat.~       |      armseat.~       |      armseat.~       |      armseat.~       |      armseat.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|          B           |          C          |          D           |          E          |          F          |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|         O,go         |         O,go        |         O,go         |         O,go        |         O,go        |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|       way!—why       |       away!why      |       way!—why       |       way!—why      |       way!—why      |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|  didn'tSallygetout   |  didn'tSallygetout  |  didn'tSallygetout   |  didn'tSallygetout  |  didn'tSallygetout  |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|          de          |          de         |         the          |          de         |          de         |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|         <hi          |         <hi         |         <hi          |         <hi         |         <hi         |
+|  n="start"/>best<hi  |  n="start"/>best<hi |  n="start"/>best<hi  |  n="start"/>best<hi |  n="start"/>best<hi |
+| n="end"/>tea-pot,—de | n="end"/>tea-pot—de | n="end"/>tea-pot,—de | n="end"/>teapot,—de | n="end"/>teapot,—de |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|      littlenew       |      littlenew      |      littlenew       |      littlenew      |      littlenew      |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|         one,         |         one         |         one,         |         one         |         one,        |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|        Mas'r         |        mass'r       |        Mas'r         |        Mas'r        |        Mas'r        |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|     Georgegotfor     |     Georgegotfor    |     Georgegotfor     |     Georgegotfor    |     Georgegotfor    |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|       Missis,        |       missis,       |       Missis,        |       missis,       |       Missis,       |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+|     Christmas?~      |     Christmas?~     |     Christmas?~      |     Christmas?~     |     Christmas?~     |
++----------------------+---------------------+----------------------+---------------------+---------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------+----------+----------+----------+----------+
+|    B     |    C     |    D     |    E     |    F     |
++----------+----------+----------+----------+----------+
+| I'llhave | I'llhave | I'llhave | I'llhave | I'llhave |
++----------+----------+----------+----------+----------+
+| itout!~  | itout!~  | itout!~  | itout!~  | itout!~  |
++----------+----------+----------+----------+----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         And          |         And          |         And          |         And          |         And          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        Missis        |        missis        |        Missis        |        missis        |        Missis        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     hasheardfrom     |     hasheardfrom     |     hasheardfrom     |     hasheardfrom     |     hasheardfrom     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        Mas'r         |        mass'r        |        Mas'r         |        Mas'r         |        Mas'r         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| George?”shesaid,inqu | George?”shesaid,inqu | George?”shesaid,inqu | George?”shesaid,inqu | George?”shesaid,inqu |
+|      iringly.~       |      iringly.~       |      iringly.~       |      iringly.~       |      iringly.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “Yes,Chloe;butonlyal | “Yes,Chloe;butonlyal | “Yes,Chloe;butonlyal | “Yes,Chloe;butonlyal | “Yes,Chloe;butonlyal |
+| ine,justtosayhewould | ine,justtosayhewould | ine,justtosayhewould | ine,justtosayhewould | ine,justtosayhewould |
+| behometo-night,ifhe  | behometo-night,ifhe  | behometo-night,ifhe  | behometo-night,ifhe  | behometo-night,ifhe  |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|    could,—that's     |     could—that's     |    could,—that's     |    could,—that's     |    could,—that's     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        all.”~        |        all.”~        |        all.”~        |        all.”~        |        all.”~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “Didn'tsaynothin''bo | “Didn'tsaynothin''bo | “Didn'tsaynothin''bo | “Didn'tsaynothin''bo | “Didn'tsaynothin''bo |
+| utmyoldman,s'pose?”s | utmyoldman,s'pose?”s | utmyoldman,s'pose?”s | utmyoldman,s'pose?”s | utmyoldman,s'pose?”s |
+| aidChloe,stillfidget | aidChloe,stillfidget | aidChloe,stillfidget | aidChloe,stillfidget | aidChloe,stillfidget |
+|      ingwiththe      |      ingwiththe      |      ingwiththe      |      ingwiththe      |      ingwiththe      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      tea-cups.~      |      tea-cups.~      |      tea-cups.~      |      teacups.~       |      teacups.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------+----------------+----------------+----------------+----------------+
+|       B        |       C        |       D        |       E        |       F        |
++----------------+----------------+----------------+----------------+----------------+
+| “No,hedidn't.~ | “No,hedidn't.~ | “No,hedidn't.~ | “No,hedidn't.~ | “No,hedidn't.~ |
++----------------+----------------+----------------+----------------+----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++-----------------+-----------------+-----------------+-----------------+-----------------+
+|        B        |        C        |        D        |        E        |        F        |
++-----------------+-----------------+-----------------+-----------------+-----------------+
+| Hedidnotspeakof | Hedidnotspeakof | Hedidnotspeakof | Hedidnotspeakof | Hedidnotspeakof |
++-----------------+-----------------+-----------------+-----------------+-----------------+
+|    anything,    |    anything,    |    anything,    |    anything,    |    anything,    |
++-----------------+-----------------+-----------------+-----------------+-----------------+
+|     Chloe.~     |     Chloe.~     |     Chloe.~     |     Chloe.~     |     Chloe.~     |
++-----------------+-----------------+-----------------+-----------------+-----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++-------------------+-------------------+-------------------+-------------------+-------------------+
+|         B         |         C         |         D         |         E         |         F         |
++-------------------+-------------------+-------------------+-------------------+-------------------+
+| Hesaidhewouldtell | Hesaidhewouldtell | Hesaidhewouldtell | Hesaidhewouldtell | Hesaidhewouldtell |
++-------------------+-------------------+-------------------+-------------------+-------------------+
+|        all,       |        all        |        all,       |        all        |        all,       |
++-------------------+-------------------+-------------------+-------------------+-------------------+
+|  whenhegothome.”~ |  whenhegothome.”~ |  whenhegothome.”~ |  whenhegothome.”~ |  whenhegothome.”~ |
++-------------------+-------------------+-------------------+-------------------+-------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       “Jeslike       |       “Jeslike       |       “Jeslike       |       “Jeslike       |       “Jeslike       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|  Mas'rGeorge,—he's   |  mass'rGeorge—he's   |  Mas'rGeorge,—he's   |  Mas'rGeorge,—he's   |  Mas'rGeorge,—he's   |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| allerssofercefortell | allerssofercefortell | allerssofercefortell | allerssofercefortell | allerssofercefortell |
+|         in'          |         in'          |         in'          |         in'          |         in'          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      everything      |      everything      |      everything      |      everything      |      everything      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      hisself.~       |      hisself.~       |      hisself.~       |      hisself.~       |      hisself.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Iallersmindeddatarin | Iallersmindeddatarin | Iallersmindeddatarin | Iallersmindeddatarin | Iallersmindeddatarin |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        Mas'r         |        mass'r        |        Mas'r         |        Mas'r         |        Mas'r         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       George.~       |       George.~       |       George.~       |       George.~       |       George.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Don'tsee,formypart,h | Don'tsee,formypart,h | Don'tsee,formypart,h | Don'tsee,formypart,h | Don'tsee,formypart,h |
+|    owwhitepeople     |    owwhitepeople     |    owwhitepeople     |    owwhitepeople     |    owwhitepeople     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       gen'lly        |       gen'lly        |       gen'lly        |       gen'ally       |       gen'lly        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| canbartohevtowriteth | canbartohevtowriteth | canbartohevtowriteth | canbartohevtowriteth | canbartohevtowriteth |
+| ingsmuchastheydo,wri | ingsmuchastheydo,wri | ingsmuchastheydo,wri | ingsmuchastheydo,wri | ingsmuchastheydo,wri |
+| tin''ssuchslow,oneas | tin''ssuchslow,oneas | tin''ssuchslow,oneas | tin''ssuchslow,oneas | tin''ssuchslow,oneas |
+|    ykindo'work.”~    |    ykindo'work.”~    |    ykindo'work.”~    |    ykindo'work.”~    |    ykindo'work.”~    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|         B          |         C          |         D          |         E          |         F          |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+| Mrs.Shelbysmiled.~ | Mrs.Shelbysmiled.~ | Mrs.Shelbysmiled.~ | Mrs.Shelbysmiled.~ | Mrs.Shelbysmiled.~ |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “I'mathinkin'myoldma | “I'mathinkin'myoldma | “I'mathinkin'myoldma | “I'mathinkin'myoldma | “I'mathinkin'myoldma |
+| nwon'tknowdeboysandd | nwon'tknowdeboysandd | nwon'tknowdeboysandd | nwon'tknowdeboysandd | nwon'tknowdeboysandd |
+|       ebaby.~        |       ebaby.~        |       ebaby.~        |       ebaby.~        |       ebaby.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++-----------+-------------+-----------+-----------+-----------+
+|     B     |      C      |     D     |     E     |     F     |
++-----------+-------------+-----------+-----------+-----------+
+|   Lor'!   |    Lor'!    |   Lor'!   |   Lor'!   |   Lor'!   |
++-----------+-------------+-----------+-----------+-----------+
+|   she's   |    she's    |   sheis   |   she's   |   she's   |
++-----------+-------------+-----------+-----------+-----------+
+| debiggest |  debiggest  | debiggest | debiggest | debiggest |
++-----------+-------------+-----------+-----------+-----------+
+|    gal,   | galnow,good |    gal,   |    gal,   |    gal,   |
++-----------+-------------+-----------+-----------+-----------+
+| now,—good |      -      | now,—good |  now—good | now,—good |
++-----------+-------------+-----------+-----------+-----------+
+|    she    |     she     |    she    |    she    |    she    |
++-----------+-------------+-----------+-----------+-----------+
+|    is,    |      is     |    is,    |    is,    |    is,    |
++-----------+-------------+-----------+-----------+-----------+
+|  too,and  |   too,and   |  too,and  |  too,and  |  too,and  |
++-----------+-------------+-----------+-----------+-----------+
+|   peart,  |    pert,    |   peart,  |   peart,  |   peart,  |
++-----------+-------------+-----------+-----------+-----------+
+| Pollyis.~ |  Pollyis.~  | Pollyis.~ | Pollyis.~ | Pollyis.~ |
++-----------+-------------+-----------+-----------+-----------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| She'souttothehouse,n | She'souttothehouse,n | She'souttothehouse,n | She'souttothehouse,n | She'souttothehouse,n |
+|    ow,watchin'de     |    ow,watchin'de     |    ow,watchin'de     |    ow,watchin'de     |    ow,watchin'de     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      hoe-cake.~      |      hoe-cake.~      |      hoe-cake.~      |      hoecake.~       |      hoe-cake.~      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| I'sgotjistdeverypatt | I'sgotjistdeverypatt | I'sgotjistdeverypatt | I'sgotjistdeverypatt | I'sgotjistdeverypatt |
+|       ernmyold       |       ernmyold       |       ernmyold       |       ernmyold       |       ernmyold       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       manliked       |       manliked       |       manliked       |       manliked       |       manliked       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          so          |          so          |          so          |          so          |          so          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        much,         |        much,         |         much         |        much,         |        much,         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      abakin'.~       |      abakin'.~       |      abakin'.~       |      abakin'.~       |      abakin'.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         Jist         |         Jist         |         Jist         |         Jist         |         Jist         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         sich         |         sich         |         such         |         sich         |         sich         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| asIginhimthemornin'h | asIginhimthemornin'h | asIginhimthemornin'h | asIginhimthemornin'h | asIginhimthemornin'h |
+|    ewastookoff.~     |    ewastookoff.~     |    ewastookoff.~     |    ewastookoff.~     |    ewastookoff.~     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++------------------+------------------+------------------+------------------+------------------+
+|        B         |        C         |        D         |        E         |        F         |
++------------------+------------------+------------------+------------------+------------------+
+| Lordblessus!howI | Lordblessus!howI | Lordblessus!howI | Lordblessus!howI | Lordblessus!howI |
++------------------+------------------+------------------+------------------+------------------+
+|      felt,       |       felt       |      felt,       |      felt,       |      felt,       |
++------------------+------------------+------------------+------------------+------------------+
+|      datar       |      datar       |      darat       |      datar       |      datar       |
++------------------+------------------+------------------+------------------+------------------+
+|    morning!”~    |    morning!”~    |    mornin'!”~    |    mornin'!”~    |    morning!”~    |
++------------------+------------------+------------------+------------------+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Mrs.Shelbysighed,and | Mrs.Shelbysighed,and | Mrs.Shelbysighed,and | Mrs.Shelbysighed,and | Mrs.Shelbysighed,and |
+| feltaheavyweightonhe | feltaheavyweightonhe | feltaheavyweightonhe | feltaheavyweightonhe | feltaheavyweightonhe |
+| rheart,atthisallusio | rheart,atthisallusio | rheart,atthisallusio | rheart,atthisallusio | rheart,atthisallusio |
+|         n.~          |         n.~          |         n.~          |         n.~          |         n.~          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      Shehadfelt      |      Shehadfelt      |      Shehadfelt      |      Shehadfelt      |      Shehadfelt      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       uneasy,        |        uneasy        |       uneasy,        |       uneasy,        |       uneasy,        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     eversinceshe     |     eversinceshe     |     eversinceshe     |     eversinceshe     |     eversinceshe     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          -           |          -           |         had          |          -           |          -           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| receivedherson'slett | receivedherson'slett | receivedherson'slett | receivedherson'slett | receivedherson'slett |
+| er,lestsomethingshou | er,lestsomethingshou | er,lestsomethingshou | er,lestsomethingshou | er,lestsomethingshou |
+| ldprovetobehiddenbeh | ldprovetobehiddenbeh | ldprovetobehiddenbeh | ldprovetobehiddenbeh | ldprovetobehiddenbeh |
+| indtheveilofsilencew | indtheveilofsilencew | indtheveilofsilencew | indtheveilofsilencew | indtheveilofsilencew |
+|   hichhehaddrawn.~   |   hichhehaddrawn.~   |   hichhehaddrawn.~   |   hichhehaddrawn.~   |   hichhehaddrawn.~   |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|    “Missishasgot     |    “Missishasgot     |    “Missishasgot     |    “Missishasgot     |    “Missishasgot     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         dem          |         them         |         dem          |         dem          |         dem          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| bills?”saidChloe,anx | bills?”saidChloe,anx | bills?”saidChloe,anx | bills?”saidChloe,anx | bills?”saidChloe,anx |
+|       iously.~       |       iously.~       |       iously.~       |       iously.~       |       iously.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++---------------+---------------+---------------+---------------+---------------+
+|       B       |       C       |       D       |       E       |       F       |
++---------------+---------------+---------------+---------------+---------------+
+| “Yes,Chloe.”~ | “Yes,Chloe.”~ | “Yes,Chloe.”~ | “Yes,Chloe.”~ | “Yes,Chloe.”~ |
++---------------+---------------+---------------+---------------+---------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       “'Cause        |        “Cause        |       “'Cause        |       “'Cause        |       “'Cause        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          I           |          I           |          I           |          I           |          I           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        wants         |         want         |        wants         |        wants         |        wants         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| toshowmyoldmandemver | toshowmyoldmandemver | toshowmyoldmandemver | toshowmyoldmandemver | toshowmyoldmandemver |
+|       ybillsde       |       ybillsde       |       ybillsde       |       ybillsde       |       ybillsde       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| <hi n="start"/>perfe |   perfectionergave   | <hi n="start"/>perfe | <hi n="start"/>perfe | <hi n="start"/>perfe |
+|      ctioner<hi      |                      |      ctioner<hi      |      ctioner<hi      |      ctioner<hi      |
+|    n="end"/>gave     |                      |    n="end"/>gave     |    n="end"/>gave     |    n="end"/>gave     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         me.~         |         me.~         |         me.~         |         me.~         |         me.~         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| ‘And,‘sayshe,‘Chloe, | ‘And,‘sayshe,‘Chloe, | ‘And,‘sayshe,‘Chloe, | ‘And,‘sayshe,‘Chloe, | ‘And,‘sayshe,‘Chloe, |
+|      Iwishyou'd      |      Iwishyou'd      |      Iwishyou'd      |      Iwishyou'd      |      Iwishyou'd      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|    staylonger.‘~     |    staylonger.‘~     |    staylonger.‘~     |    staylonger.‘~     |    staylonger.‘~     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++---------+-------------+---------+---------+---------+
+|    B    |      C      |    D    |    E    |    F    |
++---------+-------------+---------+---------+---------+
+|  ‘Thank |    ‘Thank   |  ‘Thank |  ‘Thank |  ‘Thank |
++---------+-------------+---------+---------+---------+
+|   you,  | youmass'r,‘ |   you,  |   you,  |   you,  |
++---------+-------------+---------+---------+---------+
+| Mas'r,‘ |      -      | Mas'r,‘ | mas'r,‘ | Mas'r,‘ |
++---------+-------------+---------+---------+---------+
+|   says  |     says    |   says  |   says  |   says  |
++---------+-------------+---------+---------+---------+
+|   I,~   |     I.~     |   I,~   |   I,~   |   I,~   |
++---------+-------------+---------+---------+---------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| ‘Iwould,onlymyoldman | ‘Iwould,onlymyoldman | ‘Iwould,onlymyoldman | ‘Iwould,onlymyoldman | ‘Iwould,onlymyoldman |
+|   'scominghome,and   |   'scominghome,and   |   'scominghome,and   |   'scominghome,and   |   'scominghome,and   |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     Missis,—she      |      missis—she      |     Missis,—she      |     missis,—she      |     Missis,—she      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       can'tdo        |       can'tdo        |       can'tdo        |       can'tdo        |       can'tdo        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      withoutme       |      withoutme       |      withoutme       |      withoutme       |      withoutme       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     nolonger.‘~      |     nolonger.‘~      |     nolonger.‘~      |     nolonger.‘~      |     nolonger.‘~      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| There'sjistwhatItell | There'sjistwhatItell | There'sjistwhatItell | There'sjistwhatItell | There'sjistwhatItell |
+|       edhim.~        |       edhim.~        |       edhim.~        |       edhim.~        |       edhim.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++------------------+------------------+------------------+------------------+------------------+
+|        B         |        C         |        D         |        E         |        F         |
++------------------+------------------+------------------+------------------+------------------+
+| Berryniceman,dat | Berryniceman,dat | Berryniceman,dat | Berryniceman,dat | Berryniceman,dat |
++------------------+------------------+------------------+------------------+------------------+
+|      Mas'r       |      mass'r      |      Mas'r       |      Mas'r       |      Mas'r       |
++------------------+------------------+------------------+------------------+------------------+
+|   Joneswas.”~    |   Joneswas.”~    |   Joneswas.”~    |   Joneswas.”~    |   Joneswas.”~    |
++------------------+------------------+------------------+------------------+------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Chloehadpertinacious | Chloehadpertinacious | Chloehadpertinacious | Chloehadpertinacious | Chloehadpertinacious |
+| lyinsistedthatthever | lyinsistedthatthever | lyinsistedthatthever | lyinsistedthatthever | lyinsistedthatthever |
+| ybillsinwhichherwage | ybillsinwhichherwage | ybillsinwhichherwage | ybillsinwhichherwage | ybillsinwhichherwage |
+| shadbeenpaidshouldbe | shadbeenpaidshouldbe | shadbeenpaidshouldbe | shadbeenpaidshouldbe | shadbeenpaidshouldbe |
+| preserved,toshowtohe | preserved,toshowtohe | preserved,toshowtohe | preserved,toshowtohe | preserved,toshowtohe |
+|          r           |          r           |          r           |          r           |          r           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       husband,       |       husband        |       husband,       |       husband,       |       husband,       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| inmemorialofhercapab | inmemorialofhercapab | inmemorialofhercapab | inmemorialofhercapab | inmemorialofhercapab |
+|       ility.~        |       ility.~        |       ility.~        |       ility.~        |       ility.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| AndMrs.Shelbyhadread | AndMrs.Shelbyhadread | AndMrs.Shelbyhadread | AndMrs.Shelbyhadread | AndMrs.Shelbyhadread |
+| ilyconsentedtohumorh | ilyconsentedtohumorh | ilyconsentedtohumorh | ilyconsentedtohumorh | ilyconsentedtohumorh |
+|   erintherequest.~   |   erintherequest.~   |   erintherequest.~   |   erintherequest.~   |   erintherequest.~   |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++---------------+---------------+---------------+---------------+---------------+
+|       B       |       C       |       D       |       E       |       F       |
++---------------+---------------+---------------+---------------+---------------+
+|  “Hewon'tknow |  “Hewon'tknow |  “Hewon'tknow |  “Hewon'tknow |  “Hewon'tknow |
++---------------+---------------+---------------+---------------+---------------+
+|   Polly,—my   |    Polly—my   |   Polly,—my   |   Polly,—my   |   Polly,—my   |
++---------------+---------------+---------------+---------------+---------------+
+| oldmanwon't.~ | oldmanwon't.~ | oldmanwon't.~ | oldmanwon't.~ | oldmanwon't.~ |
++---------------+---------------+---------------+---------------+---------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|         B          |         C          |         D          |         E          |         F          |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|   Laws,it'sfive    |   Laws,it'sfive    |   Laws,it'sfive    |   Laws,it'sfive    |   Laws,it'sfive    |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|        year        |       years        |       years        |       years        |        year        |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+| sincetheytuckhim!~ | sincetheytuckhim!~ | sincetheytuckhim!~ | sincetheytuckhim!~ | sincetheytuckhim!~ |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------+----------------+----------------+----------------+----------------+
+|       B        |       C        |       D        |       E        |       F        |
++----------------+----------------+----------------+----------------+----------------+
+|  Shewasababy   |  Shewasababy   |  Shewasababy   |  Shewasababy   |  Shewasababy   |
++----------------+----------------+----------------+----------------+----------------+
+| den,—couldn't  |  den—couldn't  | den,—couldn't  | den,—couldn't  | den,—couldn't  |
++----------------+----------------+----------------+----------------+----------------+
+| butjiststand.~ | butjiststand.~ | butjiststand.~ | butjiststand.~ | butjiststand.~ |
++----------------+----------------+----------------+----------------+----------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Rememberhowtickledhe | Rememberhowtickledhe | Rememberhowtickledhe | Rememberhowtickledhe | Rememberhowtickledhe |
+|      usedtobe,       |      usedtobe,       |      usedtobe,       |      usedtobe,       |      usedtobe,       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        cause         |        cause         |        cause         |        cause         |        'cause        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| shewouldkeepafallin' | shewouldkeepafallin' | shewouldkeepafallin' | shewouldkeepafallin' | shewouldkeepafallin' |
+| over,whenshesotoutto | over,whenshesotoutto | over,whenshesotoutto | over,whenshesotoutto | over,whenshesotoutto |
+|        walk.~        |        walk.~        |        walk.~        |        walk.~        |        walk.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++------------+------------+------------+------------+------------+
+|     B      |     C      |     D      |     E      |     F      |
++------------+------------+------------+------------+------------+
+| Lawsame!”~ | Lawsame!”~ | Lawsame!”~ | Lawsame!”~ | Lawsame!”~ |
++------------+------------+------------+------------+------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Therattlingofwheelsn | Therattlingofwheelsn | Therattlingofwheelsn | Therattlingofwheelsn | Therattlingofwheelsn |
+|     owwasheard.~     |     owwasheard.~     |     owwasheard.~     |     owwasheard.~     |     owwasheard.~     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        “Mas'r        |       “Mass'r        |        “Mas'r        |        “Mas'r        |        “Mas'r        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     George!”said     |     George!”said     |     George!”said     |     George!”said     |     George!”said     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         Aunt         |         aunt         |         Aunt         |         Aunt         |         Aunt         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Chloe,startingtothew | Chloe,startingtothew | Chloe,startingtothew | Chloe,startingtothew | Chloe,startingtothew |
+|       indow.~        |       indow.~        |       indow.~        |       indow.~        |       indow.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Mrs.Shelbyrantotheen | Mrs.Shelbyrantotheen | Mrs.Shelbyrantotheen | Mrs.Shelbyrantotheen | Mrs.Shelbyrantotheen |
+| trydoor,andwasfolded | trydoor,andwasfolded | trydoor,andwasfolded | trydoor,andwasfolded | trydoor,andwasfolded |
+| inthearmsofherson.~  | inthearmsofherson.~  | inthearmsofherson.~  | inthearmsofherson.~  | inthearmsofherson.~  |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| AuntChloestoodanxiou | AuntChloestoodanxiou | AuntChloestoodanxiou | AuntChloestoodanxiou | AuntChloestoodanxiou |
+| slystraininghereyeso | slystraininghereyeso | slystraininghereyeso | slystraininghereyeso | slystraininghereyeso |
+| utintothedarkness.~  | utintothedarkness.~  | utintothedarkness.~  | utintothedarkness.~  | utintothedarkness.~  |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        “O,<hi        |        O,<hi         |        “O,<hi        |        “O,<hi        |        “O,<hi        |
+|  n="start"/>poor<hi  |  n="start"/>poor<hi  |  n="start"/>poor<hi  |  n="start"/>poor<hi  |  n="start"/>poor<hi  |
+|    n="end"/>Aunt     |    n="end"/>,Aunt    |    n="end"/>Aunt     |    n="end"/>Aunt     |    n="end"/>Aunt     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Chloe!”saidGeorge,st | Chloe!”saidGeorge,st | Chloe!”saidGeorge,st | Chloe!”saidGeorge,st | Chloe!”saidGeorge,st |
+| oppingcompassionatel | oppingcompassionatel | oppingcompassionatel | oppingcompassionatel | oppingcompassionatel |
+| y,andtakingherhard,b | y,andtakingherhard,b | y,andtakingherhard,b | y,andtakingherhard,b | y,andtakingherhard,b |
+| lackhandbetweenbothh | lackhandbetweenbothh | lackhandbetweenbothh | lackhandbetweenbothh | lackhandbetweenbothh |
+| is;“I'dhavegivenallm | is;“I'dhavegivenallm | is;“I'dhavegivenallm | is;“I'dhavegivenallm | is;“I'dhavegivenallm |
+| yfortunetohavebrough | yfortunetohavebrough | yfortunetohavebrough | yfortunetohavebrough | yfortunetohavebrough |
+| thimwithme,buthe'sgo | thimwithme,buthe'sgo | thimwithme,buthe'sgo | thimwithme,buthe'sgo | thimwithme,buthe'sgo |
+| netoabettercountry.” | netoabettercountry.” | netoabettercountry.” | netoabettercountry.” | netoabettercountry.” |
+|          ~           |          ~           |          ~           |          ~           |          ~           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Therewasapassionatee | Therewasapassionatee | Therewasapassionatee | Therewasapassionatee | Therewasapassionatee |
+| xclamationfromMrs.Sh | xclamationfromMrs.Sh | xclamationfromMrs.Sh | xclamationfromMrs.Sh | xclamationfromMrs.Sh |
+| elby,butAuntChloesai | elby,butAuntChloesai | elby,butAuntChloesai | elby,butAuntChloesai | elby,butAuntChloesai |
+|      dnothing.~      |      dnothing.~      |      dnothing.~      |      dnothing.~      |      dnothing.~      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|         B          |         C          |         D          |         E          |         F          |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+| Thepartyenteredthe | Thepartyenteredthe | Thepartyenteredthe | Thepartyenteredthe | Thepartyenteredthe |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|   supper-room.~    |   supper-room.~    |   supper-room.~    |    supperroom.~    |   supper-room.~    |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Themoney,ofwhichChlo | Themoney,ofwhichChlo | Themoney,ofwhichChlo | Themoney,ofwhichChlo | Themoney,ofwhichChlo |
+| ewassoproud,wasstill | ewassoproud,wasstill | ewassoproud,wasstill | ewassoproud,wasstill | ewassoproud,wasstill |
+|  lyingonthetable.~   |  lyingonthetable.~   |  lyingonthetable.~   |  lyingonthetable.~   |  lyingonthetable.~   |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “Thar,”saidshe,gathe | “Thar,”saidshe,gathe | “Thar,”saidshe,gathe | “Thar,”saidshe,gathe | “Thar,”saidshe,gathe |
+| ringitup,andholding  | ringitup,andholding  | ringitup,andholding  | ringitup,andholding  | ringitup,andholding  |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         it,          |          it          |         it,          |         it,          |         it,          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|    withatrembling    |    withatrembling    |    withatrembling    |    withatrembling    |    withatrembling    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        hand,         |         hand         |        hand,         |        hand,         |        hand,         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| tohermistress,“don't | tohermistress,“don't | tohermistress,“don't | tohermistress,“don't | tohermistress,“don't |
+| neverwanttoseenorhea | neverwanttoseenorhea | neverwanttoseenorhea | neverwanttoseenorhea | neverwanttoseenorhea |
+|          r           |          r           |          r           |          r           |          r           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         on't         |         on't         |         on't         |         on't         |         on't         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       again.~        |       again.~        |       again.~        |       again.~        |       again.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++-------------------+--------------------+-------------------+-------------------+-------------------+
+|         B         |         C          |         D         |         E         |         F         |
++-------------------+--------------------+-------------------+-------------------+-------------------+
+|    JistasIknew    |    JistasIknew     |    JistasIknew    |    JistasIknew    |    JistasIknew    |
++-------------------+--------------------+-------------------+-------------------+-------------------+
+|      'twould      |      'twould       |      'twould      |      'twould      |      'twould      |
++-------------------+--------------------+-------------------+-------------------+-------------------+
+|     be,—sold,     |      be—sold,      |     be,—sold,     |      be,—sold     |     be,—sold,     |
++-------------------+--------------------+-------------------+-------------------+-------------------+
+|   andmurderedon   |   andmurdered<hi   |   andmurderedon   |   andmurderedon   |   andmurderedon   |
+|                   |   n="start"/>on    |                   |                   |                   |
++-------------------+--------------------+-------------------+-------------------+-------------------+
+|        dem        | dem<hi n="end"/>ar |        dem        |        dem        |        dem        |
++-------------------+--------------------+-------------------+-------------------+-------------------+
+|        ar'        |         -          |        ar'        |        ar'        |         ar        |
++-------------------+--------------------+-------------------+-------------------+-------------------+
+| oldplantations!”~ | oldplantations!”~  | oldplantations!”~ | oldplantations!”~ | oldplantations!”~ |
++-------------------+--------------------+-------------------+-------------------+-------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Chloeturned,andwaswa | Chloeturned,andwaswa | Chloeturned,andwaswa | Chloeturned,andwaswa | Chloeturned,andwaswa |
+|        lking         |        lking         |        lking         |        lking         |        lking         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       proudly        |        sadly         |       proudly        |       proudly        |       proudly        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|    outoftheroom.~    |    outoftheroom.~    |    outoftheroom.~    |    outoftheroom.~    |    outoftheroom.~    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Mrs.Shelbyfollowedhe | Mrs.Shelbyfollowedhe | Mrs.Shelbyfollowedhe | Mrs.Shelbyfollowedhe | Mrs.Shelbyfollowedhe |
+| rsoftly,andtookoneof | rsoftly,andtookoneof | rsoftly,andtookoneof | rsoftly,andtookoneof | rsoftly,andtookoneof |
+| herhands,drewherdown | herhands,drewherdown | herhands,drewherdown | herhands,drewherdown | herhands,drewherdown |
+| intoachair,andsatdow | intoachair,andsatdow | intoachair,andsatdow | intoachair,andsatdow | intoachair,andsatdow |
+|       nbyher.~       |       nbyher.~       |       nbyher.~       |       nbyher.~       |       nbyher.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “Mypoor,goodChloe!”s | “Mypoor,goodChloe!”s | “Mypoor,goodChloe!”s | “Mypoor,goodChloe!”s | “Mypoor,goodChloe!”s |
+|       aidshe.~       |       aidshe.~       |       aidshe.~       |       aidshe.~       |       aidshe.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Chloeleanedherheadon | Chloeleanedherheadon | Chloeleanedherheadon | Chloeleanedherheadon | Chloeleanedherheadon |
+|         her          |         her          |         her          |         her          |         her          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      mistress'       |      mistress's      |      mistress'       |      mistress's      |      mistress's      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| shoulder,andsobbedou | shoulder,andsobbedou | shoulder,andsobbedou | shoulder,andsobbedou | shoulder,andsobbedou |
+|          t,          |          t,          |          t,          |          t,          |          t,          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          “O          |          “O          |          “O          |          “O          |         “O,          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       Missis!        |       missis!        |       Missis!        |       missis!        |       Missis!        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        'scuse        |        'scuse        |        'scuse        |        'scuse        |        'scuse        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        me,my         |        me,my         |        me,—my        |        me,my         |        me,my         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       heart's        |       heart's        |       heart's        |       heart's        |       heart's        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     broke,—dat's     |     broke,that's     |     broke,—dat's     |     broke,—dat's     |     broke,—dat's     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        all!”~        |        all!”~        |        all!”~        |        all!”~        |        all!”~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        “Iknow        |        “Iknow        |        “Iknow        |        “Iknow        |        “Iknow        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        itis,”        |         it,”         |        itis,”        |        itis,”        |        itis,”        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| saidMrs.Shelby,asher | saidMrs.Shelby,asher | saidMrs.Shelby,asher | saidMrs.Shelby,asher | saidMrs.Shelby,asher |
+| tearsfellfast;“and<h | tearsfellfast;“and<h | tearsfellfast;“and<h | tearsfellfast;“and<h | tearsfellfast;“and<h |
+| i n="start"/>I<hi n= | i n="start"/>I<hi n= | i n="start"/>I<hi n= | i n="start"/>I<hi n= | i n="start"/>I<hi n= |
+| "end"/>cannothealit, | "end"/>cannothealit, | "end"/>cannothealit, | "end"/>cannothealit, | "end"/>cannothealit, |
+|    butJesuscan.~     |    butJesuscan.~     |    butJesuscan.~     |    butJesuscan.~     |    butJesuscan.~     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     Hehealeththe     |     Hehealeththe     |     Hehealeththe     |     Hehealeththe     |     Hehealeththe     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|    brokenhearted,    |   broken-hearted,    |   broken-hearted,    |   broken-hearted,    |   broken-hearted,    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| andbindethuptheirwou | andbindethuptheirwou | andbindethuptheirwou | andbindethuptheirwou | andbindethuptheirwou |
+|        nds.”~        |        nds.”~        |        nds.”~        |        nds.”~        |        nds.”~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Therewasasilencefors | Therewasasilencefors | Therewasasilencefors | Therewasasilencefors | Therewasasilencefors |
+| ometime,andallweptto | ometime,andallweptto | ometime,andallweptto | ometime,andallweptto | ometime,andallweptto |
+|       gether.~       |       gether.~       |       gether.~       |       gether.~       |       gether.~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Atlast,George,sittin | Atlast,George,sittin | Atlast,George,sittin | Atlast,George,sittin | Atlast,George,sittin |
+| gdownbesidethemourne | gdownbesidethemourne | gdownbesidethemourne | gdownbesidethemourne | gdownbesidethemourne |
+|    r,tookherhand,    |    r,tookherhand,    |    r,tookherhand,    |    r,tookherhand,    |    r,tookherhand,    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         and,         |         and          |         and,         |         and,         |         and,         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      withsimple      |      withsimple      |      withsimple      |      withsimple      |      withsimple      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       pathos,        |        pathos        |       pathos,        |       pathos,        |       pathos,        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| repeatedthetriumphan | repeatedthetriumphan | repeatedthetriumphan | repeatedthetriumphan | repeatedthetriumphan |
+| tsceneofherhusband's | tsceneofherhusband's | tsceneofherhusband's | tsceneofherhusband's | tsceneofherhusband's |
+| death,andhislastmess | death,andhislastmess | death,andhislastmess | death,andhislastmess | death,andhislastmess |
+|     agesoflove.~     |     agesoflove.~     |     agesoflove.~     |     agesoflove.~     |     agesoflove.~     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Aboutamonthafterthis | Aboutamonthafterthis | Aboutamonthafterthis | Aboutamonthafterthis | Aboutamonthafterthis |
+| ,onemorning,allthese | ,onemorning,allthese | ,onemorning,allthese | ,onemorning,allthese | ,onemorning,allthese |
+| rvantsoftheShelbyest | rvantsoftheShelbyest | rvantsoftheShelbyest | rvantsoftheShelbyest | rvantsoftheShelbyest |
+| atewereconvenedtoget | atewereconvenedtoget | atewereconvenedtoget | atewereconvenedtoget | atewereconvenedtoget |
+| herinthegreathalltha | herinthegreathalltha | herinthegreathalltha | herinthegreathalltha | herinthegreathalltha |
+| tranthroughthehouse, | tranthroughthehouse, | tranthroughthehouse, | tranthroughthehouse, | tranthroughthehouse, |
+| tohearafewwordsfromt | tohearafewwordsfromt | tohearafewwordsfromt | tohearafewwordsfromt | tohearafewwordsfromt |
+|  heiryoungmaster.~   |  heiryoungmaster.~   |  heiryoungmaster.~   |  heiryoungmaster.~   |  heiryoungmaster.~   |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Tothesurpriseofall,h | Tothesurpriseofall,h | Tothesurpriseofall,h | Tothesurpriseofall,h | Tothesurpriseofall,h |
+| eappearedamongthemwi | eappearedamongthemwi | eappearedamongthemwi | eappearedamongthemwi | eappearedamongthemwi |
+| thabundleofpapersinh | thabundleofpapersinh | thabundleofpapersinh | thabundleofpapersinh | thabundleofpapersinh |
+| ishand,containingace | ishand,containingace | ishand,containingace | ishand,containingace | ishand,containingace |
+| rtificateoffreedomto | rtificateoffreedomto | rtificateoffreedomto | rtificateoffreedomto | rtificateoffreedomto |
+| everyoneontheplace,w | everyoneontheplace,w | everyoneontheplace,w | everyoneontheplace,w | everyoneontheplace,w |
+| hichhereadsuccessive | hichhereadsuccessive | hichhereadsuccessive | hichhereadsuccessive | hichhereadsuccessive |
+| ly,andpresented,amid | ly,andpresented,amid | ly,andpresented,amid | ly,andpresented,amid | ly,andpresented,amid |
+|         the          |         the          |         the          |         the          |         the          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         sobs         |         sobs         |         sobs         |        sobs,         |         sobs         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         and          |         and          |         and          |         and          |         and          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        tears         |        tears         |        tears         |        tears,        |        tears         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| andshoutsofallpresen | andshoutsofallpresen | andshoutsofallpresen | andshoutsofallpresen | andshoutsofallpresen |
+|         t.~          |         t.~          |         t.~          |         t.~          |         t.~          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Many,however,pressed | Many,however,pressed | Many,however,pressed | Many,however,pressed | Many,however,pressed |
+|      aroundhim,      |      aroundhim,      |      aroundhim,      |      aroundhim,      |      aroundhim,      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      earnestly       |      anxiously       |      earnestly       |      earnestly       |      earnestly       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| begginghimnottosendt | begginghimnottosendt | begginghimnottosendt | begginghimnottosendt | begginghimnottosendt |
+| hemaway;and,withanxi | hemaway;and,withanxi | hemaway;and,withanxi | hemaway;and,withanxi | hemaway;and,withanxi |
+| ousfaces,tenderingba | ousfaces,tenderingba | ousfaces,tenderingba | ousfaces,tenderingba | ousfaces,tenderingba |
+| cktheirfreepapers.~  | cktheirfreepapers.~  | cktheirfreepapers.~  | cktheirfreepapers.~  | cktheirfreepapers.~  |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “Wedon'twanttobenofr | “Wedon'twanttobenofr | “Wedon'twanttobenofr | “Wedon'twanttobenofr | “Wedon'twanttobenofr |
+|    eerthanweare.~    |    eerthanweare.~    |    eerthanweare.~    |    eerthanweare.~    |    eerthanweare.~    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| We'sallershadallwewa | We'sallershadallwewa | We'sallershadallwewa | We'sallershadallwewa | We'sallershadallwewa |
+|        nted.~        |        nted.~        |        nted.~        |        nted.~        |        nted.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|         B          |         C          |         D          |         E          |         F          |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+| Wedon'twanttoleave | Wedon'twanttoleave | Wedon'twanttoleave | Wedon'twanttoleave | Wedon'twanttoleave |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|         de         |         de         |        the         |         de         |         de         |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|    oleplace,and    |    oleplace,and    |    oleplace,and    |    oleplace,and    |    oleplace,and    |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|       Mas'r        |       mass'r       |       Mas'r        |       mas'r        |       Mas'r        |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|        and         |        and         |        and         |        and         |        and         |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|      Missis,       |      missis,       |      Missis,       |      missis,       |      Missis,       |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+|    andderest!”~    |    andderest!”~    |    andderest!”~    |    andderest!”~    |    andderest!”~    |
++--------------------+--------------------+--------------------+--------------------+--------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “Mygoodfriends,”said | “Mygoodfriends,”said | “Mygoodfriends,”said | “Mygoodfriends,”said | “Mygoodfriends,”said |
+| George,assoonashecou | George,assoonashecou | George,assoonashecou | George,assoonashecou | George,assoonashecou |
+| ldgetasilence,“there | ldgetasilence,“there | ldgetasilence,“there | ldgetasilence,“there | ldgetasilence,“there |
+|     'llbenoneed      |     'llbenoneed      |     'llbenoneed      |     'llbenoneed      |     'llbenoneed      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        foryou        |        foryou        |        foryou        |        foryou        |        foryou        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     toleaveme.~      |     toleaveme.~      |     toleaveme.~      |     toleaveme.~      |     toleaveme.~      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Theplacewantsasmanyh | Theplacewantsasmanyh | Theplacewantsasmanyh | Theplacewantsasmanyh | Theplacewantsasmanyh |
+| andstoworkitasitdidb | andstoworkitasitdidb | andstoworkitasitdidb | andstoworkitasitdidb | andstoworkitasitdidb |
+|       efore.~        |       efore.~        |       efore.~        |       efore.~        |       efore.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Weneedthesameaboutth | Weneedthesameaboutth | Weneedthesameaboutth | Weneedthesameaboutth | Weneedthesameaboutth |
+| ehousethatwedidbefor | ehousethatwedidbefor | ehousethatwedidbefor | ehousethatwedidbefor | ehousethatwedidbefor |
+|         e.~          |         e.~          |         e.~          |         e.~          |         e.~          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       But,you        |         But,         |         But          |         But          |         But,         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          -           |         you          |         you          |         you          |         you          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| arenowfreemenandfree | arenowfreemenandfree | arenowfreemenandfree | arenowfreemenandfree | arenowfreemenandfree |
+|       women.~        |       women.~        |       women.~        |       women.~        |       women.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Ishallpayyouwagesfor | Ishallpayyouwagesfor | Ishallpayyouwagesfor | Ishallpayyouwagesfor | Ishallpayyouwagesfor |
+| yourwork,suchaswesha | yourwork,suchaswesha | yourwork,suchaswesha | yourwork,suchaswesha | yourwork,suchaswesha |
+|     llagreeon.~      |     llagreeon.~      |     llagreeon.~      |     llagreeon.~      |     llagreeon.~      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Theadvantageis,thati | Theadvantageis,thati | Theadvantageis,thati | Theadvantageis,thati | Theadvantageis,thati |
+| ncaseofmygettinginde | ncaseofmygettinginde | ncaseofmygettinginde | ncaseofmygettinginde | ncaseofmygettinginde |
+|        bt,or         |        bt,or         |        bt,or         |        bt,or         |        bt,or         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|    dying,—things     |     dying—things     |    dying,—things     |    dying,—things     |    dying,—things     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      thatmight       |      thatmight       |      thatmight       |      thatmight       |      thatmight       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     happen,—you      |      happen—you      |     happen,—you      |     happen,—you      |     happen,—you      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| cannotnowbetakenupan | cannotnowbetakenupan | cannotnowbetakenupan | cannotnowbetakenupan | cannotnowbetakenupan |
+|       dsold.~        |       dsold.~        |       dsold.~        |       dsold.~        |       dsold.~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Iexpecttocarryonthee | Iexpecttocarryonthee | Iexpecttocarryonthee | Iexpecttocarryonthee | Iexpecttocarryonthee |
+| state,andtoteachyouw | state,andtoteachyouw | state,andtoteachyouw | state,andtoteachyouw | state,andtoteachyouw |
+| hat,perhaps,itwillta | hat,perhaps,itwillta | hat,perhaps,itwillta | hat,perhaps,itwillta | hat,perhaps,itwillta |
+|   keyousometimeto    |   keyousometimeto    |   keyousometimeto    |   keyousometimeto    |   keyousometimeto    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      learn,—how      |      learn—how       |      learn,—how      |      learn,—how      |      learn,—how      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| tousetherightsIgivey | tousetherightsIgivey | tousetherightsIgivey | tousetherightsIgivey | tousetherightsIgivey |
+| ouasfreemenandwomen. | ouasfreemenandwomen. | ouasfreemenandwomen. | ouasfreemenandwomen. | ouasfreemenandwomen. |
+|          ~           |          ~           |          ~           |          ~           |          ~           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Iexpectyoutobegood,a | Iexpectyoutobegood,a | Iexpectyoutobegood,a | Iexpectyoutobegood,a | Iexpectyoutobegood,a |
+| ndwillingtolearn;and | ndwillingtolearn;and | ndwillingtolearn;and | ndwillingtolearn;and | ndwillingtolearn;and |
+| ItrustinGodthatIshal | ItrustinGodthatIshal | ItrustinGodthatIshal | ItrustinGodthatIshal | ItrustinGodthatIshal |
+| lbefaithful,andwilli | lbefaithful,andwilli | lbefaithful,andwilli | lbefaithful,andwilli | lbefaithful,andwilli |
+|     ngtoteach.~      |     ngtoteach.~      |     ngtoteach.~      |     ngtoteach.~      |     ngtoteach.~      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Andnow,myfriends,loo | Andnow,myfriends,loo | Andnow,myfriends,loo | Andnow,myfriends,loo | Andnow,myfriends,loo |
+| kup,andthankGodforth | kup,andthankGodforth | kup,andthankGodforth | kup,andthankGodforth | kup,andthankGodforth |
+| eblessingoffreedom.” | eblessingoffreedom.” | eblessingoffreedom.” | eblessingoffreedom.” | eblessingoffreedom.” |
+|          ~           |          ~           |          ~           |          ~           |          ~           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Anaged,patriarchalne | Anaged,patriarchalne | Anaged,patriarchalne | Anaged,patriarchalne | Anaged,patriarchalne |
+| gro,whohadgrowngraya | gro,whohadgrowngraya | gro,whohadgrowngraya | gro,whohadgrowngraya | gro,whohadgrowngraya |
+| ndblindontheestate,n | ndblindontheestate,n | ndblindontheestate,n | ndblindontheestate,n | ndblindontheestate,n |
+|       owrose,        |       owrose,        |       owrose,        |       owrose,        |       owrose,        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         and,         |         and          |         and,         |         and,         |         and,         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| liftinghistrembling  | liftinghistrembling  | liftinghistrembling  | liftinghistrembling  | liftinghistrembling  |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         hand         |        hand,         |        hand,         |        hand,         |        hand,         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| said,“Letusgivethank | said,“Letusgivethank | said,“Letusgivethank | said,“Letusgivethank | said,“Letusgivethank |
+|   suntotheLord!”~    |   suntotheLord!”~    |   suntotheLord!”~    |   suntotheLord!”~    |   suntotheLord!”~    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Asallkneeledbyonecon | Asallkneeledbyonecon | Asallkneeledbyonecon | Asallkneeledbyonecon | Asallkneeledbyonecon |
+| sent,amoretouchingan | sent,amoretouchingan | sent,amoretouchingan | sent,amoretouchingan | sent,amoretouchingan |
+|      dheartyTe       |      dhearty<hi      |      dheartyTe       |      dheartyTe       |      dheartyTe       |
+|                      |    n="start"/>Te     |                      |                      |                      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      Deumnever       |       Deum<hi        |      Deumnever       |      Deumnever       |      Deumnever       |
+|                      |    n="end"/>never    |                      |                      |                      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| ascendedtoheaven,tho | ascendedtoheaven,tho | ascendedtoheaven,tho | ascendedtoheaven,tho | ascendedtoheaven,tho |
+| ughborneonthepealofo | ughborneonthepealofo | ughborneonthepealofo | ughborneonthepealofo | ughborneonthepealofo |
+|        rgan,         |        rgan,         |        rgan,         |        rgan,         |        rgan,         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         bell         |        bell,         |         bell         |        bell,         |        bell,         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| andcannon,thancamefr | andcannon,thancamefr | andcannon,thancamefr | andcannon,thancamefr | andcannon,thancamefr |
+| omthathonestoldheart | omthathonestoldheart | omthathonestoldheart | omthathonestoldheart | omthathonestoldheart |
+|          .~          |          .~          |          .~          |          .~          |          .~          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Onrising,anotherstru | Onrising,anotherstru | Onrising,anotherstru | Onrising,anotherstru | Onrising,anotherstru |
+| ckupaMethodisthymn,o | ckupaMethodisthymn,o | ckupaMethodisthymn,o | ckupaMethodisthymn,o | ckupaMethodisthymn,o |
+|   fwhichtheburden    |   fwhichtheburden    |   fwhichtheburden    |   fwhichtheburden    |   fwhichtheburden    |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        was,~         |        was,~         |        was,~         |        was,—~        |        was,—~        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++------------+------------+------------+------------+------------+
+|     B      |     C      |     D      |     E      |     F      |
++------------+------------+------------+------------+------------+
+| “Theyearof | “Theyearof | “Theyearof | “Theyearof | “Theyearof |
++------------+------------+------------+------------+------------+
+|  Jubilee   |  Jubilee   |  jubilee   |  jubilee   |  Jubilee   |
++------------+------------+------------+------------+------------+
+|     is     |     is     |    has     |     is     |     is     |
++------------+------------+------------+------------+------------+
+|   come,—   |   come,    |   come,—   |   come,—   |   come,—   |
++------------+------------+------------+------------+------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       Return,        |    {\quad}Return,    |       Return,        |       Return,        |       Return,        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| yeransomedsinners,ho | yeransomedsinners,ho | yeransomedsinners,ho | yeransomedsinners,ho | yeransomedsinners,ho |
+|         me."         |         me."         |         me."         |         me."         |         me."         |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “Onethingmore,”saidG | “Onethingmore,”saidG | “Onethingmore,”saidG | “Onethingmore,”saidG | “Onethingmore,”saidG |
+| eorge,ashestoppedthe | eorge,ashestoppedthe | eorge,ashestoppedthe | eorge,ashestoppedthe | eorge,ashestoppedthe |
+| congratulationsofthe | congratulationsofthe | congratulationsofthe | congratulationsofthe | congratulationsofthe |
+| throng;“youallrememb | throng;“youallrememb | throng;“youallrememb | throng;“youallrememb | throng;“youallrememb |
+| erourgoodoldUncleTom | erourgoodoldUncleTom | erourgoodoldUncleTom | erourgoodoldUncleTom | erourgoodoldUncleTom |
+|         ?”~          |         ?”~          |         ?”~          |         ?”~          |         ?”~          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| Georgeheregaveashort | Georgeheregaveashort | Georgeheregaveashort | Georgeheregaveashort | Georgeheregaveashort |
+| narrationofthesceneo | narrationofthesceneo | narrationofthesceneo | narrationofthesceneo | narrationofthesceneo |
+| fhisdeath,andofhislo | fhisdeath,andofhislo | fhisdeath,andofhislo | fhisdeath,andofhislo | fhisdeath,andofhislo |
+| vingfarewelltoallont | vingfarewelltoallont | vingfarewelltoallont | vingfarewelltoallont | vingfarewelltoallont |
+|     heplace,and      |     heplace,and      |     heplace,and      |     heplace,and      |     heplace,and      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       added,~        |       added—~        |       added,~        |       added,—~       |       added,—~       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| “Itwasonhisgrave,myf | “Itwasonhisgrave,myf | “Itwasonhisgrave,myf | “Itwasonhisgrave,myf | “Itwasonhisgrave,myf |
+| riends,thatIresolved | riends,thatIresolved | riends,thatIresolved | riends,thatIresolved | riends,thatIresolved |
+| ,beforeGod,thatIwoul | ,beforeGod,thatIwoul | ,beforeGod,thatIwoul | ,beforeGod,thatIwoul | ,beforeGod,thatIwoul |
+| dneverownanotherslav | dneverownanotherslav | dneverownanotherslav | dneverownanotherslav | dneverownanotherslav |
+| e,whileitwaspossible | e,whileitwaspossible | e,whileitwaspossible | e,whileitwaspossible | e,whileitwaspossible |
+| tofreehim;thatnobody | tofreehim;thatnobody | tofreehim;thatnobody | tofreehim;thatnobody | tofreehim;thatnobody |
+| ,throughme,shouldeve | ,throughme,shouldeve | ,throughme,shouldeve | ,throughme,shouldeve | ,throughme,shouldeve |
+| rruntheriskofbeingpa | rruntheriskofbeingpa | rruntheriskofbeingpa | rruntheriskofbeingpa | rruntheriskofbeingpa |
+| rtedfromhomeandfrien | rtedfromhomeandfrien | rtedfromhomeandfrien | rtedfromhomeandfrien | rtedfromhomeandfrien |
+| ds,anddyingonalonely | ds,anddyingonalonely | ds,anddyingonalonely | ds,anddyingonalonely | ds,anddyingonalonely |
+| plantation,ashedied. | plantation,ashedied. | plantation,ashedied. | plantation,ashedied. | plantation,ashedied. |
+|          ~           |          ~           |          ~           |          ~           |          ~           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       So,when        |       So,when        |       So,when        |       So,when        |       So,when        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      yourejoice      |      yourejoice      |      yourejoice      |      yourejoice      |      yourejoice      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| inyourfreedom,thinkt | inyourfreedom,thinkt | inyourfreedom,thinkt | inyourfreedom,thinkt | inyourfreedom,thinkt |
+| hatyouoweittothatgoo | hatyouoweittothatgoo | hatyouoweittothatgoo | hatyouoweittothatgoo | hatyouoweittothatgoo |
+| doldsoul,andpayitbac | doldsoul,andpayitbac | doldsoul,andpayitbac | doldsoul,andpayitbac | doldsoul,andpayitbac |
+| kinkindnesstohiswife | kinkindnesstohiswife | kinkindnesstohiswife | kinkindnesstohiswife | kinkindnesstohiswife |
+|    andchildren.~     |    andchildren.~     |    andchildren.~     |    andchildren.~     |    andchildren.~     |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+
+A = MS; B = J2V; C = Era; D = PB; E = 53Ill; F = 79HO
+
+
+
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|          B           |          C           |          D           |          E           |          F           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|     Thinkofyour      |     Thinkofyour      |     Thinkofyour      |     Thinkofyour      |     Thinkofyour      |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       freedom,       |       freedom,       |       freedom,       |       freedom        |       freedom,       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+| everytimeyousee<hi n | everytimeyousee<hi n | everytimeyousee<hi n | everytimeyousee<hi n | everytimeyousee<hi n |
+| ="start"/>UncleTom's | ="start"/>UncleTom's | ="start"/>UncleTom's | ="start"/>UncleTom's | ="start"/>UncleTom's |
+| Cabin<hi n="end"/>;a | Cabin<hi n="end"/>;a | Cabin<hi n="end"/>;a | Cabin<hi n="end"/>;a | Cabin<hi n="end"/>;a |
+| ndletitbeamemorialto | ndletitbeamemorialto | ndletitbeamemorialto | ndletitbeamemorialto | ndletitbeamemorialto |
+| putyouallinmindtofol | putyouallinmindtofol | putyouallinmindtofol | putyouallinmindtofol | putyouallinmindtofol |
+| lowinhissteps,andbea | lowinhissteps,andbea | lowinhissteps,andbea | lowinhissteps,andbea | lowinhissteps,andbea |
+|          s           |          s           |          s           |          s           |          s           |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|        honest        |       honest,        |        honest        |       honest,        |        honest        |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         and          |         and          |         and          |         and          |         and          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|       faithful       |      faithful,       |       faithful       |      faithful,       |       faithful       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|         and          |         and          |         and          |         and          |         and          |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      Christian       |      Christian,      |      Christian       |      Christian       |      Christian       |
++----------------------+----------------------+----------------------+----------------------+----------------------+
+|      ashewas.”~      |      ashewas.”~      |      ashewas.”~      |      ashewas.”~      |      ashewas.”~      |
++----------------------+----------------------+----------------------+----------------------+----------------------+

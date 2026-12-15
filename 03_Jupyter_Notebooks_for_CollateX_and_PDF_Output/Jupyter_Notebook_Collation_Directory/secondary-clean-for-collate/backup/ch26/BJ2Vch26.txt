@@ -1,0 +1,300 @@
+<!--<pb xml:id="p96"/> -->
+<!--<p id="0">--><s id="0">CHAPTER XXVI.<lb/><hi rend="smallcaps">death}.</hi></s><!--</p>-->
+<lg id="1">
+<l id="1">Weep not for those whom the veil of the tomb,</l>
+<l id="2">In life's early morning, hath hid from our eyes.</l>
+</lg>
+<!--<p id="2">--><s id="3"><hi rend="smallcaps">Eva's</hi> bed-room was a spacious apartment, which, like all the other rooms in the house, opened on to the broad verandah.~</s>
+<s id="4">The room communicated, on one side, with her father and mother's apartment; on the other, with that appropriated to Miss Ophelia.~</s>
+<s id="5">St. Clare had gratified his own eye and taste, in furnishing this room in a style that had a peculiar keeping with the character of her for whom it was intended.~</s>
+<s id="6">The windows were hung with curtains of rose-colored and white muslin, the floor was spread with a matting which had been ordered in Paris, to a pattern of his own device, having round it a border of rose-buds and leaves, and a centre-piece with full-blown roses.~</s>
+<s id="7">The bedstead, chairs, and lounges, were of bamboo, wrought in peculiarly graceful and fanciful patterns.~</s>
+<s id="8">Over the head of the bed was an alabaster bracket, on which a beautiful sculptured angel stood, with drooping wings, holding out a crown of myrtle-leaves.~</s>
+<s id="9">From this depended, over the bed, light curtains of rose-colored gauze, striped with silver, supplying that protection from mosquitos which is an indispensable addition to all sleeping accommodation in that climate.~</s>
+<s id="10">The graceful bamboo lounges were amply supplied with cushions of rose-colored damask, while over them, depending from the hands of sculptured figures, were gauze curtains similar to those of the bed.~</s>
+<!--<pb xml:id="p97"/> -->
+<s id="11">A light, fanciful bamboo table stood in the middle of the room, where a Parian vase, wrought in the shape of a white lily, with its buds, stood, ever filled with flowers.~</s>
+<s id="12">On this table lay Eva's books and little trinkets, with an elegantly wrought alabaster writing-stand, which her father had supplied to her when he saw her trying to improve herself in writing.~</s>
+<s id="13">There was a fireplace in the room, and on the marble mantle above stood a beautifully wrought statuette of Jesus receiving little children, and on either side marble vases, for which it was Tom's pride and delight to offer bouquets every morning.~</s>
+<s id="14">Two or three exquisite paintings of children, in various attitudes, embellished the wall.~</s>
+<s id="15">In short, the eye could turn nowhere without meeting images of childhood, of beauty, and of peace.~</s>
+<s id="16">Those little eyes never opened, in the morning light, without falling on something which suggested to the heart soothing and beautiful thoughts.~</s><!--</p>-->
+<!--<p id="3">--><s id="17">The deceitful strength which had buoyed Eva up for a little while was fast passing away; seldom and more seldom her light footstep was heard in the verandah, and oftener and oftener she was found reclined on a little lounge by the open window, her large, deep eyes fixed on the rising and falling waters of the lake.~</s><!--</p>-->
+<!--<p id="4">--><s id="18">It was towards the middle of the afternoon, as she was so reclining,—her Bible half open, her little transparent fingers lying listlessly between the leaves,—suddenly she heard her mother's voice, in sharp tones, in the verandah.~</s><!--</p>-->
+<!--<p id="5">--><s id="19">“What now, you baggage!—what new piece of mischief!~</s>
+<s id="20">You've been picking the flowers, hey?” and Eva heard the sound of a smart slap.~</s><!--</p>-->
+<!--<p id="6">--><s id="21">“Law, Missis!—they's for Miss Eva,” she heard a voice say, which she knew belonged to Topsy.~</s><!--</p>-->
+<!--<p id="7">--><s id="22">“Miss Eva! A pretty excuse!—you suppose she wants<!--<pb xml:id="p98"/> --> <hi rend="italic">your</hi> flowers, you good-for-nothing nigger! Get along off with you!”~</s><!--</p>-->
+<!--<p id="8">--><s id="23">In a moment, Eva was off from her lounge, and in the verandah.~</s><!--</p>-->
+<!--<p id="9">--><s id="24">“O, don't, mother! I should like the flowers; do give them to me; I want them!”~</s><!--</p>-->
+<!--<p id="10">--><s id="25">“Why, Eva, your room is full now.”~</s><!--</p>-->
+<!--<p id="11">--><s id="26">“I can't have too many,” said Eva.~</s>
+<s id="27">“Topsy, do bring them here.”~</s><!--</p>-->
+<!--<p id="12">--><s id="28">Topsy, who had stood sullenly, holding down her head, now came up and offered her flowers.~</s>
+<s id="29">She did it with a look of hesitation and bashfulness, quite unlike the eldrich boldness and brightness which was usual with her.~</s><!--</p>-->
+<!--<p id="13">--><s id="30">“It's a beautiful bouquet!” said Eva, looking at it.~</s><!--</p>-->
+<!--<p id="14">--><s id="31">It was rather a singular one,—a brilliant scarlet geranium, and one single white japonica, with its glossy leaves.~</s>
+<s id="32">It was tied up with an evident eye to the contrast of color, and the arrangement of every leaf had carefully been studied.~</s><!--</p>-->
+<!--<p id="15">--><s id="33">Topsy looked pleased, as Eva said,—“Topsy, you arrange flowers very prettily.~</s>
+<s id="34">Here,” she said, “is this vase I haven't any flowers for.~</s>
+<s id="35">I wish you'd arrange something every day for it.”~</s><!--</p>-->
+<!--<p id="16">--><s id="36">“Well, that's odd!” said Marie.~</s>
+<s id="37">“What in the world do you want that for?”~</s><!--</p>-->
+<!--<p id="17">--><s id="38">“Never mind, mamma; you'd as lief as not Topsy should do it,—had you not?”~</s><!--</p>-->
+<!--<p id="18">--><s id="39">“Of course, anything you please, dear!~</s>
+<s id="40">Topsy, you hear your young mistress;—see that you mind.”~</s><!--</p>-->
+<!--<p id="19">--><s id="41">Topsy made a short courtesy, and looked down; and, as she turned away, Eva saw a tear roll down her dark cheek.~</s><!--</p>-->
+<!--<p id="20">--><s id="42">“You see, mamma, I knew poor Topsy wanted to do something for me,” said Eva to her mother.~</s><!--</p>-->
+<!--<pb xml:id="p99"/> -->
+<!--<p id="21">--><s id="43">“O, nonsense! it's only because she likes to do mischief. She knows she mustn't pick flowers,—so she does it; that's all there is to it. But, if you fancy to have her pluck them, so be it.”~</s><!--</p>-->
+<!--<p id="22">--><s id="44">“Mamma, I think Topsy is different from what she used to be; she's trying to be a good girl.”~</s><!--</p>-->
+<!--<p id="23">--><s id="45">“She'll have to try a good while before <hi rend="italic">she</hi> gets to be good,” said Marie, with a careless laugh.~</s><!--</p>-->
+<!--<p id="24">--><s id="46">“Well, you know, mamma, poor Topsy! everything has always been against her.”~</s><!--</p>-->
+<!--<p id="25">--><s id="47">“Not since she's been here, I'm sure.~</s>
+<s id="48">If she hasn't been talked to, and preached to, and every earthly thing done that anybody could do;—and she's just so ugly, and always will be; you can't make anything of the creature!”~</s><!--</p>-->
+<!--<p id="26">--><s id="49">“But, mamma, it's so different to be brought up as I've been, with so many friends, so many things to make me good and happy; and to be brought up as she's been, all the time, till she came here!”~</s><!--</p>-->
+<!--<p id="27">--><s id="50">“Most likely,” said Marie, yawning,—“dear me, how hot it is!”~</s><!--</p>-->
+<!--<p id="28">--><s id="51">“Mamma, you believe, don't you, that Topsy could become an angel, as well as any of us, if she were a Christian?”~</s><!--</p>-->
+<!--<p id="29">--><s id="52">“Topsy! what a ridiculous idea! Nobody but you would ever think of it. I suppose she could, though.”~</s><!--</p>-->
+<!--<p id="30">--><s id="53">“But, mamma, isn't God her father, as much as ours?~</s>
+<s id="54">Isn't Jesus her Saviour?”~</s><!--</p>-->
+<!--<p id="31">--><s id="55">“Well, that may be.~</s>
+<s id="56">I suppose God made everybody,” said Marie.~</s>
+<s id="57">“Where is my smelling-bottle?”~</s><!--</p>-->
+<!--<p id="32">--><s id="58">“It's such a pity,—oh! <hi rend="italic">such</hi> a pity!” said Eva, looking out on the distant lake, and speaking half to herself.~</s><!--</p>-->
+<!--<p id="33">--><s id="59">“What's a pity?” said Marie.~</s><!--</p>-->
+<!--<pb xml:id="p100"/> -->
+<!--<p id="34">--><s id="60">“Why, that any one, who could be a bright angel, and live with angels, should go all down, down, down, and nobody help them!—oh, dear!”~</s><!--</p>-->
+<!--<p id="35">--><s id="61">“Well, we can't help it; it's no use worrying, Eva!~</s>
+<s id="62">I don't know what's to be done; we ought to be thankful for our own advantages.”~</s><!--</p>-->
+<!--<p id="36">--><s id="63">“I hardly can be,” said Eva, “I'm so sorry to think of poor folks that haven't any.”~</s><!--</p>-->
+<!--<p id="37">--><s id="64">“That's odd enough,” said Marie;—“I'm sure my religion makes me thankful for my advantages.”~</s><!--</p>-->
+<!--<p id="38">--><s id="65">“Mamma,” said Eva, “I want to have some of my hair cut off,—a good deal of it.”~</s><!--</p>-->
+<!--<p id="39">--><s id="66">“What for?” said Marie.~</s><!--</p>-->
+<!--<p id="40">--><s id="67">“Mamma, I want to give some away to my friends, while I am able to give it to them myself.~</s>
+<s id="68">Won't you ask aunty to come and cut it for me?”~</s><!--</p>-->
+<!--<p id="41">--><s id="69">Marie raised her voice, and called Miss Ophelia, from the other room.~</s><!--</p>-->
+<!--<p id="42">--><s id="70">The child half rose from her pillow as she came in, and, shaking down her long golden-brown curls, said, rather playfully,~</s><!--</p>-->
+<!--<!--<p id="43">--><s id="71">-->“Come, aunty, shear the sheep!”~</s><!--</p>-->
+<!--<p id="44">--><s id="72">“What's that?” said St. Clare, who just then entered with some fruit he had been out to get for her.~</s><!--</p>-->
+<!--<p id="45">--><s id="73">“Papa, I just want aunty to cut off some of my hair;—there's too much of it, and it makes my head hot. Besides, I want to give some of it away.”~</s><!--</p>-->
+<!--<p id="46">--><s id="74">Miss Ophelia came, with her scissors.~</s><!--</p>-->
+<!--<p id="47">--><s id="75">“Take care,—don't spoil the looks of it!” said her father; “cut underneath, where it won't show. Eva's curls are my pride.”~</s><!--</p>-->
+<!--<p id="48">--><s id="76">“O, papa!” said Eva, sadly.~</s><!--</p>-->
+<!--<p id="49">--><s id="77">“Yes, and I want them kept handsome against the time I<!--<pb xml:id="p101"/> --> take you up to your uncle's plantation, to see Cousin Henrique,” said St. Clare, in a gay tone.~</s><!--</p>-->
+<!--<p id="50">--><s id="78">“I shall never go there, papa;—I am going to a better country.~</s>
+<s id="79">O, do believe me!~</s>
+<s id="80">Don't you see, papa, that I get weaker, every day?”~</s><!--</p>-->
+<!--<p id="51">--><s id="81">“Why do you insist that I shall believe such a cruel thing, Eva?” said her father.~</s><!--</p>-->
+<!--<p id="52">--><s id="82">“Only because it is <hi rend="italic">true</hi>, papa: and, if you will believe it now, perhaps you will get to feel about it as I do.”~</s><!--</p>-->
+<!--<p id="53">--><s id="83">St. Clare closed his lips, and stood gloomily eying the long, beautiful curls, which, as they were separated from the child's head, were laid, one by one, in her lap.~</s>
+<s id="84">She raised them up, looked earnestly at them, twined them around her thin fingers, and looked, from time to time, anxiously at her father.~</s><!--</p>-->
+<!--<p id="54">--><s id="85">“It's just what I've been foreboding!” said Marie; “it's just what has been preying on my health, from day to day, bringing me downward to the grave, though nobody regards it.~</s>
+<s id="86">I have seen this, long.~</s>
+<s id="87">St. Clare, you will see, after a while, that I was right.”~</s><!--</p>-->
+<!--<p id="55">--><s id="88">“Which will afford you great consolation, no doubt!” said St. Clare, in a dry, bitter tone.~</s><!--</p>-->
+<!--<p id="56">--><s id="89">Marie lay back on a lounge, and covered her face with her cambric handkerchief.~</s><!--</p>-->
+<!--<p id="57">--><s id="90">Eva's clear blue eye looked earnestly from one to the other. It was the calm, comprehending gaze of a soul half loosed from its earthly bonds; it was evident she saw, felt, and appreciated, the difference between the two.~</s><!--</p>-->
+<!--<p id="58">--><s id="91">She beckoned with her hand to her father.~</s>
+<s id="92">He came, and sat down by her.~</s><!--</p>-->
+<!--<p id="59">--><s id="93">“Papa, my strength fades away every day, and I know I must go.~</s>
+<s id="94">There are some things I want to say and do,—<!--<pb xml:id="p102"/> --> that I ought to do; and you are so unwilling to have me speak a word on this subject. But it must come; there's no putting it off.~</s>
+<s id="95">Do be willing I should speak now!”~</s><!--</p>-->
+<!--<p id="60">--><s id="96">“My child, I <hi rend="italic">am</hi> willing!” said St. Clare, covering his eyes with one hand, and holding up Eva's hand with the other.~</s><!--</p>-->
+<!--<p id="61">--><s id="97">“Then, I want to see all our people together.~</s>
+<s id="98">I have some things I <hi rend="italic">must</hi> say to them,” said Eva.~</s><!--</p>-->
+<!--<p id="62">--><s id="99">“<hi rend="italic">Well</hi>,” said St. Clare, in a tone of dry endurance.~</s><!--</p>-->
+<!--<p id="63">--><s id="100">Miss Ophelia despatched a messenger, and soon the whole of the servants were convened in the room.~</s><!--</p>-->
+<!--<p id="64">--><s id="101">Eva lay back on her pillows; her hair hanging loosely about her face, her crimson cheeks contrasting painfully with the intense whiteness of her complexion and the thin contour of her limbs and features, and her large, soul-like eyes fixed earnestly on every one.~</s><!--</p>-->
+<!--<p id="65">--><s id="102">The servants were struck with a sudden emotion.~</s>
+<s id="103">The spiritual face, the long locks of hair cut off and lying by her, her father's averted face, and Marie's sobs, struck at once upon the feelings of a sensitive and impressible race; and, as they came in, they looked one on another, sighed, and shook their heads.~</s>
+<s id="104">There was a deep silence, like that of a funeral.~</s><!--</p>-->
+<!--<p id="66">--><s id="105">Eva raised herself, and looked long and earnestly round at every one.~</s>
+<s id="106">All looked sad and apprehensive.~</s>
+<s id="107">Many of the women hid their faces in their aprons.~</s><!--</p>-->
+<!--<p id="67">--><s id="108">“I sent for you all, my dear friends,” said Eva, “because I love you.~</s>
+<s id="109">I love you all; and I have something to say to you, which I want you always to remember.~.~.~.~.~.~</s>
+<s id="110">I am going to leave you.~</s>
+<s id="111">In a few more weeks, you will see me no more—”~</s><!--</p>-->
+<!--<pb xml:id="p103"/> -->
+<!--<p id="68">--><s id="112">Here the child was interrupted by bursts of groans, sobs, and lamentations, which broke from all present, and in which her slender voice was lost entirely.~</s>
+<s id="113">She waited a moment, and then, speaking in a tone that checked the sobs of all, she said,~</s><!--</p>-->
+<!--<p id="69">--><s id="114">“If you love me, you must not interrupt me so.~</s>
+<s id="115">Listen to what I say.~</s>
+<s id="116">I want to speak to you about your souls.~.~.~.~.~.~</s>
+<s id="117">Many of you, I am afraid, are very careless.~</s>
+<s id="118">You are thinking only about this world.~</s>
+<s id="119">I want you to remember that there is a beautiful world, where Jesus is.~</s>
+<s id="120">I am going there, and you can go there.~</s>
+<s id="121">It is for you, as much as me.~</s>
+<s id="122">But, if you want to go there, you must not live idle, careless, thoughtless lives.~</s>
+<s id="123">You must be Christians.~</s>
+<s id="124">You must remember that each one of you can become angels, and be angels forever.~.~.~.~.~</s>
+<s id="125">If you want to be Christians, Jesus will help you.~</s>
+<s id="126">You must pray to him; you must read—”~</s><!--</p>-->
+<!--<p id="70">--><s id="127">The child checked herself, looked piteously at them, and said, sorrowfully,~</s><!--</p>-->
+<!--<p id="71">--><s id="128">“O, dear! you <hi rend="italic">can't</hi> read,—poor souls!” and she hid her face in the pillow and sobbed, while many a smothered sob from those she was addressing, who were kneeling on the floor, aroused her.~</s><!--</p>-->
+<!--<p id="72">--><s id="129">“Never mind,” she said, raising her face and smiling brightly through her tears, “I have prayed for you; and I know Jesus will help you, even if you can't read.~</s>
+<s id="130">Try all to do the best you can; pray every day; ask Him to help you, and get the Bible read to you whenever you can; and I think I shall see you all in heaven.”~</s><!--</p>-->
+<!--<p id="73">--><s id="131">“Amen,” was the murmured response from the lips of Tom and Mammy, and some of the elder ones, who belonged to the Methodist church.~</s>
+<s id="132">The younger and more thoughtless ones,<!--<pb xml:id="p104"/> --> for the time completely overcome, were sobbing, with their heads bowed upon their knees.~</s><!--</p>-->
+<!--<p id="74">--><s id="133">“I know,” said Eva, “you all love me.”~</s><!--</p>-->
+<!--<p id="75">--><s id="134">“Yes; oh, yes! indeed we do!~</s>
+<s id="135">Lord bless her!” was the involuntary answer of all.~</s><!--</p>-->
+<!--<p id="76">--><s id="136">“Yes, I know you do!~</s>
+<s id="137">There isn't one of you that hasn't always been very kind to me; and I want to give you something that, when you look at, you shall always remember me.~</s>
+<s id="138">I'm going to give all of you a curl of my hair; and, when you look at it, think that I loved you and am gone to heaven, and that I want to see you all there.”~</s><!--</p>-->
+<!--<pb xml:id="p104"/> -->
+<!--<p id="77">--><s id="139"></s><!--</p>-->
+<!--<p id="78">--><s id="140">It is impossible to describe the scene, as, with tears and sobs, they gathered round the little creature, and took from her hands what seemed to them a last mark of her love.~</s>
+<s id="141">They fell on their knees; they sobbed, and prayed, and kissed the hem of her garment; and the elder ones poured forth words of endearment, mingled in prayers and blessings, after the manner of their susceptible race.~</s><!--</p>-->
+<!--<p id="79">--><s id="142">As each one took their gift, Miss Ophelia, who was apprehensive for the effect of all this excitement on her little patient, signed to each one to pass out of the apartment.~</s><!--</p>-->
+<!--<p id="80">--><s id="143">At last, all were gone but Tom and Mammy.~</s><!--</p>-->
+<!--<p id="81">--><s id="144">“Here, Uncle Tom,” said Eva, “is a beautiful one for you.~</s>
+<s id="145">O, I am so happy, Uncle Tom, to think I shall see you in heaven,—for I'm sure I shall; and Mammy,—dear, good, kind Mammy!” she said, fondly throwing her arms round her old nurse,—“I know you'll be there, too.”~</s><!--</p>-->
+<!--<p id="82">--><s id="146">“O, Miss Eva, don't see how I can live without ye, no how!” said the faithful creature.~</s>
+<s id="147">“'Pears like it's just taking everything off the place to oncet!” and Mammy gave way to a passion of grief.~</s><!--</p>-->
+<!--<p id="83">--><s id="148">Miss Ophelia pushed her and Tom gently from the<!--<pb xml:id="p105"/> --> apartment, and thought they were all gone; but, as she turned, Topsy was standing there.~</s><!--</p>-->
+<!--<p id="84">--><s id="149">“Where did you start up from?” she said, suddenly.~</s><!--</p>-->
+<!--<p id="85">--><s id="150">“I was here,” said Topsy, wiping the tears from her eyes.~</s>
+<s id="151">“O, Miss Eva, I've been a bad girl; but won't you give <hi rend="italic">me</hi> one, too?”~</s><!--</p>-->
+<!--<p id="86">--><s id="152">“Yes, poor Topsy! to be sure, I will.~</s>
+<s id="153">There—every time you look at that, think that I love you, and wanted you to be a good girl!”~</s><!--</p>-->
+<!--<p id="87">--><s id="154">“O, Miss Eva, I <hi rend="italic">is</hi> tryin!” said Topsy, earnestly; “but, Lor, it's so hard to be good! 'Pears like I an't used to it, no ways!”~</s><!--</p>-->
+<!--<p id="88">--><s id="155">“Jesus knows it, Topsy; he is sorry for you; he will help you.”~</s><!--</p>-->
+<!--<p id="89">--><s id="156">Topsy, with her eyes hid in her apron, was silently passed from the apartment by Miss Ophelia; but, as she went, she hid the precious curl in her bosom.~</s><!--</p>-->
+<!--<p id="90">--><s id="157">All being gone, Miss Ophelia shut the door.~</s>
+<s id="158">That worthy lady had wiped away many tears of her own, during the scene; but concern for the consequence of such an excitement to her young charge was uppermost in her mind.~</s><!--</p>-->
+<!--<p id="91">--><s id="159">St. Clare had been sitting, during the whole time, with his hand shading his eyes, in the same attitude.~</s>
+<s id="160">When they were all gone, he sat so still.~</s><!--</p>-->
+<!--<p id="92">--><s id="161">“Papa!” said Eva, gently, laying her hand on his.~</s><!--</p>-->
+<!--<p id="93">--><s id="162">He gave a sudden start and shiver; but made no answer.~</s><!--</p>-->
+<!--<p id="94">--><s id="163">“Dear papa!” said Eva.~</s><!--</p>-->
+<!--<p id="95">--><s id="164">“I <hi rend="italic">cannot</hi>,” said St. Clare, rising, “I <hi rend="italic">cannot</hi> have it so!~</s>
+<s id="165">The Almighty hath dealt <hi rend="italic">very</hi> <hi rend="italic">bitterly</hi> with me!” and St. Clare pronounced these words with a bitter emphasis, indeed.~</s><!--</p>-->
+<!--<p id="96">--><s id="166">“Augustine! has not God a right to do what he will with his own?” said Miss Ophelia.~</s><!--</p>-->
+<!--<pb xml:id="p106"/> -->
+<!--<p id="97">--><s id="167">“Perhaps so; but that doesn't make it any easier to bear,” said he, with a dry, hard, tearless manner, as he turned away.~</s><!--</p>-->
+<!--<p id="98">--><s id="168">“Papa, you break my heart!” said Eva, rising and throwing herself into his arms; “you must not feel so!” and the child sobbed and wept with a violence which alarmed them all, and turned her father's thoughts at once to another channel.~</s><!--</p>-->
+<!--<p id="99">--><s id="169">“There, Eva,—there, dearest!~</s>
+<s id="170">Hush! hush! I was wrong; I was wicked.~</s>
+<s id="171">I will feel any way, do any way,—only don't distress yourself; don't sob so.~</s>
+<s id="172">I will be resigned; I was wicked to speak as I did.”~</s><!--</p>-->
+<!--<p id="100">--><s id="173">Eva soon lay like a wearied dove in her father's arms; and he, bending over her, soothed her by every tender word he could think of.~</s><!--</p>-->
+<!--<p id="101">--><s id="174">Marie rose and threw herself out of the apartment into her own, when she fell into violent hysterics.~</s><!--</p>-->
+<!--<p id="102">--><s id="175">“You didn't give me a curl, Eva,” said her father, smiling sadly.~</s><!--</p>-->
+<!--<p id="103">--><s id="176">“They are all yours, papa,” said she, smiling,—“yours and mamma's; and you must give dear aunty as many as she wants.~</s>
+<s id="177">I only gave them to our poor people myself, because you know, papa, they might be forgotten when I am gone, and because I hoped it might help them remember.~.~.~.~.~</s>
+<s id="178">You are a Christian, are you not, papa?” said Eva, doubtfully.~</s><!--</p>-->
+<!--<p id="104">--><s id="179">“Why do you ask me?”~</s><!--</p>-->
+<!--<p id="105">--><s id="180">“I don't know.~</s>
+<s id="181">You are so good, I don't see how you can help it.”~</s><!--</p>-->
+<!--<p id="106">--><s id="182">“What is being a Christian, Eva?”~</s><!--</p>-->
+<!--<p id="107">--><s id="183">“Loving Christ most of all,” said Eva.~</s><!--</p>-->
+<!--<p id="108">--><s id="184">“Do you, Eva?”~</s><!--</p>-->
+<!--<pb xml:id="p107"/> -->
+<!--<p id="109">--><s id="185">“Certainly I do.”~</s><!--</p>-->
+<!--<p id="110">--><s id="186">“You never saw him,” said St. Clare.~</s><!--</p>-->
+<!--<p id="111">--><s id="187">“That makes no difference,” said Eva.~</s>
+<s id="188">“I believe him, and in a few days I shall <hi rend="italic">see</hi> him;” and the young face grew fervent, radiant with joy.~</s><!--</p>-->
+<!--<p id="112">--><s id="189">St. Clare said no more.~</s>
+<s id="190">It was a feeling which he had seen before in his mother; but no chord within vibrated to it.~</s><!--</p>-->
+<!--<p id="113">--><s id="191">Eva, after this, declined rapidly; there was no more any doubt of the event; the fondest hope could not be blinded.~</s>
+<s id="192">Her beautiful room was avowedly a sick room; and Miss Ophelia day and night performed the duties of a nurse,—and never did her friends appreciate her value more than in that capacity.~</s>
+<s id="193">With so well-trained a hand and eye, such perfect adroitness and practice in every art which could promote neatness and comfort, and keep out of sight every disagreeable incident of sickness,—with such a perfect sense of time, such a clear, untroubled head, such exact accuracy in remembering every prescription and direction of the doctors,—she was everything to him.~</s>
+<s id="194">They who had shrugged their shoulders at her little peculiarities and setnesses, so unlike the careless freedom of southern manners, acknowledged that now she was the exact person that was wanted.~</s><!--</p>-->
+<!--<p id="114">--><s id="195">Uncle Tom was much in Eva's room.~</s>
+<s id="196">The child suffered much from nervous restlessness, and it was a relief to her to be carried; and it was Tom's greatest delight to carry her little frail form in his arms, resting on a pillow, now up and down her room, now out into the verandah; and when the fresh sea-breezes blew from the lake,—and the child felt freshest in the morning,—he would sometimes walk with her under the orange-trees in the garden, or, sitting down in some of their old seats, sing to her their favorite old hymns.~</s><!--</p>-->
+<!--<pb xml:id="p108"/> -->
+<!--<p id="115">--><s id="197">Her father often did the same thing; but his frame was slighter, and when he was weary, Eva would say to him,~</s><!--</p>-->
+<!--<p id="116">--><s id="198">“O, papa, let Tom take me. Poor fellow! it pleases him; and you know it's all he can do now, and he wants to do something!”~</s><!--</p>-->
+<!--<p id="117">--><s id="199">“So do I, Eva!” said her father.~</s><!--</p>-->
+<!--<p id="118">--><s id="200">“Well, papa, you can do everything, and are everything to me.~</s>
+<s id="201">You read to me,—you sit up nights,—and Tom has only this one thing, and his singing; and I know, too, he does it easier than you can.~</s>
+<s id="202">He carries me so strong!”~</s><!--</p>-->
+<!--<p id="119">--><s id="203">The desire to do something was not confined to Tom.~</s>
+<s id="204">Every servant in the establishment showed the same feeling, and in their way did what they could.~</s><!--</p>-->
+<!--<p id="120">--><s id="205">Poor Mammy's heart yearned towards her darling; but she found no opportunity, night or day, as Marie declared that the state of her mind was such, it was impossible for her to rest; and, of course, it was against her principles to let any one else rest.~</s>
+<s id="206">Twenty times in a night, Mammy would be roused to rub her feet, to bathe her head, to find her pocket-handkerchief, to see what the noise was in Eva's room, to let down a curtain because it was too light, or to put it up because it was too dark; and, in the day-time, when she longed to have some share in the nursing of her pet, Marie seemed unusually ingenious in keeping her busy anywhere and everywhere all over the house, or about her own person; so that stolen interviews and momentary glimpses were all she could obtain.~</s><!--</p>-->
+<!--<p id="121">--><s id="207">“I feel it my duty to be particularly careful of myself, now,” she would say, “feeble as I am, and with the whole care and nursing of that dear child upon me.”~</s><!--</p>-->
+<!--<p id="122">--><s id="208">“Indeed, my dear,” said St. Clare, “I thought our cousin relieved you of that.”~</s><!--</p>-->
+<!--<pb xml:id="p109"/> -->
+<!--<p id="123">--><s id="209">“You talk like a man, St. Clare,—just as if a mother <hi rend="italic">could</hi> be relieved of the care of a child in that state; but, then, it's all alike,—no one ever knows what I feel!~</s>
+<s id="210">I can't throw things off, as you do.”~</s><!--</p>-->
+<!--<p id="124">--><s id="211">St. Clare smiled.~</s>
+<s id="212">You must excuse him, he couldn't help it,—for St. Clare could smile yet.~</s>
+<s id="213">For so bright and placid was the farewell voyage of the little spirit,—by such sweet and fragrant breezes was the small bark borne towards the heavenly shores,—that it was impossible to realize that it was death that was approaching.~</s>
+<s id="214">The child felt no pain,—only a tranquil, soft weakness, daily and almost insensibly increasing; and she was so beautiful, so loving, so trustful, so happy, that one could not resist the soothing influence of that air of innocence and peace which seemed to breathe around her.~</s>
+<s id="215">St. Clare found a strange calm coming over him.~</s>
+<s id="216">It was not hope,—that was impossible; it was not resignation; it was only a calm resting in the present, which seemed so beautiful that he wished to think of no future.~</s>
+<s id="217">It was like that hush of spirit which we feel amid the bright, mild woods of autumn, when the bright hectic flush is on the trees, and the last lingering flowers by the brook; and we joy in it all the more, because we know that soon it will all pass away.~</s><!--</p>-->
+<!--<p id="125">--><s id="218">The friend who knew most of Eva's own imaginings and foreshadowings was her faithful bearer, Tom.~</s>
+<s id="219">To him she said what she would not disturb her father by saying.~</s>
+<s id="220">To him she imparted those mysterious intimations which the soul feels, as the cords begin to unbind, ere it leaves its clay forever.~</s><!--</p>-->
+<!--<p id="126">--><s id="221">Tom, at last, would not sleep in his room, but lay all night in the outer verandah, ready to rouse at every call.~</s><!--</p>-->
+<!--<p id="127">--><s id="222">“Uncle Tom, what alive have you taken to sleeping anywhere and everywhere, like a dog, for?” said Miss Ophelia.~</s>
+<!--<pb xml:id="p110"/> -->
+<s id="223">“I thought you was one of the orderly sort, that liked to lie in bed in a Christian way.”~</s><!--</p>-->
+<!--<p id="128">--><s id="224">“I do, Miss Feely,” said Tom, mysteriously.~</s>
+<s id="225">“I do, but now—”~</s><!--</p>-->
+<!--<p id="129">--><s id="226">“Well, what now?”~</s><!--</p>-->
+<!--<p id="130">--><s id="227">“We mustn't speak loud; Mas'r St. Clare won't hear on't; but Miss Feely, you know there must be somebody watchin' for the bridegroom.”~</s><!--</p>-->
+<!--<p id="131">--><s id="228">“What do you mean, Tom?”~</s><!--</p>-->
+<!--<p id="132">--><s id="229">“You know it says in Scripture, ‘At midnight there was a great cry made.~</s>
+<s id="230">Behold, the bridegroom cometh.‘~</s>
+<s id="231">That's what I'm spectin now, every night, Miss Feely,—and I couldn't sleep out o' hearin, no ways.”~</s><!--</p>-->
+<!--<p id="133">--><s id="232">“Why, Uncle Tom, what makes you think so?”~</s><!--</p>-->
+<!--<p id="134">--><s id="233">“Miss Eva, she talks to me.~</s>
+<s id="234">The Lord, he sends his messenger in the soul.~</s>
+<s id="235">I must be thar, Miss Feely; for when that ar blessed child goes into the kingdom, they'll open the door so wide, we'll all get a look in at the glory, Miss Feely.”~</s><!--</p>-->
+<!--<p id="135">--><s id="236">“Uncle Tom, did Miss Eva say she felt more unwell than usual to-night?”~</s><!--</p>-->
+<!--<p id="136">--><s id="237">“No; but she telled me, this morning, she was coming nearer,—thar's them that tells it to the child, Miss Feely. It's the angels,—‘it's the trumpet sound afore the break o' day,‘” said Tom, quoting from a favorite hymn.~</s><!--</p>-->
+<!--<p id="137">--><s id="238">This dialogue passed between Miss Ophelia and Tom, between ten and eleven, one evening, after her arrangements had all been made for the night, when, on going to bolt her outer door, she found Tom stretched along by it, in the outer verandah.~</s><!--</p>-->
+<!--<p id="138">--><s id="239">She was not nervous or impressible; but the solemn, heartfelt manner struck her.~</s>
+<s id="240">Eva had been unusually bright and<!--<pb xml:id="p111"/> --> cheerful, that afternoon, and had sat raised in her bed, and looked over all her little trinkets and precious things, and designated the friends to whom she would have them given; and her manner was more animated, and her voice more natural, than they had known it for weeks.~</s>
+<s id="241">Her father had been in, in the evening, and had said that Eva appeared more like her former self than ever she had done since her sickness; and when he kissed her for the night, he said to Miss Ophelia,—“Cousin, we may keep her with us, after all; she is certainly better;” and he had retired with a lighter heart in his bosom than he had had there for weeks.~</s><!--</p>-->
+<!--<p id="139">--><s id="242">But at midnight,—strange, mystic hour!—when the veil between the frail present and the eternal future grows thin,—then came the messenger!~</s><!--</p>-->
+<!--<p id="140">--><s id="243">There was a sound in that chamber, first of one who stepped quickly.~</s>
+<s id="244">It was Miss Ophelia, who had resolved to sit up all night with her little charge, and who, at the turn of the night, had discerned what experienced nurses significantly call “a change.”~</s>
+<s id="245">The outer door was quickly opened, and Tom, who was watching outside, was on the alert, in a moment.~</s><!--</p>-->
+<!--<p id="141">--><s id="246">“Go for the doctor, Tom! lose not a moment,” said Miss Ophelia; and, stepping across the room, she rapped at St. Clare's door.~</s><!--</p>-->
+<!--<p id="142">--><s id="247">“Cousin,” she said, “I wish you would come.”~</s><!--</p>-->
+<!--<p id="143">--><s id="248">Those words fell on his heart like clods upon a coffin.~</s>
+<s id="249">Why did they?~</s>
+<s id="250">He was up and in the room in an instant, and bending over Eva, who still slept.~</s><!--</p>-->
+<!--<p id="144">--><s id="251">What was it he saw that made his heart stand still?~</s>
+<s id="252">Why was no word spoken between the two?~</s>
+<s id="253">Thou canst say, who hast seen that same expression on the face dearest to thee;—<!--<pb xml:id="p112"/> -->that look indescribable, hopeless, unmistakable, that says to thee that thy beloved is no longer thine.~</s><!--</p>-->
+<!--<p id="145">--><s id="254">On the face of the child, however, there was no ghastly imprint,—only a high and almost sublime expression,—the overshadowing presence of spiritual natures, the dawning of immortal life in that childish soul.~</s><!--</p>-->
+<!--<p id="146">--><s id="255">They stood there so still, gazing upon her, that even the ticking of the watch seemed too loud.~</s>
+<s id="256">In a few moments, Tom returned, with the doctor.~</s>
+<s id="257">He entered, gave one look, and stood silent as the rest.~</s><!--</p>-->
+<!--<p id="147">--><s id="258">“When did this change take place?” said he, in a low whisper, to Miss Ophelia.~</s><!--</p>-->
+<!--<p id="148">--><s id="259">“About the turn of the night,” was the reply.~</s><!--</p>-->
+<!--<p id="149">--><s id="260">Marie, roused by the entrance of the doctor, appeared, hurriedly, from the next room.~</s><!--</p>-->
+<!--<p id="150">--><s id="261">“Augustine! Cousin!—O!—what!” she hurriedly began.~</s><!--</p>-->
+<!--<p id="151">--><s id="262">“Hush!” said St. Clare, hoarsely; “<hi rend="italic">she</hi> <hi rend="italic">is</hi> <hi rend="italic">dying!</hi>”~</s><!--</p>-->
+<!--<p id="152">--><s id="263">Mammy heard the words, and flew to awaken the servants.~</s>
+<s id="264">The house was soon roused,—lights were seen, footsteps heard, anxious faces thronged the verandah, and looked tearfully through the glass doors; but St. Clare heard and said nothing,—he saw only <hi rend="italic">that</hi> <hi rend="italic">look</hi> on the face of the little sleeper.~</s><!--</p>-->
+<!--<p id="153">--><s id="265">“O, if she would only wake, and speak once more!” he said; and, stooping over her, he spoke in her ear,—“Eva, darling!”~</s><!--</p>-->
+<!--<p id="154">--><s id="266">The large blue eyes unclosed,—a smile passed over her face;—she tried to raise her head, and to speak.~</s><!--</p>-->
+<!--<p id="155">--><s id="267">“Do you know me, Eva?”~</s><!--</p>-->
+<!--<p id="156">--><s id="268">“Dear papa,” said the child, with a last effort, throwing her arms about his neck.~</s>
+<s id="269">In a moment they dropped again;<!--<pb xml:id="p113"/> --> and, as St. Clare raised his head, he saw a spasm of mortal agony pass over the face,—she struggled for breath, and threw up her little hands.~</s><!--</p>-->
+<!--<p id="157">--><s id="270">“O, God, this is dreadful!” he said, turning away in agony, and wringing Tom's hand, scarce conscious what he was doing.~</s>
+<s id="271">“O, Tom, my boy, it is killing me!”~</s><!--</p>-->
+<!--<p id="158">--><s id="272">Tom had his master's hands between his own; and, with tears streaming down his dark cheeks, looked up for help where he had always been used to look.~</s><!--</p>-->
+<!--<p id="159">--><s id="273">“Pray that this may be cut short!” said St. Clare,—“this wrings my heart.”~</s><!--</p>-->
+<!--<p id="160">--><s id="274">“O, bless the Lord! it's over,—it's over, dear Master!” said Tom; “look at her.”~</s><!--</p>-->
+<!--<p id="161">--><s id="275">The child lay panting on her pillows, as one exhausted,—the large clear eyes rolled up and fixed.~</s>
+<s id="276">Ah, what said those eyes, that spoke so much of heaven?~</s>
+<s id="277">Earth was past, and earthly pain; but so solemn, so mysterious, was the triumphant brightness of that face, that it checked even the sobs of sorrow.~</s>
+<s id="278">They pressed around her, in breathless stillness.~</s><!--</p>-->
+<!--<p id="162">--><s id="279">“Eva,” said St. Clare, gently.~</s><!--</p>-->
+<!--<p id="163">--><s id="280">She did not hear.~</s><!--</p>-->
+<!--<p id="164">--><s id="281">“O, Eva, tell us what you see!~</s>
+<s id="282">What is it?” said her father.~</s><!--</p>-->
+<!--<p id="165">--><s id="283">A bright, a glorious smile passed over her face, and she said, brokenly,—“O! love,—joy,—peace!” gave one sigh, and passed from death unto life!~</s><!--</p>-->
+<!--<p id="166">--><s id="284">“Farewell, beloved child! the bright, eternal doors have closed after thee; we shall see thy sweet face no more.~</s>
+<s id="285">O, woe for them who watched thy entrance into heaven, when they shall wake and find only the cold gray sky of daily life, and thou gone forever!”~</s><!--</p>-->
+{p
